@@ -25,6 +25,9 @@ jobs:
       - name: Generate raw data, build Bronze/Silver/Gold warehouse & run DQ checks
         run: python scripts/run_pipeline.py --regenerate-data --fail-on-dq-error
 
+      - name: Run Pytest verification suite
+        run: python -m pytest tests/ -v
+
       - name: Upload Data Quality & Analytics reports
         uses: actions/upload-artifact@v4
         with:

@@ -1,5 +1,7 @@
 # PulseFlow SaaS Revenue & Churn Data Warehouse
 
+[![Data Warehouse Pipeline CI](https://github.com/manjesh694/saas-revenue-churn-data-warehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/manjesh694/saas-revenue-churn-data-warehouse/actions/workflows/ci.yml)
+
 An end-to-end **B2B SaaS Data Warehouse, Automated Data Quality Suite, Advanced SQL Analytics Engine, and Interactive Executive Dashboard** built on the **Medallion Architecture (Bronze → Silver → Gold)** using **DuckDB (ANSI SQL)**, **Python**, **Streamlit**, **Plotly**, and **GitHub Actions CI**.
 
 Instead of splitting into disconnected beginner exercises, this repository combines **Data Warehousing**, **Data Cleaning/EDA**, and **Advanced Business Analytics** into one production-style, single-command reproducible project.
@@ -144,6 +146,7 @@ streamlit run dashboard/app.py
 │   ├── generate_raw_data.py                 # Deterministic B2B SaaS dataset generator
 │   └── run_pipeline.py                      # One-command ETL + DQ + analytics runner
 ├── dashboard/app.py                         # 5-tab Streamlit + Plotly BI dashboard
+├── tests/test_warehouse.py                  # Automated Pytest warehouse, DQ & UI checks
 ├── docs/
 │   ├── architecture.md                      # Medallion, quarantine & KPI design notes
 │   └── data_dictionary.md                   # Complete Gold star schema documentation
