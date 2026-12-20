@@ -1,0 +1,16 @@
+acquisition_channel,segment,total_accounts,active_accounts,logo_churn_rate_pct,upgrade_rate_pct,avg_tenure_months,avg_arpu_usd,avg_realized_ltv_usd,total_revenue_usd
+Organic Search,Enterprise,47,44,6.4,8.5,10.3,1123.01,10961.38,515184.7
+Organic Search,Mid-Market,92,63,31.5,27.2,8.8,579.37,5149.83,473784.05
+Paid Search,Mid-Market,86,52,39.5,23.3,7.7,529.56,4916.74,422839.25
+Product-Led Viral,Mid-Market,78,54,30.8,20.5,8.4,549.53,5283.79,412135.35
+Paid Search,Enterprise,37,28,24.3,0.0,9.3,1105.88,10526.89,389494.95
+Partner Referral,Enterprise,24,22,8.3,0.0,13.0,1206.71,15559.19,373420.55
+Product-Led Viral,Enterprise,26,25,3.8,7.7,10.5,1032.01,10977.21,285407.4
+Outbound Sales,Enterprise,26,20,23.1,7.7,10.0,1092.14,10646.88,276818.9
+Outbound Sales,Mid-Market,49,32,34.7,28.6,9.6,592.23,5641.28,276422.65
+Partner Referral,Mid-Market,42,30,28.6,16.7,8.7,527.74,5438.89,228433.2
+Organic Search,SMB,180,90,50.0,24.4,7.4,148.36,1204.07,216733.5
+Paid Search,SMB,181,63,65.2,18.2,6.1,137.55,859.35,155542.9
+Product-Led Viral,SMB,132,63,52.3,15.9,6.2,149.93,1092.87,144259.1
+Partner Referral,SMB,90,43,52.2,25.6,7.2,146.54,1418.47,127662.4
+Outbound Sales,SMB,110,44,60.0,10.9,6.0,157.63,977.9,107569.0

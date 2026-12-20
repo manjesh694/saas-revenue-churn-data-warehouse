@@ -1,0 +1,5 @@
+failure_reason,failed_invoices,recovered_invoices,unrecovered_invoices,recovery_rate_pct,total_at_risk_usd,recovered_usd,lost_revenue_usd
+insufficient_funds,233,127.0,106.0,54.5,75505.5,38947.55,36557.95
+card_expired,179,125.0,54.0,69.8,58441.6,39202.1,19239.5
+bank_declined,150,88.0,62.0,58.7,39774.35,24187.2,15587.15
+network_timeout,84,47.0,37.0,56.0,24636.95,14869.35,9767.6

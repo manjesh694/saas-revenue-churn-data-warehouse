@@ -1,0 +1,13 @@
+check_name,layer,severity,failed_count,status,details
+pk_unique_dim_customer,gold,CRITICAL,0,PASS,Every account_id must appear exactly once in gold.dim_customer
+pk_unique_fact_invoices,gold,CRITICAL,0,PASS,No duplicate invoice_id allowed in gold.fact_invoices
+pk_unique_fact_payments,gold,CRITICAL,0,PASS,Webhook retries must be deduplicated in silver/gold payments
+pk_unique_fact_monthly_mrr_grain,gold,CRITICAL,0,PASS,"Grain must be unique on (customer_key, revenue_month)"
+fk_integrity_invoices_to_customer,gold,CRITICAL,0,PASS,Zero orphan customer_key references in gold.fact_invoices
+fk_integrity_payments_to_invoices,gold,CRITICAL,0,PASS,Zero orphan invoice_id references in gold.fact_payments
+domain_positive_invoice_amounts,gold,CRITICAL,0,PASS,All billed invoice amounts must be strictly > 0
+domain_standardized_regions,gold,CRITICAL,0,PASS,"All regions must conform to NA, EMEA, APAC, or LATAM"
+domain_valid_utilization_bounds,gold,CRITICAL,0,PASS,"Seat utilization rate must stay within [0.0, 1.0]"
+scd2_valid_date_ranges,gold,CRITICAL,0,PASS,SCD2 effective_from must be <= effective_to
+reconciliation_silver_vs_gold_mrr,gold,CRITICAL,0,PASS,Total billed revenue in Silver must reconcile to Gold fact_monthly_mrr within $0.01
+audit_quarantine_records_captured,silver,INFO,5,PASS,Confirms corrupt/QA/orphan raw records were routed to silver.quarantine_records

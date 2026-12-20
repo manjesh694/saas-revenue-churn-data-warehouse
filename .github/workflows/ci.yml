@@ -1,0 +1,32 @@
+name: Data Warehouse Pipeline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate raw data, build Bronze/Silver/Gold warehouse & run DQ checks
+        run: python scripts/run_pipeline.py --regenerate-data --fail-on-dq-error
+
+      - name: Upload Data Quality & Analytics reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: warehouse-reports
+          path: outputs/

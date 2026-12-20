@@ -1,0 +1,1230 @@
+account_id,company_name,contact_email,segment,region,industry,acquisition_channel,signup_date,updated_at,source_system
+ACC-00001,CloudSolutions 1,billing@cloudsolutions1.example.com,SMB,APAC,DevTools,Organic Search,2026-12-21,2026-12-17 08:04:00,salesforce_crm
+ACC-00002,ZenithSoftware 2,billing@zenithsoftware2.example.com,Mid-Market,APAC,Media,Paid Search,2025-12-05,2026-12-04 16:47:00,salesforce_crm
+ACC-00003,GridGroup 3,billing@gridgroup3.example.com,SMB,EMEA,Logistics,Outbound Sales,2026-05-09,2026-12-23 18:30:00,salesforce_crm
+ACC-00004,LuminaWorks 4,billing@luminaworks4.example.com,SMB,APAC,DevTools,paid search,2026-11-19,2026-12-10 22:02:00,salesforce_crm
+ACC-00005,VectorNetworks 5,billing@vectornetworks5.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-09-03,2026-12-14 14:34:00,salesforce_crm
+ACC-00006,PulseSoftware 6,billing@pulsesoftware6.example.com,smb,EMEA,EdTech,outbound sales,2026-03-11,2026-12-11 00:56:00,salesforce_crm
+ACC-00007,MetricDigital 7,,SMB,APAC,E-Commerce,product-led viral,2025-12-24,2026-08-08 15:42:00,salesforce_crm
+ACC-00008,ScaleTech 8,billing@scaletech8.example.com,Mid-Market,na,Logistics,Outbound Sales,2025-01-26,2026-12-21 05:43:00,salesforce_crm
+ACC-00009,RelayHQ 9,billing@relayhq9.example.com,SMB,NA,HealthTech,Partner Referral,2026-10-17,2026-12-17 02:44:00,salesforce_crm
+ACC-00010,CloudSystems 10,billing@cloudsystems10.example.com,SMB, LATAM,FinTech,Paid Search,2025-11-23,2026-05-01 09:57:00,salesforce_crm
+ACC-00011,PulseDigital 11,billing@pulsedigital11.example.com,SMB,LATAM,Media,Organic Search,2026-07-02,2026-12-23 17:42:00,salesforce_crm
+ACC-00012,MetricSoftware 12,,SMB,U.S./NA,Media,Paid Search,2026-02-26,2026-12-06 18:37:00,salesforce_crm
+ACC-00013,UnitySoftware 13,billing@unitysoftware13.example.com,mid-market,NA,N/A,Partner Referral,02-05-2025,2026-01-11 08:45:00,salesforce_crm
+ACC-00014,ZenithTech 14,billing@zenithtech14.example.com,Mid-Market,NA,DevTools,Paid Search,2026-08-05,2026-12-24 21:51:00,salesforce_crm
+ACC-00015,LuminaSystems 15,billing@luminasystems15.example.com,Mid-Market,NA,HealthTech,Product-Led Viral,10-05-2026,2026-12-11 04:00:00,salesforce_crm
+ACC-00016, GridWorks 16 ,billing@gridworks16.example.com,SMB,NA,Media,Organic Search,2026-03-02,2026-12-23 14:03:00,salesforce_crm
+ACC-00017,TempoHQ 17,billing@tempohq17.example.com,mid-market,APAC,FinTech,Paid Search,2025-12-25,2026-12-23 03:53:00,salesforce_crm
+ACC-00018,BrightGroup 18,billing@brightgroup18.example.com,Mid-Market,EMEA,E-Commerce,Partner Referral,2026-12-02,2026-12-15 16:11:00,salesforce_crm
+ACC-00019,PulseSystems 19,billing@pulsesystems19.example.com,SMB,APAC,DevTools,Organic Search,2026-05-08,2026-09-19 10:10:00,salesforce_crm
+ACC-00020,ScaleHQ 20,billing@scalehq20.example.com,SMB,EMEA,,Organic Search,2026-02-25,2026-12-11 12:30:00,salesforce_crm
+ACC-00021,MetricGroup 21,billing@metricgroup21.example.com,SMB,N.A.,EdTech,Organic Search,22-10-2025,2026-06-05 03:52:00,salesforce_crm
+ACC-00022,JetTech 22,billing@jettech22.example.com,Mid-Market,NA,HealthTech,  Outbound Sales  ,2025-06-12,2026-12-06 06:14:00,salesforce_crm
+ACC-00023,IonCorp 23,billing@ioncorp23.example.com,SMB,APAC,EdTech,Paid Search,2026-12-16,2026-12-23 22:18:00,salesforce_crm
+ACC-00024,OrbitDigital 24,billing@orbitdigital24.example.com,SMB, North America ,DevTools,Organic Search,2025-10-15,2026-02-23 11:11:00,salesforce_crm
+ACC-00025,KinetixDigital 25,billing@kinetixdigital25.example.com,enterprise,NA,DevTools,Outbound Sales,2025-03-20,2025-11-16 11:31:00,salesforce_crm
+ACC-00026, QuantumSolutions 26 ,billing@quantumsolutions26.example.com,SMB,NA,E-Commerce,Outbound Sales,2025-10-27,2026-04-11 07:14:00,salesforce_crm
+ACC-00027,HelixNetworks 27,billing@helixnetworks27.example.com,Enterprise,LATAM,DevTools,Partner Referral,2026-09-10,2026-12-01 06:33:00,salesforce_crm
+ACC-00028,DataSystems 28,billing@datasystems28.example.com,SMB,LATAM,HealthTech,Organic Search,2026-12-05,2026-12-18 12:49:00,salesforce_crm
+ACC-00029,WaveWorks 29,billing@waveworks29.example.com,Mid-Market,EMEA,Logistics,Paid Search,2026-06-05,2026-12-09 14:42:00,salesforce_crm
+ACC-00030,BrightWorks 30,billing@brightworks30.example.com,SMB,N.A.,null,Organic Search,2025-07-06,2026-12-14 10:29:00,salesforce_crm
+ACC-00031,WaveAI 31,billing@waveai31.example.com,SMB,NA,EdTech,Partner Referral,2026-08-15,2026-12-13 16:30:00,salesforce_crm
+ACC-00032,LuminaCorp 32,billing@luminacorp32.example.com,Mid-Market,LATAM,E-Commerce,Paid Search,2026-08-20,2026-10-03 08:44:00,salesforce_crm
+ACC-00033,NovaWorks 33,billing@novaworks33.example.com,SMB, APAC ,Media,Organic Search,2026-02-02,2026-12-19 14:54:00,salesforce_crm
+ACC-00034,EdgeAnalytics 34,billing@edgeanalytics34.example.com,SMB,na,E-Commerce,Paid Search,27-06-2026,2026-12-11 05:31:00,salesforce_crm
+ACC-00035, NovaDigital 35 ,billing@novadigital35.example.com,Enterprise,EMEA,Logistics,Outbound Sales,2026-03-02,2026-12-14 05:12:00,salesforce_crm
+ACC-00036,FlowNetworks 36,billing@flownetworks36.example.com,smb,NA,EdTech,Product-Led Viral,01/18/2026,2026-12-14 08:51:00,salesforce_crm
+ACC-00037, RelayNetworks 37 ,billing@relaynetworks37.example.com,SMB,na,Media,Paid Search,2026-10-03,2026-12-10 02:51:00,salesforce_crm
+ACC-00038,NovaSolutions 38,billing@novasolutions38.example.com,Mid-Market,APAC,Media,Paid Search,2025-11-04,2026-12-08 18:38:00,salesforce_crm
+ACC-00039, WaveDigital 39 ,billing@wavedigital39.example.com,SMB,APAC,E-Commerce,Outbound Sales,2025-06-21,2025-08-01 07:18:00,salesforce_crm
+ACC-00040,LuminaNetworks 40,billing@luminanetworks40.example.com,Mid-Market,U.S./NA,FinTech,Paid Search,2026-09-05,2026-12-06 00:07:00,salesforce_crm
+ACC-00041,ScaleNetworks 41,,Mid-Market,emea,Media,Product-Led Viral,2025-10-10,2026-12-07 15:43:00,salesforce_crm
+ACC-00042,RelayNetworks 42,billing@relaynetworks42.example.com,SMB,NA,FinTech,Organic Search,2026-02-18,2026-12-14 18:13:00,salesforce_crm
+ACC-00043,BrightSystems 43,billing@brightsystems43.example.com,SMB,EMEA,E-Commerce,Organic Search,2026-10-23,2026-12-02 02:16:00,salesforce_crm
+ACC-00044,GridHQ 44,billing@gridhq44.example.com,SMB,NA,HealthTech,Organic Search,2025-06-22,2025-08-14 16:36:00,salesforce_crm
+ACC-00045,ScaleLabs 45,billing@scalelabs45.example.com,SMB,APAC,FinTech,Paid Search,2026-12-02,2026-12-07 03:39:00,salesforce_crm
+ACC-00046,MetricAnalytics 46,billing@metricanalytics46.example.com,SMB,EMEA,FinTech,Paid Search,2025-10-16,2026-04-15 16:31:00,salesforce_crm
+ACC-00047,UnityHQ 47,billing@unityhq47.example.com,Mid-Market,EMEA,DevTools,Partner Referral,2026-11-27,2026-12-10 13:03:00,salesforce_crm
+ACC-00048,ScaleCloud 48,billing@scalecloud48.example.com,SMB,EMEA,,Partner Referral,2026-12-06,2026-12-03 05:23:00,salesforce_crm
+ACC-00049,OrbitCorp 49,billing@orbitcorp49.example.com,Mid-Market,NA,Logistics,PAID SEARCH,2026-10-07,2026-12-11 07:40:00,salesforce_crm
+ACC-00050,ScaleLabs 50,,SMB,LATAM,E-Commerce,Product-Led Viral,2026-10-19,2026-11-06 01:17:00,salesforce_crm
+ACC-00051,GridWorks 51,billing@gridworks51.example.com,Mid-Market,Europe,DevTools,Outbound Sales,2025-09-04,2026-05-03 13:35:00,salesforce_crm
+ACC-00052,HelixDigital 52,billing@helixdigital52.example.com,Mid-Market,APAC,DevTools,Paid Search,2025-12-24,2026-02-16 17:31:00,salesforce_crm
+ACC-00053,BrightCloud 53,billing@brightcloud53.example.com,SMB,EMEA,E-Commerce,Product-Led Viral,2025-07-04,2026-06-07 13:04:00,salesforce_crm
+ACC-00054,GridWorks 54,billing@gridworks54.example.com,SMB,EMEA,FinTech,Partner Referral,2026-11-04,2026-12-11 22:23:00,salesforce_crm
+ACC-00055,WaveNetworks 55,billing@wavenetworks55.example.com,Mid-Market,APAC,E-Commerce,organic search,2025-11-11,2026-11-20 03:31:00,salesforce_crm
+ACC-00056,PulseSolutions 56,billing@pulsesolutions56.example.com,Mid-Market,EMEA,Logistics,Paid Search,2025-03-19,2026-12-16 11:31:00,salesforce_crm
+ACC-00057,ZenithAnalytics 57,billing@zenithanalytics57.example.com,Enterprise,apac,Media,Outbound Sales,2026-06-08,2026-12-20 12:32:00,salesforce_crm
+ACC-00058,OrbitNetworks 58,billing@orbitnetworks58.example.com,SMB,N.A.,Media,Organic Search,2026-09-13,2026-12-10 15:29:00,salesforce_crm
+ACC-00059,WaveHQ 59,billing@wavehq59.example.com,SMB,NA,EdTech,Outbound Sales,2026-12-21,2026-12-02 12:46:00,salesforce_crm
+ACC-00060,BrightLabs 60,billing@brightlabs60.example.com,Mid-Market,NA,E-Commerce,Product-Led Viral,2026-03-07,2026-12-06 20:55:00,salesforce_crm
+ACC-00061,CloudAnalytics 61,billing@cloudanalytics61.example.com,Enterprise,U.S./NA,EdTech,Organic Search,2026-03-10,2026-12-11 15:24:00,salesforce_crm
+ACC-00062,EdgeCloud 62,billing@edgecloud62.example.com,SMB,EMEA,Media,  Outbound Sales  ,2025-10-22,2026-02-05 07:03:00,salesforce_crm
+ACC-00063,CloudSoftware 63,billing@cloudsoftware63.example.com,SMB,LATAM,Logistics,Organic Search,23-01-2025,2025-10-20 14:38:00,salesforce_crm
+ACC-00064,KinetixWorks 64,billing@kinetixworks64.example.com,SMB,NA,DevTools,Organic Search,2025-06-19,2025-09-15 17:18:00,salesforce_crm
+ACC-00065,UnitySystems 65,billing@unitysystems65.example.com,SMB,NA,FinTech,Organic Search,2026-09-24,2026-12-06 04:53:00,salesforce_crm
+ACC-00066,OrbitSystems 66,billing@orbitsystems66.example.com,Enterprise,EMEA,FinTech,Organic Search,2026-12-23,2026-12-11 01:38:00,salesforce_crm
+ACC-00067,UnityNetworks 67,billing@unitynetworks67.example.com,Mid-Market,Europe,Logistics,Organic Search,2026-01-16,2026-12-08 09:18:00,salesforce_crm
+ACC-00068,JetSystems 68,billing@jetsystems68.example.com,SMB,NA,Media,Partner Referral,2026-06-09,2026-10-02 07:40:00,salesforce_crm
+ACC-00069,PulseSolutions 69,billing@pulsesolutions69.example.com,smb,EMEA,E-Commerce,Organic Search,2025-08-01,2026-12-24 10:44:00,salesforce_crm
+ACC-00070,MetricWorks 70,billing@metricworks70.example.com,SMB,EMEA,DevTools,Partner Referral,2026-01-02,2026-08-14 09:17:00,salesforce_crm
+ACC-00071,JetCloud 71,billing@jetcloud71.example.com,Enterprise,NA,EdTech,Product-Led Viral,2026-03-02,2026-12-06 17:57:00,salesforce_crm
+ACC-00072,QuantumGroup 72,billing@quantumgroup72.example.com,Mid-Market,NA,DevTools,  Organic Search  ,2026-11-28,2026-12-23 10:23:00,salesforce_crm
+ACC-00073,VectorLabs 73,billing@vectorlabs73.example.com,Mid-Market,APAC,FinTech,Organic Search,2026-01-02,2026-12-06 00:41:00,salesforce_crm
+ACC-00074,NovaNetworks 74,billing@novanetworks74.example.com,Enterprise,NA,E-Commerce,PAID SEARCH,04/09/2026,2026-08-04 12:34:00,salesforce_crm
+ACC-00075,WaveNetworks 75,billing@wavenetworks75.example.com,smb,EMEA,FinTech,Product-Led Viral,2026-06-11,2026-12-04 15:30:00,salesforce_crm
+ACC-00076,ApexWorks 76,billing@apexworks76.example.com,Enterprise,NA,E-Commerce,Paid Search,2025-11-09,2026-07-03 08:55:00,salesforce_crm
+ACC-00077,EdgeAI 77,billing@edgeai77.example.com,SMB,NA,HealthTech,  Paid Search  ,2025-07-24,2025-10-07 17:27:00,salesforce_crm
+ACC-00078,OrbitLabs 78,billing@orbitlabs78.example.com,Mid-Market,EMEA,HealthTech,Partner Referral,2026-02-24,2026-12-14 05:30:00,salesforce_crm
+ACC-00079,KinetixCorp 79,billing@kinetixcorp79.example.com,SMB,NA,EdTech,Paid Search,2026-08-17,2026-09-16 08:25:00,salesforce_crm
+ACC-00080,OrbitLabs 80,billing@orbitlabs80.example.com,SMB,NA,Media,  Organic Search  ,21-07-2025,2026-07-22 09:16:00,salesforce_crm
+ACC-00081,KinetixDigital 81,billing@kinetixdigital81.example.com,SMB,EMEA,E-Commerce,Partner Referral,2026-06-09,2026-12-18 19:39:00,salesforce_crm
+ACC-00082,ScaleGroup 82,billing@scalegroup82.example.com,SMB,EMEA,DevTools,Paid Search,2025-03-09,2026-03-23 14:55:00,salesforce_crm
+ACC-00083,JetTech 83,billing@jettech83.example.com,Mid-Market,EMEA,Media,Partner Referral,08/03/2026,2026-12-05 18:36:00,salesforce_crm
+ACC-00084,OrbitCloud 84,billing@orbitcloud84.example.com,SMB,LATAM,Logistics,Organic Search,2025-09-20,2025-11-03 06:50:00,salesforce_crm
+ACC-00085,RelayWorks 85,billing@relayworks85.example.com,Mid-Market,NA,Logistics,partner referral,2026-12-20,2026-12-14 04:58:00,salesforce_crm
+ACC-00086,CloudCorp 86,billing@cloudcorp86.example.com,SMB,EMEA,DevTools,Organic Search,2026-10-08,2026-12-12 03:34:00,salesforce_crm
+ACC-00087,NovaDigital 87,billing@novadigital87.example.com,SMB,EMEA,Logistics,Organic Search,2026-05-25,2026-12-15 10:04:00,salesforce_crm
+ACC-00088,QuantumLabs 88,billing@quantumlabs88.example.com,SMB, North America ,Logistics,Paid Search,2026-06-14,2026-12-10 14:47:00,salesforce_crm
+ACC-00089, RelayNetworks 89 ,billing@relaynetworks89.example.com,SMB,APAC,FinTech,Organic Search,2025-02-07,2026-12-14 14:58:00,salesforce_crm
+ACC-00090,JetCloud 90,billing@jetcloud90.example.com,SMB,NA,E-Commerce,Organic Search,06/04/2025,2025-10-12 22:54:00,salesforce_crm
+ACC-00091,ApexNetworks 91,,Mid-Market, North America ,E-Commerce,Partner Referral,06/13/2026,2026-12-24 17:01:00,salesforce_crm
+ACC-00092,KinetixSystems 92,billing@kinetixsystems92.example.com,Enterprise,EMEA,Logistics,Organic Search,2025-01-04,2026-12-13 21:49:00,salesforce_crm
+ACC-00093,HelixSoftware 93,billing@helixsoftware93.example.com,Enterprise,APAC,N/A,Product-Led Viral,2025-07-11,2026-12-24 03:08:00,salesforce_crm
+ACC-00094,FlowAI 94,billing@flowai94.example.com,enterprise,APAC,HealthTech,Paid Search,20-11-2026,2026-12-06 14:10:00,salesforce_crm
+ACC-00095,RelayTech 95,billing@relaytech95.example.com,SMB,NA,Logistics,Outbound Sales,13-10-2026,2026-12-17 02:22:00,salesforce_crm
+ACC-00096,QuantumSystems 96,billing@quantumsystems96.example.com,SMB,LATAM,Media,Organic Search,2026-10-05,2026-12-01 06:45:00,salesforce_crm
+ACC-00097,HelixSystems 97,billing@helixsystems97.example.com,Enterprise,EMEA,Logistics,Outbound Sales,22-09-2025,2026-12-12 22:54:00,salesforce_crm
+ACC-00098,JetNetworks 98,billing@jetnetworks98.example.com,Mid-Market, APAC ,Media,Organic Search,2025-07-09,2026-10-19 04:53:00,salesforce_crm
+ACC-00099,ZenithAnalytics 99,billing@zenithanalytics99.example.com,Mid-Market,NA,Media,Organic Search,2026-10-11,2026-12-18 21:42:00,salesforce_crm
+ACC-00100,TempoSolutions 100,billing@temposolutions100.example.com,smb,EMEA,E-Commerce,Product-Led Viral,2025-12-20,2026-12-08 00:24:00,salesforce_crm
+ACC-00101,TempoCorp 101,billing@tempocorp101.example.com,SMB,APAC,E-Commerce,organic search,2026-01-16,2026-02-24 03:23:00,salesforce_crm
+ACC-00102,NovaAnalytics 102,billing@novaanalytics102.example.com,SMB,APAC,FinTech,Paid Search,2025-04-25,2026-07-23 05:10:00,salesforce_crm
+ACC-00103,FlowHQ 103,billing@flowhq103.example.com,Mid-Market,U.S./NA,HealthTech,Product-Led Viral,2026-09-08,2026-12-08 04:50:00,salesforce_crm
+ACC-00104,QuantumHQ 104,billing@quantumhq104.example.com,Mid-Market,EMEA,FinTech,Organic Search,2025-01-23,2026-12-03 04:09:00,salesforce_crm
+ACC-00105,MetricTech 105,billing@metrictech105.example.com,Mid-Market,EMEA,EdTech,Organic Search,2026-06-27,2026-12-21 14:39:00,salesforce_crm
+ACC-00106,ScaleAI 106,,Mid-Market,NA,DevTools,Product-Led Viral,2025-10-22,2026-04-18 12:51:00,salesforce_crm
+ACC-00107,TempoLabs 107,billing@tempolabs107.example.com,SMB,EMEA,FinTech,Paid Search,07-09-2025,2026-07-18 18:30:00,salesforce_crm
+ACC-00108,RelayCorp 108,billing@relaycorp108.example.com,mid-market,EMEA,E-Commerce,Outbound Sales,2025-02-08,2025-05-20 20:15:00,salesforce_crm
+ACC-00109,QuantumCorp 109,billing@quantumcorp109.example.com,Mid-Market,latam,FinTech,Product-Led Viral,2025-05-12,2026-12-11 16:20:00,salesforce_crm
+ACC-00110, GridGroup 110 ,billing@gridgroup110.example.com,SMB,NA,DevTools,Paid Search,13-03-2025,2025-09-20 14:05:00,salesforce_crm
+ACC-00111,ZenithGroup 111,billing@zenithgroup111.example.com,SMB,NA,FinTech,OUTBOUND SALES,2026-08-03,2026-10-11 07:49:00,salesforce_crm
+ACC-00112,NovaWorks 112,billing@novaworks112.example.com,SMB,EMEA,FinTech,Paid Search,2026-09-08,2026-12-16 13:03:00,salesforce_crm
+ACC-00113,JetTech 113,billing@jettech113.example.com,SMB,EMEA,DevTools,Organic Search,2025-04-04,2025-06-07 07:53:00,salesforce_crm
+ACC-00114,UnitySystems 114,billing@unitysystems114.example.com,SMB,APAC,Media,paid search,2026-12-19,2026-12-14 03:28:00,salesforce_crm
+ACC-00115,LuminaWorks 115,billing@luminaworks115.example.com,Mid-Market,NA,FinTech,outbound sales,2026-08-25,2026-12-18 19:12:00,salesforce_crm
+ACC-00116,KinetixWorks 116,billing@kinetixworks116.example.com,SMB,EMEA,DevTools,Organic Search,2025-09-06,2026-12-21 12:54:00,salesforce_crm
+ACC-00117,GridAnalytics 117,billing@gridanalytics117.example.com,Mid-Market,NA,Media,Organic Search,2026-10-05,2026-12-09 13:32:00,salesforce_crm
+ACC-00118,GridWorks 118,billing@gridworks118.example.com,smb,EMEA,HealthTech,Paid Search,2025-08-24,2025-10-02 09:56:00,salesforce_crm
+ACC-00119,ApexNetworks 119,billing@apexnetworks119.example.com,SMB,na,DevTools,Paid Search,2026-03-25,2026-04-21 07:57:00,salesforce_crm
+ACC-00120, JetCloud 120 ,billing@jetcloud120.example.com,Mid-Market,latam,EdTech,Product-Led Viral,2025-06-25,2025-07-01 14:28:00,salesforce_crm
+ACC-00121,MetricLabs 121,billing@metriclabs121.example.com,Mid-Market,Europe,DevTools,Paid Search,2026-05-21,2026-12-15 01:11:00,salesforce_crm
+ACC-00122,BrightGroup 122,billing@brightgroup122.example.com,Enterprise,APAC,E-Commerce,Organic Search,2025-05-20,2026-10-01 14:57:00,salesforce_crm
+ACC-00123,NovaNetworks 123,billing@novanetworks123.example.com,SMB,EMEA,E-Commerce,product-led viral,2026-08-26,2026-12-09 20:41:00,salesforce_crm
+ACC-00124,ApexWorks 124,billing@apexworks124.example.com,SMB,EMEA,FinTech,Product-Led Viral,2026-02-11,2026-05-02 06:12:00,salesforce_crm
+ACC-00125,BrightSolutions 125,billing@brightsolutions125.example.com,SMB,Europe,Logistics,Product-Led Viral,2026-05-07,2026-07-10 11:24:00,salesforce_crm
+ACC-00126,FlowLabs 126,billing@flowlabs126.example.com,Enterprise, North America ,FinTech,Paid Search,12/15/2025,2026-12-09 09:38:00,salesforce_crm
+ACC-00127,EdgeLabs 127,billing@edgelabs127.example.com,Mid-Market,NA,Logistics,Product-Led Viral,2025-09-27,2025-12-02 16:40:00,salesforce_crm
+ACC-00128,NovaCloud 128,billing@novacloud128.example.com,SMB,LATAM,Logistics,Product-Led Viral,2025-01-06,2025-10-16 02:14:00,salesforce_crm
+ACC-00129,EdgeHQ 129,,SMB,NA,E-Commerce,Product-Led Viral,2025-08-12,2026-12-20 13:58:00,salesforce_crm
+ACC-00130,PulseDigital 130,billing@pulsedigital130.example.com,Mid-Market,EMEA,Logistics,Product-Led Viral,2025-04-12,2026-12-20 05:44:00,salesforce_crm
+ACC-00131, ApexSolutions 131 ,,Mid-Market,NA,EdTech,Organic Search,2026-12-09,2026-12-02 17:02:00,salesforce_crm
+ACC-00132,KinetixLabs 132,billing@kinetixlabs132.example.com,SMB, EMEA ,Media,Partner Referral,2026-04-22,2026-08-06 08:33:00,salesforce_crm
+ACC-00133,RelayHQ 133,billing@relayhq133.example.com,Enterprise, LATAM,FinTech,ORGANIC SEARCH,2026-01-14,2026-12-05 09:17:00,salesforce_crm
+ACC-00134,DataTech 134,,SMB, EMEA ,DevTools,Organic Search,2026-10-04,2026-11-19 15:02:00,salesforce_crm
+ACC-00135,ZenithAnalytics 135,,Mid-Market,NA,EdTech,Outbound Sales,2026-06-03,2026-12-17 22:39:00,salesforce_crm
+ACC-00136,KinetixCloud 136,billing@kinetixcloud136.example.com,SMB,EMEA,DevTools,Product-Led Viral,2025-09-22,2025-10-02 04:19:00,salesforce_crm
+ACC-00137,JetTech 137,billing@jettech137.example.com,SMB,NA,FinTech,Outbound Sales,2025-10-07,2026-02-11 19:42:00,salesforce_crm
+ACC-00138,LuminaTech 138,billing@luminatech138.example.com,Enterprise,EMEA,E-Commerce,Paid Search,2025-03-03,2026-12-09 05:40:00,salesforce_crm
+ACC-00139,NovaSystems 139,billing@novasystems139.example.com,SMB,EMEA,EdTech,Organic Search,2026-08-01,2026-09-03 17:40:00,salesforce_crm
+ACC-00140,BrightLabs 140,billing@brightlabs140.example.com,SMB,EMEA,E-Commerce,  Organic Search  ,2026-11-01,2026-12-12 03:06:00,salesforce_crm
+ACC-00141,CloudSystems 141,billing@cloudsystems141.example.com,SMB,Asia-Pacific,DevTools,Organic Search,2025-07-10,2026-07-21 20:32:00,salesforce_crm
+ACC-00142,ApexHQ 142,billing@apexhq142.example.com,Mid-Market,APAC,FinTech,PAID SEARCH,2026-10-09,2026-12-11 14:23:00,salesforce_crm
+ACC-00143,BrightLabs 143,billing@brightlabs143.example.com,Mid-Market,NA,Logistics,Product-Led Viral,28-06-2026,2026-12-15 14:50:00,salesforce_crm
+ACC-00144,OrbitAI 144,billing@orbitai144.example.com,enterprise,LATAM,Logistics,Product-Led Viral,2026-06-06,2026-12-02 15:56:00,salesforce_crm
+ACC-00145,HelixAI 145,billing@helixai145.example.com,Mid-Market,emea,FinTech,paid search,2025-12-28,2026-02-10 19:27:00,salesforce_crm
+ACC-00146,TempoHQ 146,billing@tempohq146.example.com,Enterprise,EMEA,E-Commerce,Partner Referral,2026-05-05,2026-12-11 05:20:00,salesforce_crm
+ACC-00147,WaveAnalytics 147,billing@waveanalytics147.example.com,Mid-Market,NA,E-Commerce,Product-Led Viral,27-02-2026,2026-12-07 06:11:00,salesforce_crm
+ACC-00148,WaveAnalytics 148,billing@waveanalytics148.example.com,SMB,LATAM,EdTech,Paid Search,2025-12-07,2026-12-05 16:30:00,salesforce_crm
+ACC-00149,CloudSystems 149,billing@cloudsystems149.example.com,SMB,Europe,DevTools,Outbound Sales,2026-12-04,2026-12-22 09:29:00,salesforce_crm
+ACC-00150,VectorCloud 150,billing@vectorcloud150.example.com,SMB,NA,E-Commerce,Paid Search,2025-03-11,2025-08-09 12:41:00,salesforce_crm
+ACC-00151, ScaleNetworks 151 ,billing@scalenetworks151.example.com,SMB,EMEA,EdTech,Partner Referral,2026-03-24,2026-12-15 04:01:00,salesforce_crm
+ACC-00152,ZenithNetworks 152,billing@zenithnetworks152.example.com,SMB,NA,DevTools,Paid Search,2025-02-06,2025-10-14 04:47:00,salesforce_crm
+ACC-00153,KinetixWorks 153,billing@kinetixworks153.example.com,SMB,NA,E-Commerce,Paid Search,2025-12-05,2026-05-23 11:13:00,salesforce_crm
+ACC-00154,BrightHQ 154,billing@brighthq154.example.com,Mid-Market,U.S./NA,HealthTech,outbound sales,10/09/2026,2026-12-04 04:18:00,salesforce_crm
+ACC-00155,IonWorks 155,billing@ionworks155.example.com,SMB,NA,EdTech,Organic Search,2025-07-01,2025-09-05 01:19:00,salesforce_crm
+ACC-00156,ApexDigital 156,billing@apexdigital156.example.com,Mid-Market,NA,EdTech,Product-Led Viral,2026-04-26,2026-12-13 19:29:00,salesforce_crm
+ACC-00157,GridNetworks 157,billing@gridnetworks157.example.com,Mid-Market,EMEA,E-Commerce,Paid Search,2026-03-21,2026-08-18 01:36:00,salesforce_crm
+ACC-00158,EdgeCloud 158,billing@edgecloud158.example.com,Mid-Market,NA,DevTools,Outbound Sales,2025-09-13,2026-04-09 12:55:00,salesforce_crm
+ACC-00159,KinetixLabs 159,billing@kinetixlabs159.example.com,Mid-Market,EMEA,Logistics,Organic Search,2025-07-12,2025-12-16 21:27:00,salesforce_crm
+ACC-00160,HelixHQ 160,billing@helixhq160.example.com,SMB,EMEA,,Organic Search,2026-02-24,2026-12-22 14:39:00,salesforce_crm
+ACC-00161,VectorSolutions 161,billing@vectorsolutions161.example.com,SMB,EMEA,E-Commerce,Partner Referral,12-01-2025,2026-12-11 06:49:00,salesforce_crm
+ACC-00162, WaveAI 162 ,billing@waveai162.example.com,Enterprise,NA,FinTech,Product-Led Viral,2026-02-13,2026-12-04 06:06:00,salesforce_crm
+ACC-00163,MetricWorks 163,billing@metricworks163.example.com,SMB,EMEA,E-Commerce,  Paid Search  ,2026-05-16,2026-11-14 19:47:00,salesforce_crm
+ACC-00164,QuantumDigital 164,billing@quantumdigital164.example.com,enterprise,NA,HealthTech,Product-Led Viral,05-12-2026,2026-12-21 05:39:00,salesforce_crm
+ACC-00165,CloudTech 165,billing@cloudtech165.example.com,Enterprise,NA,DevTools,Outbound Sales,2026-04-11,2026-09-21 13:23:00,salesforce_crm
+ACC-00166,MetricNetworks 166,billing@metricnetworks166.example.com,SMB,APAC,Media,Organic Search,2026-08-06,2026-12-17 04:37:00,salesforce_crm
+ACC-00167, ApexGroup 167 ,billing@apexgroup167.example.com,SMB,APAC,FinTech,Organic Search,2026-10-20,2026-12-13 11:23:00,salesforce_crm
+ACC-00168,JetDigital 168,,Mid-Market,NA,Media,Organic Search,2026-12-06,2026-12-13 05:14:00,salesforce_crm
+ACC-00169,FlowCorp 169,billing@flowcorp169.example.com,mid-market,NA,E-Commerce,Partner Referral,2025-03-21,2026-12-22 08:53:00,salesforce_crm
+ACC-00170,WaveAnalytics 170,billing@waveanalytics170.example.com,SMB,EMEA,DevTools,Paid Search,10/28/2026,2026-12-18 12:33:00,salesforce_crm
+ACC-00171,NovaLabs 171,billing@novalabs171.example.com,SMB,LATAM,FinTech,Outbound Sales,2026-10-03,2026-12-14 21:15:00,salesforce_crm
+ACC-00172,QuantumAnalytics 172,,Enterprise,EMEA,Logistics,Product-Led Viral,07/18/2025,2026-12-03 02:00:00,salesforce_crm
+ACC-00173,OrbitCorp 173,,SMB,EMEA,DevTools,Partner Referral,2026-03-16,2026-05-06 12:58:00,salesforce_crm
+ACC-00174,IonSoftware 174,billing@ionsoftware174.example.com,SMB,NA,EdTech,Product-Led Viral,2026-06-09,2026-11-14 21:52:00,salesforce_crm
+ACC-00175,PulseSoftware 175,billing@pulsesoftware175.example.com,Mid-Market,NA,Media,Paid Search,2026-04-18,2026-11-11 21:52:00,salesforce_crm
+ACC-00176,LuminaDigital 176,,Enterprise,NA,HealthTech,Product-Led Viral,2025-04-13,2026-04-22 13:30:00,salesforce_crm
+ACC-00177,EdgeAI 177,billing@edgeai177.example.com,SMB,EMEA,HealthTech,Partner Referral,2026-09-05,2026-12-10 05:03:00,salesforce_crm
+ACC-00178,VectorSolutions 178,billing@vectorsolutions178.example.com,SMB,NA,E-Commerce,Partner Referral,2026-10-03,2026-12-11 19:52:00,salesforce_crm
+ACC-00179,MetricCloud 179,billing@metriccloud179.example.com,SMB,na,HealthTech,Partner Referral,2025-04-23,2025-09-21 21:07:00,salesforce_crm
+ACC-00180,QuantumNetworks 180,billing@quantumnetworks180.example.com,smb,NA,DevTools,Organic Search,2025-11-25,2026-10-12 13:03:00,salesforce_crm
+ACC-00181,NovaSolutions 181,billing@novasolutions181.example.com,Enterprise,EMEA,Media,Outbound Sales,2026-03-04,2026-12-22 09:25:00,salesforce_crm
+ACC-00182, TempoGroup 182 ,billing@tempogroup182.example.com,SMB,EMEA,DevTools,Paid Search,2025-10-14,2026-05-03 06:09:00,salesforce_crm
+ACC-00183,NovaSolutions 183,billing@novasolutions183.example.com,Mid-Market,APAC,Media,PRODUCT-LED VIRAL,04/23/2025,2026-12-08 11:04:00,salesforce_crm
+ACC-00184, VectorCorp 184 ,billing@vectorcorp184.example.com,Mid-Market,EMEA,Logistics,Product-Led Viral,2026-07-16,2026-12-23 22:09:00,salesforce_crm
+ACC-00185, ZenithNetworks 185 ,billing@zenithnetworks185.example.com,SMB,NA,DevTools,partner referral,27-11-2025,2026-05-07 20:47:00,salesforce_crm
+ACC-00186,IonSoftware 186,billing@ionsoftware186.example.com,Enterprise,EMEA,E-Commerce,partner referral,02/19/2026,2026-12-14 13:28:00,salesforce_crm
+ACC-00187,UnityHQ 187,billing@unityhq187.example.com,Mid-Market,NA,FinTech,Paid Search,2026-08-08,2026-10-24 10:28:00,salesforce_crm
+ACC-00188,VectorHQ 188,billing@vectorhq188.example.com,Mid-Market,EMEA,FinTech,Outbound Sales,2025-04-03,2026-12-24 10:51:00,salesforce_crm
+ACC-00189,TempoNetworks 189,billing@temponetworks189.example.com,SMB,EMEA,Logistics,Product-Led Viral,2026-07-18,2026-09-12 21:00:00,salesforce_crm
+ACC-00190,IonNetworks 190,billing@ionnetworks190.example.com,SMB,NA,HealthTech,Paid Search,2026-03-03,2026-10-03 12:34:00,salesforce_crm
+ACC-00191,WaveCorp 191,billing@wavecorp191.example.com,Mid-Market,NA,EdTech,Product-Led Viral,03/05/2026,2026-12-07 18:30:00,salesforce_crm
+ACC-00192,TempoNetworks 192,billing@temponetworks192.example.com,SMB,LATAM,Media,Product-Led Viral,05-03-2026,2026-10-04 22:50:00,salesforce_crm
+ACC-00193,VectorHQ 193,billing@vectorhq193.example.com,Mid-Market,EMEA,HealthTech,Partner Referral,2025-01-25,2026-07-09 07:37:00,salesforce_crm
+ACC-00194,MetricCorp 194,billing@metriccorp194.example.com,Enterprise,NA,FinTech,  Organic Search  ,2026-08-04,2026-12-06 21:24:00,salesforce_crm
+ACC-00195,IonLabs 195,billing@ionlabs195.example.com,SMB,APAC,Logistics,Organic Search,2026-02-01,2026-09-09 10:39:00,salesforce_crm
+ACC-00196,RelaySoftware 196,billing@relaysoftware196.example.com,SMB,NA,DevTools,Paid Search,02/11/2026,2026-03-18 17:29:00,salesforce_crm
+ACC-00197,ScaleAI 197,billing@scaleai197.example.com,Mid-Market,APAC,Logistics,Organic Search,2026-07-17,2026-12-16 14:52:00,salesforce_crm
+ACC-00198,JetSystems 198,billing@jetsystems198.example.com,smb,NA,FinTech,outbound sales,10/19/2026,2026-12-22 16:49:00,salesforce_crm
+ACC-00199,CloudNetworks 199,billing@cloudnetworks199.example.com,Enterprise, APAC ,,Organic Search,2026-10-01,2026-12-14 21:52:00,salesforce_crm
+ACC-00200, FlowSystems 200 ,billing@flowsystems200.example.com,SMB,NA,EdTech,Product-Led Viral,2026-12-02,2026-12-03 04:07:00,salesforce_crm
+ACC-00201,KinetixLabs 201,billing@kinetixlabs201.example.com,Mid-Market,Asia-Pacific,EdTech,product-led viral,01/19/2026,2026-12-15 05:41:00,salesforce_crm
+ACC-00202,PulseGroup 202,billing@pulsegroup202.example.com,Enterprise,APAC,EdTech,Organic Search,2025-06-11,2026-01-19 06:31:00,salesforce_crm
+ACC-00203,WaveSoftware 203,billing@wavesoftware203.example.com,Mid-Market,EMEA,Logistics,Organic Search,2025-09-03,2026-12-07 16:42:00,salesforce_crm
+ACC-00204,BrightNetworks 204,billing@brightnetworks204.example.com,SMB,APAC,FinTech,Organic Search,22-09-2025,2026-09-09 11:35:00,salesforce_crm
+ACC-00205,DataCorp 205,billing@datacorp205.example.com,SMB,NA,E-Commerce,Product-Led Viral,2026-12-08,2026-12-05 06:43:00,salesforce_crm
+ACC-00206,GridCloud 206,billing@gridcloud206.example.com,Mid-Market,EMEA,DevTools,Product-Led Viral,2026-03-06,2026-12-22 15:07:00,salesforce_crm
+ACC-00207,KinetixTech 207,billing@kinetixtech207.example.com,Mid-Market,NA,EdTech,Paid Search,2026-07-22,2026-12-22 11:07:00,salesforce_crm
+ACC-00208,TempoSolutions 208,billing@temposolutions208.example.com,Mid-Market,APAC,E-Commerce,outbound sales,12/10/2026,2026-12-04 14:41:00,salesforce_crm
+ACC-00209,TempoWorks 209,billing@tempoworks209.example.com,SMB,EMEA,E-Commerce,Organic Search,2025-08-18,2026-03-10 05:19:00,salesforce_crm
+ACC-00210, DataSolutions 210 ,billing@datasolutions210.example.com,SMB,Asia-Pacific,E-Commerce,Organic Search,2025-11-24,2026-12-06 09:21:00,salesforce_crm
+ACC-00211,OrbitHQ 211,billing@orbithq211.example.com,Enterprise,NA,FinTech,Outbound Sales,2026-06-25,2026-12-10 22:31:00,salesforce_crm
+ACC-00212,EdgeTech 212,billing@edgetech212.example.com,Mid-Market,NA,DevTools,Outbound Sales,2025-10-02,2025-12-02 05:29:00,salesforce_crm
+ACC-00213,LuminaAnalytics 213,billing@luminaanalytics213.example.com,SMB,APAC,Logistics,Product-Led Viral,27-01-2025,2026-07-06 18:26:00,salesforce_crm
+ACC-00214,MetricAI 214,billing@metricai214.example.com,Enterprise,LATAM,EdTech,Organic Search,2026-03-15,2026-12-04 19:01:00,salesforce_crm
+ACC-00215,ApexCloud 215,billing@apexcloud215.example.com,SMB,APAC,DevTools,Organic Search,2026-10-22,2026-12-05 16:34:00,salesforce_crm
+ACC-00216,FlowSolutions 216,billing@flowsolutions216.example.com,SMB,EMEA,HealthTech,Organic Search,2025-09-11,2026-10-13 15:46:00,salesforce_crm
+ACC-00217,BrightSoftware 217,billing@brightsoftware217.example.com,SMB,NA,Media,Organic Search,2025-11-19,2026-12-03 03:33:00,salesforce_crm
+ACC-00218, GridNetworks 218 ,billing@gridnetworks218.example.com,Mid-Market,NA,EdTech,Organic Search,2026-03-06,2026-09-22 20:06:00,salesforce_crm
+ACC-00219,JetLabs 219,billing@jetlabs219.example.com,SMB,NA,DevTools,paid search,2026-06-12,2026-11-24 21:04:00,salesforce_crm
+ACC-00220,IonSoftware 220,billing@ionsoftware220.example.com,enterprise, North America ,E-Commerce,Product-Led Viral,12/01/2026,2026-12-24 06:44:00,salesforce_crm
+ACC-00221,BrightSolutions 221,billing@brightsolutions221.example.com,SMB,NA,FinTech,ORGANIC SEARCH,2025-03-22,2026-02-08 10:10:00,salesforce_crm
+ACC-00222,WaveAnalytics 222,billing@waveanalytics222.example.com,Mid-Market,NA,E-Commerce,OUTBOUND SALES,2026-05-21,2026-12-10 10:24:00,salesforce_crm
+ACC-00223, IonHQ 223 ,billing@ionhq223.example.com,SMB,NA,E-Commerce,Organic Search,2025-12-21,2026-12-24 06:57:00,salesforce_crm
+ACC-00224,TempoCorp 224,billing@tempocorp224.example.com,SMB,NA,HealthTech,Organic Search,2026-10-21,2026-12-08 12:19:00,salesforce_crm
+ACC-00225, UnitySolutions 225 ,billing@unitysolutions225.example.com,SMB,U.S./NA,FinTech,Product-Led Viral,2026-12-04,2026-12-23 15:11:00,salesforce_crm
+ACC-00226, PulseTech 226 ,billing@pulsetech226.example.com,Mid-Market,NA,E-Commerce,Product-Led Viral,05-01-2025,2025-10-13 04:40:00,salesforce_crm
+ACC-00227,ZenithTech 227,billing@zenithtech227.example.com,Mid-Market,LATAM,E-Commerce,Product-Led Viral,2025-04-28,2026-05-19 08:42:00,salesforce_crm
+ACC-00228, WaveSoftware 228 ,billing@wavesoftware228.example.com,Mid-Market,APAC,FinTech,Organic Search,2025-07-02,2026-12-10 03:26:00,salesforce_crm
+ACC-00229,CloudSolutions 229,billing@cloudsolutions229.example.com,Mid-Market,NA,FinTech,Product-Led Viral,2025-10-14,2025-11-15 14:24:00,salesforce_crm
+ACC-00230,OrbitLabs 230,billing@orbitlabs230.example.com,Mid-Market,Europe,Logistics,Product-Led Viral,2025-07-13,2026-03-01 00:34:00,salesforce_crm
+ACC-00231,FlowNetworks 231,billing@flownetworks231.example.com,SMB,EMEA,E-Commerce,Paid Search,2025-05-01,2025-11-21 07:37:00,salesforce_crm
+ACC-00232,QuantumAnalytics 232,billing@quantumanalytics232.example.com,mid-market,NA,Media,Product-Led Viral,2026-02-06,2026-09-02 10:15:00,salesforce_crm
+ACC-00233,PulseSolutions 233,billing@pulsesolutions233.example.com,SMB,Europe,DevTools,Organic Search,2026-08-18,2026-12-07 14:46:00,salesforce_crm
+ACC-00234,BrightWorks 234,billing@brightworks234.example.com,SMB,NA,Media,Product-Led Viral,2025-10-26,2026-01-13 21:27:00,salesforce_crm
+ACC-00235,VectorHQ 235,billing@vectorhq235.example.com,SMB,NA,FinTech,Organic Search,2025-12-16,2026-03-19 06:11:00,salesforce_crm
+ACC-00236,PulseAI 236,billing@pulseai236.example.com,Mid-Market,APAC,EdTech,Organic Search,2026-12-17,2026-12-12 06:54:00,salesforce_crm
+ACC-00237,ScaleCloud 237,billing@scalecloud237.example.com,SMB,APAC,FinTech,Paid Search,2025-08-09,2026-08-09 10:13:00,salesforce_crm
+ACC-00238,ScaleSystems 238,billing@scalesystems238.example.com,SMB,EMEA,HealthTech,Paid Search,2026-07-02,2026-12-09 19:27:00,salesforce_crm
+ACC-00239,TempoSolutions 239,billing@temposolutions239.example.com,SMB,APAC,Media,Organic Search,2026-07-03,2026-12-20 13:09:00,salesforce_crm
+ACC-00240,QuantumSoftware 240,billing@quantumsoftware240.example.com,Mid-Market,NA,N/A,Outbound Sales,2025-03-23,2026-12-23 05:15:00,salesforce_crm
+ACC-00241,QuantumAnalytics 241,billing@quantumanalytics241.example.com,Mid-Market,EMEA,Media,Product-Led Viral,2026-11-03,2026-12-15 21:57:00,salesforce_crm
+ACC-00242,NovaHQ 242,billing@novahq242.example.com,mid-market,APAC,EdTech,Outbound Sales,2026-07-18,2026-12-19 11:00:00,salesforce_crm
+ACC-00243,ApexCloud 243,,Mid-Market,NA,E-Commerce,Paid Search,04/28/2025,2026-06-19 20:01:00,salesforce_crm
+ACC-00244,LuminaCorp 244,billing@luminacorp244.example.com,Mid-Market,APAC,E-Commerce,Organic Search,2026-02-12,2026-12-06 16:52:00,salesforce_crm
+ACC-00245,VectorSystems 245,billing@vectorsystems245.example.com,smb,N.A.,FinTech,Outbound Sales,2026-04-06,2026-05-07 06:26:00,salesforce_crm
+ACC-00246,FlowLabs 246,billing@flowlabs246.example.com,Mid-Market,EMEA,Logistics,  Product-Led Viral  ,2026-01-04,2026-05-17 22:01:00,salesforce_crm
+ACC-00247,HelixAnalytics 247,billing@helixanalytics247.example.com,Mid-Market,EMEA,Logistics,Product-Led Viral,13-08-2025,2026-12-18 02:57:00,salesforce_crm
+ACC-00248,UnityGroup 248,billing@unitygroup248.example.com,Mid-Market,NA,DevTools,Outbound Sales,2026-12-14,2026-12-01 21:11:00,salesforce_crm
+ACC-00249,TempoSolutions 249,billing@temposolutions249.example.com,SMB,APAC,HealthTech,Product-Led Viral,2025-08-27,2026-05-16 21:53:00,salesforce_crm
+ACC-00250, VectorTech 250 ,billing@vectortech250.example.com,SMB,APAC,DevTools,  Organic Search  ,2026-12-08,2026-12-02 00:33:00,salesforce_crm
+ACC-00251,TempoAI 251,billing@tempoai251.example.com,Mid-Market,NA,null,Product-Led Viral,2026-07-03,2026-12-13 04:35:00,salesforce_crm
+ACC-00252, GridSolutions 252 ,billing@gridsolutions252.example.com,SMB,APAC,EdTech,Outbound Sales,2026-06-22,2026-12-22 09:36:00,salesforce_crm
+ACC-00253,ZenithLabs 253,billing@zenithlabs253.example.com,Mid-Market,NA,DevTools,Partner Referral,2026-05-18,2026-07-08 19:13:00,salesforce_crm
+ACC-00254, ApexHQ 254 ,billing@apexhq254.example.com,Enterprise,EMEA,E-Commerce,Organic Search,2026-05-26,2026-12-07 20:12:00,salesforce_crm
+ACC-00255,KinetixCloud 255,billing@kinetixcloud255.example.com,SMB,EMEA,E-Commerce,Product-Led Viral,2026-09-20,2026-12-15 22:44:00,salesforce_crm
+ACC-00256,ScaleGroup 256,billing@scalegroup256.example.com,Enterprise,NA,HealthTech,Organic Search,2026-07-13,2026-12-22 02:46:00,salesforce_crm
+ACC-00257,ScaleGroup 257,billing@scalegroup257.example.com,Mid-Market,NA,,  Organic Search  ,2026-01-17,2026-12-11 16:31:00,salesforce_crm
+ACC-00258,ZenithTech 258,billing@zenithtech258.example.com,Enterprise,EMEA,E-Commerce,  Organic Search  ,2026-10-05,2026-12-14 06:16:00,salesforce_crm
+ACC-00259,KinetixGroup 259,billing@kinetixgroup259.example.com,SMB,NA,DevTools,Paid Search,2026-02-28,2026-08-03 12:43:00,salesforce_crm
+ACC-00260,BrightGroup 260,billing@brightgroup260.example.com,Mid-Market,apac,E-Commerce,Outbound Sales,2026-07-26,2026-12-13 01:34:00,salesforce_crm
+ACC-00261,KinetixGroup 261,billing@kinetixgroup261.example.com,SMB,U.S./NA,DevTools,  Paid Search  ,2026-01-04,2026-12-01 14:03:00,salesforce_crm
+ACC-00262,EdgeSolutions 262,billing@edgesolutions262.example.com,SMB,APAC,FinTech,Partner Referral,2025-03-18,2025-05-10 07:28:00,salesforce_crm
+ACC-00263,NovaSystems 263,billing@novasystems263.example.com,Mid-Market,EMEA,FinTech,Outbound Sales,2026-11-22,2026-12-21 12:58:00,salesforce_crm
+ACC-00264,JetDigital 264,billing@jetdigital264.example.com,Mid-Market,EMEA,EdTech,ORGANIC SEARCH,02/20/2026,2026-12-10 10:37:00,salesforce_crm
+ACC-00265,TempoSoftware 265,billing@temposoftware265.example.com,SMB,EMEA,HealthTech,Partner Referral,2025-04-08,2025-07-08 08:48:00,salesforce_crm
+ACC-00266,NovaWorks 266,billing@novaworks266.example.com,Mid-Market,APAC,Media,Outbound Sales,2025-04-11,2026-08-20 05:16:00,salesforce_crm
+ACC-00267,VectorCorp 267,billing@vectorcorp267.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-03-27,2026-12-24 10:16:00,salesforce_crm
+ACC-00268,KinetixDigital 268,billing@kinetixdigital268.example.com,SMB,EMEA,FinTech,outbound sales,2026-08-01,2026-12-05 01:20:00,salesforce_crm
+ACC-00269,GridGroup 269,billing@gridgroup269.example.com,Mid-Market,N.A.,Media,Product-Led Viral,2025-08-04,2026-07-05 12:35:00,salesforce_crm
+ACC-00270, KinetixTech 270 ,billing@kinetixtech270.example.com,SMB,N.A.,FinTech,Paid Search,2025-08-06,2026-12-01 13:52:00,salesforce_crm
+ACC-00271,PulseCorp 271,billing@pulsecorp271.example.com,SMB,EMEA,E-Commerce,  Outbound Sales  ,2026-03-28,2026-11-11 12:04:00,salesforce_crm
+ACC-00272, UnityWorks 272 ,billing@unityworks272.example.com,SMB,EMEA,FinTech,Partner Referral,2025-09-09,2026-12-05 09:22:00,salesforce_crm
+ACC-00273,PulseCloud 273,billing@pulsecloud273.example.com,Mid-Market,EMEA,FinTech,Paid Search,2026-01-21,2026-12-06 12:29:00,salesforce_crm
+ACC-00274,DataSolutions 274,billing@datasolutions274.example.com,SMB,EMEA,FinTech,Paid Search,2025-04-19,2025-10-08 12:12:00,salesforce_crm
+ACC-00275,TempoSolutions 275,billing@temposolutions275.example.com,SMB,U.S./NA,EdTech,Outbound Sales,2026-08-14,2026-12-23 21:04:00,salesforce_crm
+ACC-00276,HelixLabs 276,billing@helixlabs276.example.com,Enterprise,NA,Logistics,Paid Search,2025-05-14,2026-12-03 16:06:00,salesforce_crm
+ACC-00277,NovaSolutions 277,billing@novasolutions277.example.com,SMB,NA,,Product-Led Viral,26-05-2026,2026-12-07 18:34:00,salesforce_crm
+ACC-00278, WaveAI 278 ,billing@waveai278.example.com,SMB,NA,HealthTech,Organic Search,2026-07-07,2026-12-21 19:57:00,salesforce_crm
+ACC-00279,WaveSystems 279,billing@wavesystems279.example.com,Mid-Market,NA,DevTools,Organic Search,2025-03-20,2026-12-07 01:42:00,salesforce_crm
+ACC-00280,EdgeCorp 280,billing@edgecorp280.example.com,Enterprise,EMEA,HealthTech,OUTBOUND SALES,2026-02-13,2026-03-12 15:32:00,salesforce_crm
+ACC-00281,UnityNetworks 281,billing@unitynetworks281.example.com,SMB,APAC,DevTools,Partner Referral,2025-12-08,2026-12-16 06:25:00,salesforce_crm
+ACC-00282,HelixAI 282,billing@helixai282.example.com,Mid-Market,NA,DevTools,Outbound Sales,2026-05-20,2026-12-16 04:21:00,salesforce_crm
+ACC-00283,RelayLabs 283,billing@relaylabs283.example.com,SMB,U.S./NA,Media,Paid Search,2025-12-15,2026-02-04 21:19:00,salesforce_crm
+ACC-00284,RelayAI 284,billing@relayai284.example.com,SMB,NA,DevTools,Outbound Sales,2026-10-23,2026-12-09 06:51:00,salesforce_crm
+ACC-00285, VectorWorks 285 ,billing@vectorworks285.example.com,Mid-Market,NA,Logistics,Organic Search,01/19/2025,2025-09-02 01:33:00,salesforce_crm
+ACC-00286,KinetixNetworks 286,billing@kinetixnetworks286.example.com,Enterprise,NA,E-Commerce,Organic Search,2025-03-28,2026-12-09 21:00:00,salesforce_crm
+ACC-00287, CloudAnalytics 287 ,billing@cloudanalytics287.example.com,Mid-Market,LATAM,FinTech,Organic Search,2026-03-07,2026-12-17 04:34:00,salesforce_crm
+ACC-00288,CloudSolutions 288,billing@cloudsolutions288.example.com,SMB,APAC,DevTools,Paid Search,09-04-2026,2026-12-24 15:17:00,salesforce_crm
+ACC-00289, TempoHQ 289 ,billing@tempohq289.example.com,SMB,NA,null,Outbound Sales,2026-11-22,2026-12-11 14:15:00,salesforce_crm
+ACC-00290,MetricDigital 290,billing@metricdigital290.example.com,SMB,EMEA,FinTech,Organic Search,2025-11-02,2026-08-05 00:53:00,salesforce_crm
+ACC-00291,ScaleSolutions 291,billing@scalesolutions291.example.com,Mid-Market,NA,E-Commerce,product-led viral,21-06-2026,2026-12-09 22:33:00,salesforce_crm
+ACC-00292,GridSoftware 292,billing@gridsoftware292.example.com,Mid-Market,N.A.,Logistics,Paid Search,2026-08-10,2026-12-07 07:05:00,salesforce_crm
+ACC-00293,ScaleDigital 293,billing@scaledigital293.example.com,Enterprise,NA,FinTech,Paid Search,2026-12-09,2026-12-06 08:48:00,salesforce_crm
+ACC-00294,BrightAnalytics 294,billing@brightanalytics294.example.com,SMB,APAC,Logistics,Paid Search,2026-08-16,2026-12-20 03:28:00,salesforce_crm
+ACC-00295,NovaSolutions 295,billing@novasolutions295.example.com,SMB, North America ,Logistics,Organic Search,15-01-2026,2026-12-18 00:12:00,salesforce_crm
+ACC-00296,PulseWorks 296,,Mid-Market,APAC,DevTools,Outbound Sales,2025-09-22,2025-11-15 05:47:00,salesforce_crm
+ACC-00297,ZenithHQ 297,billing@zenithhq297.example.com,SMB,LATAM,Logistics,Paid Search,2025-05-02,2026-06-21 18:27:00,salesforce_crm
+ACC-00298,EdgeNetworks 298,billing@edgenetworks298.example.com,Mid-Market,NA,E-Commerce,Paid Search,2026-11-12,2026-12-15 19:43:00,salesforce_crm
+ACC-00299,QuantumDigital 299,billing@quantumdigital299.example.com,SMB,EMEA,EdTech,Outbound Sales,2026-09-05,2026-12-24 17:07:00,salesforce_crm
+ACC-00300,TempoAI 300,billing@tempoai300.example.com,Mid-Market,apac,DevTools,  Organic Search  ,01-06-2025,2026-12-06 08:32:00,salesforce_crm
+ACC-00301,CloudGroup 301,billing@cloudgroup301.example.com,SMB,LATAM,Logistics,paid search,2025-06-18,2025-07-03 02:11:00,salesforce_crm
+ACC-00302,UnityNetworks 302,billing@unitynetworks302.example.com,SMB,EMEA,HealthTech,Organic Search,2026-05-07,2026-12-14 11:44:00,salesforce_crm
+ACC-00303,GridHQ 303,billing@gridhq303.example.com,SMB,LATAM,E-Commerce,Partner Referral,2025-10-20,2026-02-05 13:15:00,salesforce_crm
+ACC-00304,CloudAnalytics 304,billing@cloudanalytics304.example.com,SMB,APAC,E-Commerce,Product-Led Viral,2026-08-19,2026-12-19 20:07:00,salesforce_crm
+ACC-00305,TempoDigital 305,billing@tempodigital305.example.com,SMB,EMEA,Logistics,Paid Search,2026-10-24,2026-12-07 18:51:00,salesforce_crm
+ACC-00306,EdgeSolutions 306,billing@edgesolutions306.example.com,Mid-Market,EMEA,FinTech,PAID SEARCH,2026-12-24,2026-12-02 21:28:00,salesforce_crm
+ACC-00307,ZenithSoftware 307,billing@zenithsoftware307.example.com,SMB,na,DevTools,Organic Search,2026-05-04,2026-12-12 18:05:00,salesforce_crm
+ACC-00308,ZenithCorp 308,billing@zenithcorp308.example.com,Enterprise,U.S./NA,E-Commerce,Product-Led Viral,2025-01-11,2026-12-21 12:44:00,salesforce_crm
+ACC-00309,PulseSoftware 309,billing@pulsesoftware309.example.com,SMB,APAC,FinTech,Paid Search,2026-01-27,2026-12-16 12:24:00,salesforce_crm
+ACC-00310, WaveAnalytics 310 ,billing@waveanalytics310.example.com,SMB, APAC ,FinTech,Organic Search,2026-06-08,2026-08-20 09:35:00,salesforce_crm
+ACC-00311,VectorNetworks 311,billing@vectornetworks311.example.com,SMB,NA,DevTools,Organic Search,11/01/2026,2026-12-13 07:02:00,salesforce_crm
+ACC-00312,FlowAI 312,billing@flowai312.example.com,Enterprise,na,DevTools,Product-Led Viral,12/14/2026,2026-12-04 13:57:00,salesforce_crm
+ACC-00313,VectorCloud 313,billing@vectorcloud313.example.com,Mid-Market,APAC,DevTools,Outbound Sales,10/10/2026,2026-12-22 01:46:00,salesforce_crm
+ACC-00314,LuminaAnalytics 314,billing@luminaanalytics314.example.com,SMB,NA,E-Commerce,Partner Referral,2025-11-04,2026-12-18 22:19:00,salesforce_crm
+ACC-00315,IonNetworks 315,billing@ionnetworks315.example.com,SMB,APAC,FinTech,Partner Referral,2026-04-24,2026-07-05 16:15:00,salesforce_crm
+ACC-00316,EdgeLabs 316,billing@edgelabs316.example.com,Enterprise,NA,EdTech,  Partner Referral  ,2025-06-03,2026-12-18 07:32:00,salesforce_crm
+ACC-00317,GridCorp 317,billing@gridcorp317.example.com,SMB,NA,E-Commerce,Outbound Sales,2026-04-26,2026-06-11 09:49:00,salesforce_crm
+ACC-00318,CloudNetworks 318,billing@cloudnetworks318.example.com,smb,NA,DevTools,Organic Search,07-04-2026,2026-12-18 06:55:00,salesforce_crm
+ACC-00319,KinetixAI 319,billing@kinetixai319.example.com,SMB,LATAM,null,Paid Search,2025-12-28,2026-02-06 22:13:00,salesforce_crm
+ACC-00320,DataHQ 320,billing@datahq320.example.com,Mid-Market,NA,E-Commerce,Organic Search,2026-01-07,2026-06-17 03:30:00,salesforce_crm
+ACC-00321,TempoTech 321,billing@tempotech321.example.com,SMB,NA,FinTech,Outbound Sales,2026-12-13,2026-12-13 08:44:00,salesforce_crm
+ACC-00322,UnityGroup 322,billing@unitygroup322.example.com,SMB,NA,DevTools,Paid Search,2025-11-21,2026-03-03 18:51:00,salesforce_crm
+ACC-00323, GridHQ 323 ,billing@gridhq323.example.com,SMB,NA,FinTech,Organic Search,2026-11-08,2026-12-17 17:31:00,salesforce_crm
+ACC-00324,DataGroup 324,,smb,APAC,FinTech,  Organic Search  ,2025-11-20,2026-03-11 04:53:00,salesforce_crm
+ACC-00325,NovaSystems 325,billing@novasystems325.example.com,SMB,LATAM,null,Product-Led Viral,2025-06-20,2026-04-04 16:57:00,salesforce_crm
+ACC-00326,FlowHQ 326,billing@flowhq326.example.com,Mid-Market,APAC,FinTech,paid search,2026-11-16,2026-12-16 00:21:00,salesforce_crm
+ACC-00327,WaveDigital 327,billing@wavedigital327.example.com,SMB,NA,HealthTech,Product-Led Viral,2026-11-04,2026-12-08 14:44:00,salesforce_crm
+ACC-00328,FlowNetworks 328,billing@flownetworks328.example.com,Mid-Market,EMEA,E-Commerce,Organic Search,2026-07-25,2026-12-01 08:21:00,salesforce_crm
+ACC-00329,ApexSoftware 329,billing@apexsoftware329.example.com,SMB,EMEA,E-Commerce,Outbound Sales,2025-09-11,2025-11-08 07:39:00,salesforce_crm
+ACC-00330,JetWorks 330,billing@jetworks330.example.com,Mid-Market,APAC,HealthTech,Outbound Sales,2026-04-13,2026-12-12 04:19:00,salesforce_crm
+ACC-00331,ZenithLabs 331,billing@zenithlabs331.example.com,Mid-Market,Europe,Media,PARTNER REFERRAL,2026-07-21,2026-12-07 07:40:00,salesforce_crm
+ACC-00332,KinetixAI 332,billing@kinetixai332.example.com,SMB,LATAM,E-Commerce,Partner Referral,2026-09-02,2026-12-07 05:30:00,salesforce_crm
+ACC-00333,CloudLabs 333,billing@cloudlabs333.example.com,Mid-Market,EMEA,Media,Outbound Sales,2025-04-04,2026-12-10 01:09:00,salesforce_crm
+ACC-00334, DataTech 334 ,billing@datatech334.example.com,Mid-Market,APAC,DevTools,Organic Search,2026-02-15,2026-12-20 18:37:00,salesforce_crm
+ACC-00335,BrightSoftware 335,billing@brightsoftware335.example.com,Mid-Market,NA,Media,Organic Search,2025-07-26,2026-03-03 09:07:00,salesforce_crm
+ACC-00336,TempoWorks 336,billing@tempoworks336.example.com,Enterprise,EMEA,DevTools,  Partner Referral  ,19-09-2025,2026-08-05 11:40:00,salesforce_crm
+ACC-00337,TempoLabs 337,billing@tempolabs337.example.com,SMB,APAC,N/A,Paid Search,2026-05-14,2026-10-24 17:00:00,salesforce_crm
+ACC-00338,UnityWorks 338,billing@unityworks338.example.com,Mid-Market,NA,FinTech,product-led viral,2026-03-07,2026-07-07 03:46:00,salesforce_crm
+ACC-00339,OrbitAI 339,billing@orbitai339.example.com,SMB,APAC,FinTech,Outbound Sales,2026-04-14,2026-06-09 21:10:00,salesforce_crm
+ACC-00340,MetricSystems 340,billing@metricsystems340.example.com,enterprise,APAC,DevTools,Outbound Sales,2025-04-04,2026-12-08 10:51:00,salesforce_crm
+ACC-00341,MetricNetworks 341,billing@metricnetworks341.example.com,SMB,EMEA,Logistics,Outbound Sales,2025-02-06,2026-12-24 16:34:00,salesforce_crm
+ACC-00342,HelixSolutions 342,billing@helixsolutions342.example.com,Mid-Market,NA,DevTools,Product-Led Viral,2026-11-27,2026-12-01 20:05:00,salesforce_crm
+ACC-00343, QuantumTech 343 ,billing@quantumtech343.example.com,Enterprise,NA,HealthTech,Paid Search,2026-07-17,2026-12-17 04:26:00,salesforce_crm
+ACC-00344,OrbitSolutions 344,billing@orbitsolutions344.example.com,SMB,LATAM,EdTech,Outbound Sales,07/10/2025,2026-07-14 17:52:00,salesforce_crm
+ACC-00345,UnityWorks 345,billing@unityworks345.example.com,Mid-Market,NA,HealthTech,Paid Search,2025-10-15,2026-06-19 13:32:00,salesforce_crm
+ACC-00346,LuminaSolutions 346,billing@luminasolutions346.example.com,Enterprise,NA,HealthTech,Partner Referral,2026-10-20,2026-12-10 05:42:00,salesforce_crm
+ACC-00347,BrightSoftware 347,,Mid-Market,latam,Logistics,Organic Search,12/02/2026,2026-12-11 03:03:00,salesforce_crm
+ACC-00348,QuantumNetworks 348,billing@quantumnetworks348.example.com,Enterprise,APAC,DevTools,Paid Search,2026-09-14,2026-12-08 14:14:00,salesforce_crm
+ACC-00349,TempoNetworks 349,billing@temponetworks349.example.com,SMB,NA,FinTech,Paid Search,2026-12-04,2026-12-16 07:08:00,salesforce_crm
+ACC-00350,IonHQ 350,billing@ionhq350.example.com,Enterprise,EMEA,FinTech,Outbound Sales,2025-10-07,2026-12-17 17:27:00,salesforce_crm
+ACC-00351,UnitySolutions 351,billing@unitysolutions351.example.com,smb,NA,N/A,Outbound Sales,2025-01-19,2025-11-18 13:40:00,salesforce_crm
+ACC-00352,IonSystems 352,billing@ionsystems352.example.com,smb,APAC,FinTech,Partner Referral,2025-02-12,2025-10-15 02:42:00,salesforce_crm
+ACC-00353,IonCloud 353,billing@ioncloud353.example.com,Mid-Market,APAC,FinTech,Paid Search,2026-11-28,2026-12-16 17:28:00,salesforce_crm
+ACC-00354,JetSoftware 354,billing@jetsoftware354.example.com,SMB,APAC,DevTools,ORGANIC SEARCH,2026-11-22,2026-12-23 21:16:00,salesforce_crm
+ACC-00355,WaveLabs 355,,Mid-Market,U.S./NA,,Paid Search,2026-03-10,2026-08-03 11:51:00,salesforce_crm
+ACC-00356,ScaleAI 356,billing@scaleai356.example.com,SMB,NA,FinTech,Product-Led Viral,2025-12-03,2026-12-04 00:28:00,salesforce_crm
+ACC-00357,VectorTech 357,billing@vectortech357.example.com,Mid-Market,APAC,E-Commerce,Paid Search,07/10/2025,2026-12-16 16:39:00,salesforce_crm
+ACC-00358,CloudSoftware 358,billing@cloudsoftware358.example.com,Enterprise,APAC,E-Commerce,Partner Referral,2026-03-06,2026-12-05 20:37:00,salesforce_crm
+ACC-00359,EdgeCloud 359,billing@edgecloud359.example.com,Mid-Market,EMEA,FinTech,ORGANIC SEARCH,2026-11-07,2026-12-08 12:43:00,salesforce_crm
+ACC-00360,BrightCorp 360,billing@brightcorp360.example.com,Mid-Market,NA,FinTech,Partner Referral,03/07/2026,2026-08-03 03:28:00,salesforce_crm
+ACC-00361,EdgeDigital 361,billing@edgedigital361.example.com,SMB,APAC,Media,Outbound Sales,2025-12-16,2026-06-11 14:37:00,salesforce_crm
+ACC-00362,WaveSystems 362,billing@wavesystems362.example.com,SMB,NA,DevTools,Organic Search,2025-08-21,2026-09-06 03:22:00,salesforce_crm
+ACC-00363,UnityWorks 363,billing@unityworks363.example.com,Mid-Market,NA,HealthTech,Organic Search,2026-04-02,2026-12-23 16:04:00,salesforce_crm
+ACC-00364,GridAI 364,billing@gridai364.example.com,Mid-Market,LATAM,Logistics,Product-Led Viral,2026-10-19,2026-12-12 06:17:00,salesforce_crm
+ACC-00365,ZenithLabs 365,billing@zenithlabs365.example.com,SMB,N.A.,E-Commerce,Organic Search,2026-04-10,2026-05-05 17:32:00,salesforce_crm
+ACC-00366,LuminaTech 366,billing@luminatech366.example.com,SMB,na,E-Commerce,  Partner Referral  ,01/22/2026,2026-04-03 04:09:00,salesforce_crm
+ACC-00367,PulseWorks 367,billing@pulseworks367.example.com,SMB,LATAM,DevTools,Outbound Sales,2026-08-25,2026-12-24 00:53:00,salesforce_crm
+ACC-00368,UnityLabs 368,billing@unitylabs368.example.com,SMB,EMEA,HealthTech,  Partner Referral  ,2026-03-11,2026-05-15 02:44:00,salesforce_crm
+ACC-00369,RelayGroup 369,billing@relaygroup369.example.com,smb, APAC ,Logistics,Organic Search,2026-07-16,2026-12-16 18:32:00,salesforce_crm
+ACC-00370,OrbitSoftware 370,billing@orbitsoftware370.example.com,SMB,NA,Media,Organic Search,20-04-2026,2026-05-04 03:45:00,salesforce_crm
+ACC-00371,RelayTech 371,billing@relaytech371.example.com,Mid-Market,NA,HealthTech,Outbound Sales,2025-06-03,2026-12-22 18:41:00,salesforce_crm
+ACC-00372,WaveGroup 372,billing@wavegroup372.example.com,SMB,NA,DevTools,Product-Led Viral,2026-12-26,2026-12-21 19:06:00,salesforce_crm
+ACC-00373,VectorGroup 373,billing@vectorgroup373.example.com,Mid-Market,NA,E-Commerce,OUTBOUND SALES,2026-01-01,2026-12-09 07:13:00,salesforce_crm
+ACC-00374,LuminaHQ 374,billing@luminahq374.example.com,SMB,NA,HealthTech,Partner Referral,2025-03-18,2026-12-17 16:06:00,salesforce_crm
+ACC-00375,DataNetworks 375,billing@datanetworks375.example.com,Enterprise,NA,E-Commerce,Outbound Sales,07-11-2026,2026-12-24 17:58:00,salesforce_crm
+ACC-00376,ScaleSystems 376,billing@scalesystems376.example.com,SMB,APAC,FinTech,Paid Search,2025-04-08,2025-06-11 08:57:00,salesforce_crm
+ACC-00377,HelixAnalytics 377,billing@helixanalytics377.example.com,Mid-Market,U.S./NA,FinTech,Paid Search,2026-07-22,2026-12-18 20:16:00,salesforce_crm
+ACC-00378,PulseTech 378,billing@pulsetech378.example.com,SMB,NA,Media,partner referral,2025-10-17,2026-12-14 06:22:00,salesforce_crm
+ACC-00379,ScaleSoftware 379,billing@scalesoftware379.example.com,SMB,EMEA,DevTools,Product-Led Viral,2026-10-12,2026-12-05 05:49:00,salesforce_crm
+ACC-00380,ZenithAI 380,billing@zenithai380.example.com,SMB,EMEA,Logistics,Product-Led Viral,07/10/2026,2026-09-24 22:35:00,salesforce_crm
+ACC-00381,VectorSystems 381,billing@vectorsystems381.example.com,SMB,APAC,E-Commerce,Product-Led Viral,10/09/2026,2026-12-06 04:22:00,salesforce_crm
+ACC-00382,TempoWorks 382,billing@tempoworks382.example.com,SMB,NA,DevTools,Paid Search,26-10-2025,2026-02-03 12:30:00,salesforce_crm
+ACC-00383,RelayCloud 383,,Mid-Market,N.A.,FinTech,Paid Search,2025-06-02,2026-07-04 18:40:00,salesforce_crm
+ACC-00384,BrightSoftware 384,billing@brightsoftware384.example.com,Enterprise,APAC,HealthTech,Outbound Sales,2026-02-27,2026-12-15 02:27:00,salesforce_crm
+ACC-00385,KinetixLabs 385,billing@kinetixlabs385.example.com,SMB,EMEA,Logistics,Outbound Sales,2025-04-04,2026-11-14 08:01:00,salesforce_crm
+ACC-00386,CloudAnalytics 386,billing@cloudanalytics386.example.com,SMB,EMEA,Media,Product-Led Viral,2025-09-07,2026-11-21 10:43:00,salesforce_crm
+ACC-00387,CloudCorp 387,billing@cloudcorp387.example.com,SMB,Latin America,E-Commerce,Product-Led Viral,2026-07-08,2026-10-04 13:54:00,salesforce_crm
+ACC-00388,LuminaTech 388,billing@luminatech388.example.com,SMB,na,Logistics,Outbound Sales,2025-10-08,2026-01-05 21:48:00,salesforce_crm
+ACC-00389,UnityDigital 389,billing@unitydigital389.example.com,SMB,EMEA,DevTools,Paid Search,2025-02-26,2025-04-01 15:49:00,salesforce_crm
+ACC-00390,LuminaCloud 390,billing@luminacloud390.example.com,Mid-Market,LATAM,E-Commerce,Paid Search,2026-08-14,2026-12-16 17:16:00,salesforce_crm
+ACC-00391,KinetixCorp 391,billing@kinetixcorp391.example.com,smb,NA,E-Commerce,Paid Search,2025-07-19,2025-10-11 08:31:00,salesforce_crm
+ACC-00392,ScaleSoftware 392,billing@scalesoftware392.example.com,SMB,EMEA,N/A,product-led viral,2026-11-03,2026-12-24 14:52:00,salesforce_crm
+ACC-00393,PulseGroup 393,billing@pulsegroup393.example.com,Enterprise,EMEA,HealthTech,Partner Referral,2025-04-11,2026-12-01 15:09:00,salesforce_crm
+ACC-00394,UnityAnalytics 394,billing@unityanalytics394.example.com,SMB,NA,Media,Organic Search,11-08-2025,2026-12-20 16:25:00,salesforce_crm
+ACC-00395,KinetixDigital 395,billing@kinetixdigital395.example.com,Mid-Market,EMEA,E-Commerce,Paid Search,2026-07-22,2026-12-04 03:23:00,salesforce_crm
+ACC-00396,HelixSystems 396,billing@helixsystems396.example.com,SMB,EMEA,E-Commerce,Outbound Sales,2026-12-01,2026-12-18 18:42:00,salesforce_crm
+ACC-00397,TempoCorp 397,billing@tempocorp397.example.com,SMB,EMEA,E-Commerce,Partner Referral,2025-11-17,2026-02-16 21:34:00,salesforce_crm
+ACC-00398,DataNetworks 398,billing@datanetworks398.example.com,Enterprise,NA,Media,Product-Led Viral,2025-04-10,2026-12-08 09:47:00,salesforce_crm
+ACC-00399,FlowSoftware 399,billing@flowsoftware399.example.com,Enterprise, APAC ,E-Commerce,Organic Search,09-11-2025,2026-12-15 10:01:00,salesforce_crm
+ACC-00400,LuminaGroup 400,billing@luminagroup400.example.com,Mid-Market,N.A.,DevTools,outbound sales,2026-02-08,2026-12-07 22:39:00,salesforce_crm
+ACC-00401,VectorDigital 401,billing@vectordigital401.example.com,SMB,EMEA,HealthTech,paid search,2026-04-08,2026-12-23 04:48:00,salesforce_crm
+ACC-00402,GridAnalytics 402,billing@gridanalytics402.example.com,SMB,NA,FinTech,PAID SEARCH,11/15/2026,2026-12-11 07:18:00,salesforce_crm
+ACC-00403,CloudTech 403,billing@cloudtech403.example.com,SMB, North America ,Logistics,Organic Search,2025-07-06,2026-12-04 10:21:00,salesforce_crm
+ACC-00404, KinetixGroup 404 ,,SMB,EMEA,Media,Organic Search,2026-11-06,2026-12-12 15:44:00,salesforce_crm
+ACC-00405,ScaleSystems 405,billing@scalesystems405.example.com,SMB,EMEA,DevTools,Outbound Sales,2026-07-08,2026-08-22 19:10:00,salesforce_crm
+ACC-00406,ApexAI 406,billing@apexai406.example.com,Enterprise,NA,N/A,Partner Referral,2025-12-23,2026-12-08 15:18:00,salesforce_crm
+ACC-00407,DataSoftware 407,,Enterprise,emea,HealthTech,Organic Search,2026-08-25,2026-12-09 08:01:00,salesforce_crm
+ACC-00408,VectorSolutions 408,billing@vectorsolutions408.example.com,Enterprise,na,E-Commerce,Outbound Sales,2026-04-28,2026-12-24 17:48:00,salesforce_crm
+ACC-00409,IonAI 409,billing@ionai409.example.com,SMB,EMEA,FinTech,Organic Search,02/24/2025,2026-12-08 00:42:00,salesforce_crm
+ACC-00410,JetHQ 410,billing@jethq410.example.com,Mid-Market,NA,DevTools,Partner Referral,2026-01-20,2026-12-07 21:57:00,salesforce_crm
+ACC-00411,RelayLabs 411,billing@relaylabs411.example.com,SMB,EMEA,Logistics,Organic Search,2026-05-09,2026-09-05 01:21:00,salesforce_crm
+ACC-00412,BrightAI 412,billing@brightai412.example.com,smb,APAC,EdTech,PAID SEARCH,2025-12-19,2026-03-13 20:28:00,salesforce_crm
+ACC-00413,MetricWorks 413,billing@metricworks413.example.com,Enterprise,APAC,FinTech,Organic Search,11-01-2026,2026-12-20 02:25:00,salesforce_crm
+ACC-00414,LuminaWorks 414,billing@luminaworks414.example.com,SMB,LATAM,DevTools,Paid Search,2025-11-13,2026-01-21 11:46:00,salesforce_crm
+ACC-00415,LuminaNetworks 415,billing@luminanetworks415.example.com,smb,NA,Media,paid search,2025-11-14,2026-02-13 18:30:00,salesforce_crm
+ACC-00416,JetCloud 416,billing@jetcloud416.example.com,Mid-Market,NA,EdTech,Paid Search,2026-07-18,2026-12-18 05:01:00,salesforce_crm
+ACC-00417,QuantumTech 417,billing@quantumtech417.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-06-08,2026-12-06 07:24:00,salesforce_crm
+ACC-00418, DataNetworks 418 ,billing@datanetworks418.example.com,Mid-Market,NA,FinTech,Organic Search,2025-03-12,2026-12-13 10:51:00,salesforce_crm
+ACC-00419,PulseDigital 419,,Mid-Market,Asia-Pacific,DevTools,Product-Led Viral,2025-01-28,2026-03-08 22:04:00,salesforce_crm
+ACC-00420,KinetixHQ 420,billing@kinetixhq420.example.com,Mid-Market,EMEA,Logistics,Partner Referral,2025-09-09,2026-12-19 01:49:00,salesforce_crm
+ACC-00421,BrightLabs 421,billing@brightlabs421.example.com,SMB,EMEA,EdTech,PARTNER REFERRAL,2026-11-26,2026-12-24 14:06:00,salesforce_crm
+ACC-00422,MetricNetworks 422,billing@metricnetworks422.example.com,Mid-Market,APAC,HealthTech,Product-Led Viral,2025-11-03,2026-12-18 07:07:00,salesforce_crm
+ACC-00423,JetAI 423,billing@jetai423.example.com,Mid-Market, APAC ,N/A,Paid Search,13-12-2025,2026-03-18 02:01:00,salesforce_crm
+ACC-00424,HelixSystems 424,billing@helixsystems424.example.com,SMB,NA,HealthTech,Paid Search,2025-10-13,2025-12-07 07:14:00,salesforce_crm
+ACC-00425,HelixAI 425,billing@helixai425.example.com,SMB,APAC,EdTech,Paid Search,2025-11-13,2026-12-15 13:00:00,salesforce_crm
+ACC-00426,FlowDigital 426,billing@flowdigital426.example.com,Enterprise,NA,FinTech,Organic Search,2025-04-10,2026-12-14 15:45:00,salesforce_crm
+ACC-00427,HelixCloud 427,billing@helixcloud427.example.com,SMB,EMEA,Logistics,Product-Led Viral,2026-11-21,2026-12-02 22:29:00,salesforce_crm
+ACC-00428,NovaSystems 428,billing@novasystems428.example.com,SMB,EMEA,DevTools,  Partner Referral  ,2026-04-27,2026-12-24 08:41:00,salesforce_crm
+ACC-00429,PulseSystems 429,billing@pulsesystems429.example.com,Enterprise,APAC,DevTools,Paid Search,2025-01-09,2026-12-21 00:39:00,salesforce_crm
+ACC-00430,MetricSolutions 430,billing@metricsolutions430.example.com,SMB,EMEA,Media,Partner Referral,2026-10-02,2026-12-04 19:14:00,salesforce_crm
+ACC-00431,FlowHQ 431,billing@flowhq431.example.com,SMB,EMEA,HealthTech,Outbound Sales,2026-02-17,2026-05-13 17:37:00,salesforce_crm
+ACC-00432,PulseCorp 432,billing@pulsecorp432.example.com,SMB,APAC,E-Commerce,Product-Led Viral,2026-07-17,2026-12-24 04:35:00,salesforce_crm
+ACC-00433,KinetixSoftware 433,billing@kinetixsoftware433.example.com,Enterprise,APAC,Logistics,PRODUCT-LED VIRAL,2025-04-07,2026-12-09 20:26:00,salesforce_crm
+ACC-00434,ApexSoftware 434,billing@apexsoftware434.example.com,SMB,EMEA,DevTools,Product-Led Viral,2025-08-27,2026-12-03 16:58:00,salesforce_crm
+ACC-00435,ApexDigital 435,billing@apexdigital435.example.com,Mid-Market,EMEA,HealthTech,Organic Search,2026-11-02,2026-12-09 20:10:00,salesforce_crm
+ACC-00436,EdgeCorp 436,billing@edgecorp436.example.com,Mid-Market,EMEA,HealthTech,  Organic Search  ,2026-12-18,2026-12-21 05:31:00,salesforce_crm
+ACC-00437,NovaGroup 437,billing@novagroup437.example.com,smb,APAC,HealthTech,Outbound Sales,2025-11-07,2026-05-20 01:46:00,salesforce_crm
+ACC-00438,VectorNetworks 438,billing@vectornetworks438.example.com,SMB, EMEA ,HealthTech,Organic Search,2026-10-08,2026-12-14 22:39:00,salesforce_crm
+ACC-00439,LuminaTech 439,billing@luminatech439.example.com,SMB,NA,Media,Product-Led Viral,2026-07-21,2026-12-23 22:11:00,salesforce_crm
+ACC-00440,LuminaTech 440,billing@luminatech440.example.com,smb,APAC,DevTools,Organic Search,01/17/2026,2026-12-21 18:44:00,salesforce_crm
+ACC-00441,JetCloud 441,billing@jetcloud441.example.com,SMB,APAC,E-Commerce,Organic Search,2026-09-19,2026-12-21 14:05:00,salesforce_crm
+ACC-00442,GridDigital 442,billing@griddigital442.example.com,SMB,NA,Media,Product-Led Viral,2025-12-12,2026-09-06 16:40:00,salesforce_crm
+ACC-00443,HelixTech 443,billing@helixtech443.example.com,SMB,NA,DevTools,Outbound Sales,2025-06-16,2026-06-14 02:24:00,salesforce_crm
+ACC-00444,ZenithCloud 444,billing@zenithcloud444.example.com,SMB,LATAM,Logistics,ORGANIC SEARCH,2026-07-13,2026-10-14 13:03:00,salesforce_crm
+ACC-00445,EdgeSystems 445,billing@edgesystems445.example.com,SMB,APAC,Media,Paid Search,12/23/2026,2026-12-10 17:32:00,salesforce_crm
+ACC-00446,VectorCloud 446,billing@vectorcloud446.example.com,SMB,U.S./NA,HealthTech,OUTBOUND SALES,2025-02-24,2026-12-10 12:49:00,salesforce_crm
+ACC-00447,JetLabs 447,billing@jetlabs447.example.com,Enterprise,NA,FinTech,Organic Search,2026-10-11,2026-12-22 16:45:00,salesforce_crm
+ACC-00448,HelixLabs 448,billing@helixlabs448.example.com,SMB,NA,DevTools,Paid Search,2026-06-24,2026-12-14 01:56:00,salesforce_crm
+ACC-00449,EdgeWorks 449,billing@edgeworks449.example.com,SMB,EMEA,null,Paid Search,2026-09-19,2026-12-13 22:39:00,salesforce_crm
+ACC-00450,GridDigital 450,billing@griddigital450.example.com,Mid-Market,APAC,FinTech,Paid Search,2025-12-09,2026-12-12 11:15:00,salesforce_crm
+ACC-00451,ZenithTech 451,billing@zenithtech451.example.com,mid-market,emea,Logistics,Paid Search,2026-02-19,2026-09-15 18:37:00,salesforce_crm
+ACC-00452,EdgeSystems 452,billing@edgesystems452.example.com,Mid-Market,U.S./NA,HealthTech,Organic Search,2025-12-24,2026-12-03 00:06:00,salesforce_crm
+ACC-00453, DataCorp 453 ,billing@datacorp453.example.com,Enterprise,NA,null,Product-Led Viral,2025-01-27,2026-12-17 12:38:00,salesforce_crm
+ACC-00454,HelixSoftware 454,billing@helixsoftware454.example.com,Enterprise,EMEA,null,Partner Referral,2025-08-21,2026-12-24 12:21:00,salesforce_crm
+ACC-00455,EdgeAI 455,billing@edgeai455.example.com,SMB,LATAM,FinTech,Paid Search,2025-03-19,2025-04-18 13:54:00,salesforce_crm
+ACC-00456,LuminaAI 456,billing@luminaai456.example.com,Mid-Market,NA,DevTools,Organic Search,2026-08-03,2026-12-21 11:32:00,salesforce_crm
+ACC-00457,OrbitNetworks 457,billing@orbitnetworks457.example.com,SMB,NA,E-Commerce,Organic Search,2026-05-08,2026-07-09 21:45:00,salesforce_crm
+ACC-00458,UnityAI 458,billing@unityai458.example.com,Mid-Market,LATAM,Media,OUTBOUND SALES,2026-08-28,2026-12-22 04:42:00,salesforce_crm
+ACC-00459,ZenithCorp 459,billing@zenithcorp459.example.com,smb,EMEA,FinTech,Paid Search,2026-03-21,2026-04-23 15:01:00,salesforce_crm
+ACC-00460,MetricAI 460,billing@metricai460.example.com,SMB,NA,HealthTech,Paid Search,2026-11-04,2026-12-04 20:20:00,salesforce_crm
+ACC-00461,ApexAnalytics 461,billing@apexanalytics461.example.com,SMB,NA,DevTools,Paid Search,2025-12-04,2026-12-03 20:29:00,salesforce_crm
+ACC-00462,OrbitHQ 462,billing@orbithq462.example.com,SMB,NA,HealthTech,Organic Search,2025-01-07,2026-12-21 22:01:00,salesforce_crm
+ACC-00463,HelixDigital 463,billing@helixdigital463.example.com,SMB,NA,FinTech,Organic Search,12/20/2025,2026-01-06 15:57:00,salesforce_crm
+ACC-00464,KinetixAnalytics 464,billing@kinetixanalytics464.example.com,enterprise, APAC ,FinTech,Paid Search,2025-12-23,2026-12-18 05:33:00,salesforce_crm
+ACC-00465,JetSolutions 465,billing@jetsolutions465.example.com,mid-market,NA,HealthTech,Partner Referral,2025-04-01,2026-08-12 16:48:00,salesforce_crm
+ACC-00466, QuantumSolutions 466 ,billing@quantumsolutions466.example.com,SMB,APAC,FinTech,organic search,11-04-2025,2025-05-19 05:43:00,salesforce_crm
+ACC-00467,CloudTech 467,billing@cloudtech467.example.com,SMB,APAC,DevTools,Paid Search,2026-10-02,2026-12-07 20:54:00,salesforce_crm
+ACC-00468,UnityNetworks 468,billing@unitynetworks468.example.com,SMB,NA,FinTech,Paid Search,12/17/2026,2026-12-14 12:40:00,salesforce_crm
+ACC-00469,PulseDigital 469,billing@pulsedigital469.example.com,Mid-Market,APAC,DevTools,Paid Search,2025-06-02,2026-10-15 19:28:00,salesforce_crm
+ACC-00470,KinetixNetworks 470,billing@kinetixnetworks470.example.com,SMB,NA,FinTech,Product-Led Viral,2026-03-27,2026-12-24 18:16:00,salesforce_crm
+ACC-00471,QuantumSoftware 471,billing@quantumsoftware471.example.com,Mid-Market,EMEA,DevTools,Partner Referral,2026-07-15,2026-12-02 05:03:00,salesforce_crm
+ACC-00472,NovaWorks 472,billing@novaworks472.example.com,Mid-Market,NA,HealthTech,Organic Search,2025-01-08,2026-12-06 04:55:00,salesforce_crm
+ACC-00473,EdgeNetworks 473,billing@edgenetworks473.example.com,SMB,NA,EdTech,Organic Search,2026-10-12,2026-12-01 00:43:00,salesforce_crm
+ACC-00474,VectorHQ 474,billing@vectorhq474.example.com,Enterprise,EMEA,DevTools,Paid Search,2026-01-10,2026-07-09 15:00:00,salesforce_crm
+ACC-00475,FlowDigital 475,billing@flowdigital475.example.com,SMB,NA,DevTools,Organic Search,2026-03-19,2026-12-03 21:07:00,salesforce_crm
+ACC-00476,IonSolutions 476,billing@ionsolutions476.example.com,Mid-Market,NA,FinTech,Paid Search,2026-06-07,2026-12-09 11:14:00,salesforce_crm
+ACC-00477,ZenithNetworks 477,billing@zenithnetworks477.example.com,Mid-Market,NA,HealthTech,Product-Led Viral,09/02/2025,2026-12-24 07:04:00,salesforce_crm
+ACC-00478,ZenithSolutions 478,billing@zenithsolutions478.example.com,SMB,NA,HealthTech,Organic Search,2025-06-12,2025-12-09 22:32:00,salesforce_crm
+ACC-00479,FlowDigital 479,billing@flowdigital479.example.com,SMB,EMEA,DevTools,Partner Referral,2025-01-12,2025-02-15 17:13:00,salesforce_crm
+ACC-00480,DataCloud 480,billing@datacloud480.example.com,SMB,emea,N/A,  Paid Search  ,07-06-2026,2026-07-24 20:18:00,salesforce_crm
+ACC-00481,GridCloud 481,billing@gridcloud481.example.com,Mid-Market,APAC,Media,Paid Search,2026-08-11,2026-12-17 05:14:00,salesforce_crm
+ACC-00482,HelixHQ 482,billing@helixhq482.example.com,SMB,APAC,DevTools,Organic Search,2026-03-08,2026-12-03 22:46:00,salesforce_crm
+ACC-00483,PulseSoftware 483,billing@pulsesoftware483.example.com,SMB,EMEA,N/A,Paid Search,2025-08-11,2026-11-08 06:36:00,salesforce_crm
+ACC-00484,CloudCloud 484,billing@cloudcloud484.example.com,SMB,APAC,DevTools,Paid Search,2026-12-22,2026-12-19 14:15:00,salesforce_crm
+ACC-00485,MetricSoftware 485,billing@metricsoftware485.example.com,SMB,N.A.,DevTools,Paid Search,18-05-2026,2026-09-10 02:53:00,salesforce_crm
+ACC-00486,QuantumSolutions 486,billing@quantumsolutions486.example.com,Mid-Market,NA,HealthTech,Paid Search,2026-11-09,2026-12-22 13:56:00,salesforce_crm
+ACC-00487, ZenithWorks 487 ,billing@zenithworks487.example.com,SMB,NA,N/A,Product-Led Viral,2026-07-27,2026-12-24 17:30:00,salesforce_crm
+ACC-00488,GridHQ 488,billing@gridhq488.example.com,SMB,APAC,FinTech,Paid Search,2025-09-09,2025-10-02 01:38:00,salesforce_crm
+ACC-00489,KinetixNetworks 489,billing@kinetixnetworks489.example.com,Mid-Market,N.A.,E-Commerce,Organic Search,2025-05-23,2026-12-09 00:17:00,salesforce_crm
+ACC-00490,UnityNetworks 490,billing@unitynetworks490.example.com,SMB,NA,FinTech,Partner Referral,2026-06-25,2026-08-01 08:39:00,salesforce_crm
+ACC-00491,KinetixSoftware 491,billing@kinetixsoftware491.example.com,Mid-Market,LATAM,E-Commerce,Partner Referral,09/17/2025,2026-12-11 17:49:00,salesforce_crm
+ACC-00492,PulseAnalytics 492,billing@pulseanalytics492.example.com,SMB,NA,Logistics,Product-Led Viral,2026-07-28,2026-12-22 05:53:00,salesforce_crm
+ACC-00493,KinetixDigital 493,billing@kinetixdigital493.example.com,SMB,LATAM,EdTech,PAID SEARCH,08/04/2026,2026-12-10 08:30:00,salesforce_crm
+ACC-00494,CloudAnalytics 494,billing@cloudanalytics494.example.com,Mid-Market,EMEA,EdTech,Product-Led Viral,2025-07-08,2026-04-24 20:01:00,salesforce_crm
+ACC-00495,FlowSystems 495,billing@flowsystems495.example.com,Enterprise,EMEA,E-Commerce,Product-Led Viral,2026-01-10,2026-12-05 19:31:00,salesforce_crm
+ACC-00496, MetricNetworks 496 ,billing@metricnetworks496.example.com,SMB,NA,HealthTech,PRODUCT-LED VIRAL,2025-03-10,2025-06-24 15:53:00,salesforce_crm
+ACC-00497,KinetixDigital 497,billing@kinetixdigital497.example.com,SMB,EMEA,EdTech,PRODUCT-LED VIRAL,2026-07-15,2026-08-08 05:57:00,salesforce_crm
+ACC-00498,FlowDigital 498,billing@flowdigital498.example.com,SMB,NA,DevTools,Partner Referral,2026-02-22,2026-12-21 22:19:00,salesforce_crm
+ACC-00499,EdgeLabs 499,billing@edgelabs499.example.com,SMB,NA,DevTools,Paid Search,2025-12-18,2026-03-23 05:14:00,salesforce_crm
+ACC-00500,EdgeSoftware 500,billing@edgesoftware500.example.com,Mid-Market,NA,DevTools,PAID SEARCH,2025-01-19,2025-04-24 04:52:00,salesforce_crm
+ACC-00501,LuminaCorp 501,,SMB,latam,Logistics,Organic Search,2025-05-27,2026-12-11 02:09:00,salesforce_crm
+ACC-00502,CloudAnalytics 502,billing@cloudanalytics502.example.com,SMB,EMEA,EdTech,Organic Search,2025-03-02,2026-12-19 05:22:00,salesforce_crm
+ACC-00503,RelayHQ 503,billing@relayhq503.example.com,SMB,EMEA,HealthTech,Organic Search,2026-07-21,2026-12-05 09:40:00,salesforce_crm
+ACC-00504,OrbitSolutions 504,billing@orbitsolutions504.example.com,Mid-Market, North America ,Logistics,Organic Search,2026-02-25,2026-08-16 11:52:00,salesforce_crm
+ACC-00505,RelayCorp 505,billing@relaycorp505.example.com,SMB,LATAM,FinTech,Partner Referral,2026-07-04,2026-10-07 09:33:00,salesforce_crm
+ACC-00506,UnityHQ 506,billing@unityhq506.example.com,SMB,EMEA,Media,Paid Search,2025-10-27,2025-11-12 01:08:00,salesforce_crm
+ACC-00507,NovaAI 507,billing@novaai507.example.com,SMB,APAC,DevTools,Organic Search,2026-09-11,2026-10-03 14:36:00,salesforce_crm
+ACC-00508,OrbitSystems 508,,Mid-Market,NA,EdTech,Product-Led Viral,2025-11-24,2026-12-12 22:24:00,salesforce_crm
+ACC-00509,MetricWorks 509,billing@metricworks509.example.com,Mid-Market,LATAM,E-Commerce,Paid Search,2025-09-05,2026-05-21 10:57:00,salesforce_crm
+ACC-00510,BrightNetworks 510,billing@brightnetworks510.example.com,mid-market,EMEA,FinTech,Product-Led Viral,09/16/2025,2026-10-07 22:48:00,salesforce_crm
+ACC-00511,VectorTech 511,billing@vectortech511.example.com,SMB,EMEA,Logistics,Outbound Sales,04/04/2026,2026-11-19 01:18:00,salesforce_crm
+ACC-00512,ScaleTech 512,billing@scaletech512.example.com,SMB,NA,FinTech,Paid Search,2025-09-12,2026-12-09 13:55:00,salesforce_crm
+ACC-00513,JetSoftware 513,billing@jetsoftware513.example.com,SMB,APAC,Media,Organic Search,2025-11-06,2026-01-09 18:33:00,salesforce_crm
+ACC-00514,BrightTech 514,billing@brighttech514.example.com,SMB,emea,FinTech,Outbound Sales,2025-11-26,2026-07-15 02:38:00,salesforce_crm
+ACC-00515,EdgeTech 515,billing@edgetech515.example.com,Mid-Market,NA,FinTech,Paid Search,2026-10-28,2026-12-22 11:14:00,salesforce_crm
+ACC-00516,GridWorks 516,billing@gridworks516.example.com,SMB,NA,Media,Paid Search,2025-11-28,2026-03-04 22:36:00,salesforce_crm
+ACC-00517,VectorWorks 517,billing@vectorworks517.example.com,Enterprise,latam,FinTech,Organic Search,2025-02-24,2026-12-21 05:26:00,salesforce_crm
+ACC-00518,PulseTech 518,billing@pulsetech518.example.com,Mid-Market,EMEA,Logistics,PAID SEARCH,2025-09-09,2026-06-15 03:17:00,salesforce_crm
+ACC-00519,MetricSolutions 519,billing@metricsolutions519.example.com,SMB,NA,HealthTech,Outbound Sales,2026-04-22,2026-11-23 14:51:00,salesforce_crm
+ACC-00520,ScaleCorp 520,billing@scalecorp520.example.com,Mid-Market,LATAM,Media,Paid Search,2026-06-16,2026-12-19 04:00:00,salesforce_crm
+ACC-00521,VectorDigital 521,billing@vectordigital521.example.com,smb,NA,EdTech,Product-Led Viral,2026-09-06,2026-12-15 17:42:00,salesforce_crm
+ACC-00522,ScaleSoftware 522,billing@scalesoftware522.example.com,Mid-Market,EMEA,E-Commerce,Organic Search,2026-02-27,2026-12-11 18:41:00,salesforce_crm
+ACC-00523,IonGroup 523,billing@iongroup523.example.com,SMB,NA,FinTech,Paid Search,2025-12-15,2026-09-20 15:56:00,salesforce_crm
+ACC-00524,ZenithHQ 524,billing@zenithhq524.example.com,SMB,NA,FinTech,Paid Search,2026-12-25,2026-12-02 12:14:00,salesforce_crm
+ACC-00525,OrbitDigital 525,billing@orbitdigital525.example.com,Mid-Market,Asia-Pacific,FinTech,Product-Led Viral,2026-09-25,2026-12-01 04:00:00,salesforce_crm
+ACC-00526,JetLabs 526,billing@jetlabs526.example.com,SMB,NA,Media,Partner Referral,2026-10-19,2026-12-19 17:50:00,salesforce_crm
+ACC-00527,IonDigital 527,billing@iondigital527.example.com,SMB,NA,E-Commerce,Product-Led Viral,2025-12-09,2026-12-06 15:18:00,salesforce_crm
+ACC-00528,MetricCorp 528,billing@metriccorp528.example.com,Mid-Market,EMEA,E-Commerce,Paid Search,2025-12-23,2026-12-10 05:03:00,salesforce_crm
+ACC-00529,VectorNetworks 529,billing@vectornetworks529.example.com,SMB,NA,FinTech,ORGANIC SEARCH,2025-03-23,2026-07-24 11:52:00,salesforce_crm
+ACC-00530, GridAnalytics 530 ,,SMB,EMEA,HealthTech,Product-Led Viral,2025-02-22,2026-12-23 11:10:00,salesforce_crm
+ACC-00531,FlowNetworks 531,billing@flownetworks531.example.com,Mid-Market,NA,Media,Product-Led Viral,2026-12-23,2026-12-18 11:43:00,salesforce_crm
+ACC-00532,LuminaWorks 532,billing@luminaworks532.example.com,Mid-Market,NA,EdTech,Partner Referral,2026-09-01,2026-12-24 21:57:00,salesforce_crm
+ACC-00533,WaveWorks 533,billing@waveworks533.example.com,SMB,EMEA,,Paid Search,2026-03-01,2026-04-05 17:43:00,salesforce_crm
+ACC-00534,WaveHQ 534,billing@wavehq534.example.com,SMB,NA,DevTools,Outbound Sales,2025-02-12,2025-09-06 09:51:00,salesforce_crm
+ACC-00535,BrightSolutions 535,billing@brightsolutions535.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-12-05,2026-12-14 16:27:00,salesforce_crm
+ACC-00536,LuminaAnalytics 536,billing@luminaanalytics536.example.com,SMB,NA,Media,Product-Led Viral,2026-04-04,2026-12-21 15:20:00,salesforce_crm
+ACC-00537,WaveGroup 537,billing@wavegroup537.example.com,Mid-Market,EMEA,E-Commerce,Organic Search,2026-11-26,2026-12-10 17:24:00,salesforce_crm
+ACC-00538,PulseSoftware 538,billing@pulsesoftware538.example.com,SMB,NA,E-Commerce,Paid Search,2025-12-06,2026-05-24 03:10:00,salesforce_crm
+ACC-00539,TempoSolutions 539,billing@temposolutions539.example.com,SMB,EMEA,HealthTech,Outbound Sales,2026-10-24,2026-11-10 11:55:00,salesforce_crm
+ACC-00540,CloudAnalytics 540,billing@cloudanalytics540.example.com,SMB,NA,HealthTech,Organic Search,2025-01-23,2026-12-17 13:53:00,salesforce_crm
+ACC-00541,VectorSystems 541,,smb,EMEA,FinTech,Partner Referral,2025-12-14,2026-04-20 08:26:00,salesforce_crm
+ACC-00542,RelaySoftware 542,billing@relaysoftware542.example.com,Enterprise, APAC ,E-Commerce,Outbound Sales,24-07-2026,2026-12-20 09:11:00,salesforce_crm
+ACC-00543,ZenithHQ 543,billing@zenithhq543.example.com,Mid-Market,NA,FinTech,Paid Search,2025-06-21,2025-10-17 05:09:00,salesforce_crm
+ACC-00544,BrightGroup 544,billing@brightgroup544.example.com,SMB,U.S./NA,Media,Organic Search,2025-11-14,2026-04-13 06:52:00,salesforce_crm
+ACC-00545,ZenithSolutions 545,billing@zenithsolutions545.example.com,SMB,NA,Logistics,Organic Search,2025-04-18,2025-07-11 17:50:00,salesforce_crm
+ACC-00546,LuminaLabs 546,billing@luminalabs546.example.com,Enterprise,NA,E-Commerce,Paid Search,12/08/2026,2026-12-01 08:39:00,salesforce_crm
+ACC-00547,OrbitGroup 547,billing@orbitgroup547.example.com,SMB,EMEA,Media,Partner Referral,2026-10-03,2026-11-18 06:12:00,salesforce_crm
+ACC-00548,RelayCorp 548,billing@relaycorp548.example.com,Mid-Market,EMEA,DevTools,  Organic Search  ,04/13/2025,2025-07-13 13:05:00,salesforce_crm
+ACC-00549,GridCorp 549,billing@gridcorp549.example.com,mid-market,NA,DevTools,Organic Search,27-03-2025,2025-05-14 02:58:00,salesforce_crm
+ACC-00550,RelayAI 550,billing@relayai550.example.com,Mid-Market,EMEA,Media,Product-Led Viral,2026-07-25,2026-12-01 03:18:00,salesforce_crm
+ACC-00551,LuminaTech 551,billing@luminatech551.example.com,SMB,NA,Logistics,Product-Led Viral,2026-01-03,2026-07-09 12:14:00,salesforce_crm
+ACC-00552,GridGroup 552,,SMB,NA,Logistics,Paid Search,2026-04-26,2026-12-12 00:26:00,salesforce_crm
+ACC-00553,BrightWorks 553,billing@brightworks553.example.com,SMB,apac,Logistics,outbound sales,2026-11-17,2026-12-17 16:47:00,salesforce_crm
+ACC-00554,RelayDigital 554,billing@relaydigital554.example.com,mid-market,NA,E-Commerce,Paid Search,27-09-2026,2026-12-17 13:12:00,salesforce_crm
+ACC-00555,NovaWorks 555,billing@novaworks555.example.com,SMB,APAC,FinTech,Partner Referral,2026-09-17,2026-12-02 19:50:00,salesforce_crm
+ACC-00556,KinetixSolutions 556,billing@kinetixsolutions556.example.com,SMB,Europe,E-Commerce,Partner Referral,2026-06-09,2026-12-22 17:12:00,salesforce_crm
+ACC-00557,UnityHQ 557,billing@unityhq557.example.com,SMB,NA,DevTools,PAID SEARCH,2026-01-24,2026-09-16 12:46:00,salesforce_crm
+ACC-00558,ApexCorp 558,billing@apexcorp558.example.com,SMB,NA,FinTech,Outbound Sales,07/07/2025,2025-10-16 11:26:00,salesforce_crm
+ACC-00559,ScaleCorp 559,billing@scalecorp559.example.com,SMB,EMEA,FinTech,Paid Search,2025-02-15,2025-11-14 21:58:00,salesforce_crm
+ACC-00560,PulseSystems 560,billing@pulsesystems560.example.com,Mid-Market,LATAM,DevTools,Partner Referral,2026-07-15,2026-12-01 06:16:00,salesforce_crm
+ACC-00561,DataDigital 561,billing@datadigital561.example.com,SMB,NA,E-Commerce,ORGANIC SEARCH,08/14/2026,2026-12-19 10:15:00,salesforce_crm
+ACC-00562,KinetixAnalytics 562,billing@kinetixanalytics562.example.com,SMB,na,HealthTech,Paid Search,09-11-2026,2026-12-12 03:42:00,salesforce_crm
+ACC-00563,QuantumCloud 563,billing@quantumcloud563.example.com,SMB,NA,Logistics,  Paid Search  ,2026-08-08,2026-12-12 06:27:00,salesforce_crm
+ACC-00564,VectorTech 564,billing@vectortech564.example.com,SMB,NA,E-Commerce,Paid Search,2026-08-12,2026-10-10 09:29:00,salesforce_crm
+ACC-00565,CloudSoftware 565,billing@cloudsoftware565.example.com,SMB,EMEA,DevTools,Paid Search,2025-09-13,2026-01-16 03:30:00,salesforce_crm
+ACC-00566,FlowHQ 566,billing@flowhq566.example.com,SMB,APAC,HealthTech,Organic Search,07-06-2026,2026-07-19 11:37:00,salesforce_crm
+ACC-00567,QuantumAI 567,billing@quantumai567.example.com,SMB,EMEA,Logistics,Paid Search,2026-05-15,2026-10-15 08:50:00,salesforce_crm
+ACC-00568,NovaDigital 568,billing@novadigital568.example.com,Mid-Market,EMEA,DevTools,Partner Referral,2026-06-09,2026-12-16 14:29:00,salesforce_crm
+ACC-00569,DataGroup 569,billing@datagroup569.example.com,Mid-Market,NA,E-Commerce,Paid Search,2026-02-08,2026-12-19 00:32:00,salesforce_crm
+ACC-00570,NovaSoftware 570,billing@novasoftware570.example.com,Mid-Market,NA,null,Paid Search,2026-09-22,2026-12-11 14:03:00,salesforce_crm
+ACC-00571,DataSoftware 571,billing@datasoftware571.example.com,Mid-Market,NA,E-Commerce,Organic Search,2025-09-07,2026-12-02 19:19:00,salesforce_crm
+ACC-00572,PulseCloud 572,billing@pulsecloud572.example.com,mid-market,NA,Logistics,Paid Search,2025-09-22,2026-01-12 04:26:00,salesforce_crm
+ACC-00573, BrightSoftware 573 ,billing@brightsoftware573.example.com,Mid-Market,LATAM,Media,PRODUCT-LED VIRAL,2025-08-28,2026-12-13 22:11:00,salesforce_crm
+ACC-00574,ScaleCorp 574,billing@scalecorp574.example.com,SMB,NA,Media,Product-Led Viral,2026-07-13,2026-12-09 17:21:00,salesforce_crm
+ACC-00575,CloudSystems 575,,Mid-Market,apac,DevTools,Paid Search,2026-04-16,2026-08-08 16:58:00,salesforce_crm
+ACC-00576,LuminaSystems 576,billing@luminasystems576.example.com,SMB,Europe,Logistics,PRODUCT-LED VIRAL,11/02/2025,2026-06-08 00:01:00,salesforce_crm
+ACC-00577,RelayCloud 577,billing@relaycloud577.example.com,Mid-Market,APAC,Logistics,Partner Referral,2026-09-01,2026-12-10 03:56:00,salesforce_crm
+ACC-00578,HelixNetworks 578,billing@helixnetworks578.example.com,Mid-Market,NA,FinTech,Product-Led Viral,07/27/2025,2026-07-11 04:42:00,salesforce_crm
+ACC-00579,JetGroup 579,billing@jetgroup579.example.com,Enterprise,APAC,E-Commerce,Paid Search,15-06-2026,2026-12-17 17:49:00,salesforce_crm
+ACC-00580,MetricSystems 580,,SMB,NA,EdTech,Organic Search,2026-10-28,2026-12-11 06:43:00,salesforce_crm
+ACC-00581,QuantumHQ 581,billing@quantumhq581.example.com,Mid-Market,NA,DevTools,Paid Search,2025-12-04,2026-12-10 22:33:00,salesforce_crm
+ACC-00582,ScaleSoftware 582,billing@scalesoftware582.example.com,SMB,LATAM,Media,Partner Referral,06-06-2025,2026-06-03 06:55:00,salesforce_crm
+ACC-00583,ApexAnalytics 583,billing@apexanalytics583.example.com,Mid-Market,EMEA,DevTools,Product-Led Viral,2026-12-07,2026-12-17 12:30:00,salesforce_crm
+ACC-00584,PulseGroup 584,billing@pulsegroup584.example.com,SMB,EMEA,DevTools,Paid Search,2026-04-20,2026-10-22 21:51:00,salesforce_crm
+ACC-00585,PulseDigital 585,billing@pulsedigital585.example.com,SMB,NA,FinTech,Organic Search,14-04-2026,2026-12-23 03:41:00,salesforce_crm
+ACC-00586,BrightAnalytics 586,billing@brightanalytics586.example.com,SMB,na,null,Product-Led Viral,2026-12-18,2026-12-13 15:45:00,salesforce_crm
+ACC-00587, BrightDigital 587 ,billing@brightdigital587.example.com,Enterprise,APAC,null,Paid Search,2026-09-09,2026-12-06 22:52:00,salesforce_crm
+ACC-00588,ScaleNetworks 588,,SMB,NA,FinTech,Partner Referral,2025-04-17,2026-12-24 11:56:00,salesforce_crm
+ACC-00589, RelaySoftware 589 ,billing@relaysoftware589.example.com,SMB,Europe,HealthTech,OUTBOUND SALES,07/24/2026,2026-12-09 18:31:00,salesforce_crm
+ACC-00590,CloudNetworks 590,billing@cloudnetworks590.example.com,Mid-Market,APAC,Logistics,Organic Search,2025-07-16,2025-08-19 11:56:00,salesforce_crm
+ACC-00591,KinetixCloud 591,billing@kinetixcloud591.example.com,Mid-Market,NA,E-Commerce,Paid Search,2026-01-18,2026-12-05 14:51:00,salesforce_crm
+ACC-00592,ZenithAnalytics 592,billing@zenithanalytics592.example.com,Enterprise,APAC,E-Commerce,Partner Referral,2025-02-21,2026-04-07 09:33:00,salesforce_crm
+ACC-00593,RelayLabs 593,billing@relaylabs593.example.com,SMB, EMEA ,HealthTech,Paid Search,2026-01-03,2026-12-24 11:14:00,salesforce_crm
+ACC-00594,GridAI 594,billing@gridai594.example.com,Enterprise,NA,HealthTech,Paid Search,14-06-2025,2025-12-09 16:46:00,salesforce_crm
+ACC-00595,UnityWorks 595,billing@unityworks595.example.com,SMB,emea,E-Commerce,Organic Search,11-10-2026,2026-12-04 22:38:00,salesforce_crm
+ACC-00596,PulseAI 596,billing@pulseai596.example.com,Mid-Market,NA,DevTools,Outbound Sales,2026-02-18,2026-12-10 16:57:00,salesforce_crm
+ACC-00597,JetDigital 597,billing@jetdigital597.example.com,SMB,EMEA,HealthTech,Product-Led Viral,2026-03-24,2026-12-05 05:57:00,salesforce_crm
+ACC-00598,DataDigital 598,billing@datadigital598.example.com,SMB,EMEA,FinTech,Organic Search,2025-02-09,2025-06-16 18:07:00,salesforce_crm
+ACC-00599,VectorTech 599,billing@vectortech599.example.com,SMB,NA,Logistics,Organic Search,2026-04-02,2026-12-19 15:16:00,salesforce_crm
+ACC-00600,CloudHQ 600,billing@cloudhq600.example.com,Mid-Market,EMEA,FinTech,Organic Search,2026-06-07,2026-12-06 04:06:00,salesforce_crm
+ACC-00601,DataWorks 601,billing@dataworks601.example.com,Mid-Market,EMEA,HealthTech,Paid Search,2025-03-13,2026-12-15 05:26:00,salesforce_crm
+ACC-00602, WaveGroup 602 ,billing@wavegroup602.example.com,Mid-Market, EMEA ,EdTech,Paid Search,2026-10-03,2026-12-16 15:38:00,salesforce_crm
+ACC-00603,JetGroup 603,billing@jetgroup603.example.com,Enterprise,NA,FinTech,Paid Search,2026-11-18,2026-12-12 04:14:00,salesforce_crm
+ACC-00604,GridSystems 604,,SMB,Asia-Pacific,E-Commerce,Partner Referral,2025-09-17,2026-02-20 21:33:00,salesforce_crm
+ACC-00605,OrbitGroup 605,billing@orbitgroup605.example.com,SMB,Europe,EdTech,  Outbound Sales  ,2025-05-12,2025-06-12 08:51:00,salesforce_crm
+ACC-00606,HelixLabs 606,billing@helixlabs606.example.com,smb,N.A.,FinTech,Organic Search,2025-11-21,2026-12-22 21:47:00,salesforce_crm
+ACC-00607,WaveLabs 607,billing@wavelabs607.example.com,Enterprise,EMEA,Logistics,Organic Search,2026-08-19,2026-12-03 01:33:00,salesforce_crm
+ACC-00608,OrbitSoftware 608,billing@orbitsoftware608.example.com,SMB,LATAM,DevTools,Organic Search,2025-02-09,2025-12-24 10:41:00,salesforce_crm
+ACC-00609,LuminaTech 609,billing@luminatech609.example.com,Enterprise,NA,HealthTech,Paid Search,2026-02-12,2026-12-14 15:31:00,salesforce_crm
+ACC-00610,QuantumAnalytics 610,billing@quantumanalytics610.example.com,mid-market,NA,Logistics,Organic Search,2026-11-14,2026-12-09 17:42:00,salesforce_crm
+ACC-00611,BrightSoftware 611,billing@brightsoftware611.example.com,SMB,NA,E-Commerce,Product-Led Viral,2026-06-12,2026-09-19 02:03:00,salesforce_crm
+ACC-00612,TempoSystems 612,billing@temposystems612.example.com,SMB,NA,FinTech,Paid Search,2025-06-27,2025-10-08 19:34:00,salesforce_crm
+ACC-00613, JetHQ 613 ,billing@jethq613.example.com,SMB,EMEA,DevTools,Outbound Sales,09/24/2025,2026-02-10 15:38:00,salesforce_crm
+ACC-00614,ApexLabs 614,billing@apexlabs614.example.com,SMB,APAC,E-Commerce,Organic Search,2026-05-02,2026-12-11 22:10:00,salesforce_crm
+ACC-00615,NovaTech 615,billing@novatech615.example.com,SMB,LATAM,DevTools,Paid Search,2025-11-04,2026-05-02 05:45:00,salesforce_crm
+ACC-00616,DataDigital 616,billing@datadigital616.example.com,SMB,APAC,FinTech,Organic Search,12/12/2026,2026-12-12 13:27:00,salesforce_crm
+ACC-00617,BrightDigital 617,billing@brightdigital617.example.com,Mid-Market,LATAM,HealthTech,Paid Search,2026-09-06,2026-12-21 13:46:00,salesforce_crm
+ACC-00618,ScaleLabs 618,billing@scalelabs618.example.com,mid-market,APAC,DevTools,Product-Led Viral,2025-12-05,2026-12-08 08:09:00,salesforce_crm
+ACC-00619,DataLabs 619,billing@datalabs619.example.com,SMB,APAC,HealthTech,product-led viral,2026-10-22,2026-12-21 12:17:00,salesforce_crm
+ACC-00620,ScaleTech 620,,SMB,EMEA,E-Commerce,Paid Search,2025-09-11,2026-04-21 12:18:00,salesforce_crm
+ACC-00621,ApexLabs 621,billing@apexlabs621.example.com,Enterprise,U.S./NA,Media,paid search,2025-02-19,2026-12-14 10:32:00,salesforce_crm
+ACC-00622,LuminaCloud 622,billing@luminacloud622.example.com,smb,APAC,Logistics,Outbound Sales,09-01-2026,2026-04-24 20:24:00,salesforce_crm
+ACC-00623,RelayAI 623,billing@relayai623.example.com,SMB,NA,E-Commerce,Partner Referral,2026-12-25,2026-12-05 05:10:00,salesforce_crm
+ACC-00624,KinetixWorks 624,billing@kinetixworks624.example.com,enterprise,NA,N/A,Organic Search,2026-11-19,2026-12-01 06:23:00,salesforce_crm
+ACC-00625,ApexHQ 625,billing@apexhq625.example.com,SMB,EMEA,E-Commerce,Organic Search,2026-01-16,2026-12-08 16:02:00,salesforce_crm
+ACC-00626,TempoAnalytics 626,billing@tempoanalytics626.example.com,enterprise,EMEA,DevTools,Product-Led Viral,10/11/2026,2026-12-20 07:48:00,salesforce_crm
+ACC-00627,OrbitHQ 627,billing@orbithq627.example.com,Mid-Market,APAC,DevTools,Organic Search,09-01-2026,2026-12-13 14:11:00,salesforce_crm
+ACC-00628,TempoDigital 628,billing@tempodigital628.example.com,Enterprise,APAC,FinTech,Partner Referral,2025-11-26,2026-12-11 06:39:00,salesforce_crm
+ACC-00629, RelayGroup 629 ,billing@relaygroup629.example.com,SMB,NA,E-Commerce,Organic Search,2025-11-10,2026-12-16 11:44:00,salesforce_crm
+ACC-00630,ApexAI 630,billing@apexai630.example.com,Mid-Market,LATAM,E-Commerce,  Partner Referral  ,2025-09-10,2026-12-17 10:07:00,salesforce_crm
+ACC-00631,DataLabs 631,billing@datalabs631.example.com,smb,NA,Logistics,paid search,2025-12-14,2026-09-03 05:14:00,salesforce_crm
+ACC-00632,QuantumNetworks 632,billing@quantumnetworks632.example.com,Mid-Market,APAC,Media,Organic Search,2025-09-20,2026-12-20 12:15:00,salesforce_crm
+ACC-00633,BrightWorks 633,billing@brightworks633.example.com,Mid-Market, EMEA ,HealthTech,product-led viral,07-11-2025,2026-12-16 20:41:00,salesforce_crm
+ACC-00634,ScaleSystems 634,billing@scalesystems634.example.com,SMB,EMEA,E-Commerce,Outbound Sales,2026-01-26,2026-12-16 08:20:00,salesforce_crm
+ACC-00635,DataCorp 635,billing@datacorp635.example.com,SMB,EMEA,FinTech,Paid Search,01/21/2026,2026-03-11 15:06:00,salesforce_crm
+ACC-00636,MetricCloud 636,billing@metriccloud636.example.com,SMB,EMEA,DevTools,Organic Search,2026-03-22,2026-12-20 08:09:00,salesforce_crm
+ACC-00637,HelixAI 637,billing@helixai637.example.com,smb,Europe,E-Commerce,Outbound Sales,2025-11-06,2026-01-15 06:56:00,salesforce_crm
+ACC-00638,PulseSystems 638,billing@pulsesystems638.example.com,SMB,EMEA,Media,Partner Referral,2026-04-23,2026-05-06 04:17:00,salesforce_crm
+ACC-00639,RelayCorp 639,billing@relaycorp639.example.com,SMB,NA,FinTech,Paid Search,23-07-2025,2025-09-01 22:38:00,salesforce_crm
+ACC-00640,PulseWorks 640,billing@pulseworks640.example.com,Mid-Market,EMEA,DevTools,Paid Search,2026-12-26,2026-12-17 09:25:00,salesforce_crm
+ACC-00641,CloudLabs 641,billing@cloudlabs641.example.com,SMB,U.S./NA,DevTools,Paid Search,2025-07-05,2026-02-11 11:22:00,salesforce_crm
+ACC-00642,MetricLabs 642,billing@metriclabs642.example.com,Enterprise,Europe,DevTools,  Outbound Sales  ,2026-09-01,2026-11-09 00:30:00,salesforce_crm
+ACC-00643,KinetixAI 643,billing@kinetixai643.example.com,smb,APAC,Media,organic search,2025-08-15,2025-10-05 18:15:00,salesforce_crm
+ACC-00644, DataAI 644 ,billing@dataai644.example.com,SMB,NA,HealthTech,Organic Search,2025-11-03,2026-11-06 22:29:00,salesforce_crm
+ACC-00645,WaveSystems 645,billing@wavesystems645.example.com,SMB,EMEA,FinTech,Organic Search,2026-04-25,2026-05-15 11:57:00,salesforce_crm
+ACC-00646,CloudSolutions 646,billing@cloudsolutions646.example.com,SMB,APAC,FinTech,Outbound Sales,01/25/2026,2026-12-13 13:09:00,salesforce_crm
+ACC-00647,HelixDigital 647,billing@helixdigital647.example.com,SMB,NA,DevTools,Outbound Sales,09/16/2026,2026-12-24 02:24:00,salesforce_crm
+ACC-00648,HelixSystems 648,billing@helixsystems648.example.com,SMB,NA,Media,Product-Led Viral,2026-08-23,2026-12-08 14:53:00,salesforce_crm
+ACC-00649,MetricAI 649,billing@metricai649.example.com,smb,NA,EdTech,Partner Referral,2025-12-13,2026-09-12 22:03:00,salesforce_crm
+ACC-00650,CloudTech 650,billing@cloudtech650.example.com,smb,NA,EdTech,Product-Led Viral,2026-01-16,2026-06-13 13:22:00,salesforce_crm
+ACC-00651,MetricSolutions 651,billing@metricsolutions651.example.com,SMB,NA,DevTools,Paid Search,2026-11-10,2026-12-04 10:03:00,salesforce_crm
+ACC-00652,NovaNetworks 652,,SMB,EMEA,E-Commerce,PAID SEARCH,2026-10-24,2026-12-04 09:49:00,salesforce_crm
+ACC-00653,IonCloud 653,billing@ioncloud653.example.com,SMB,NA,HealthTech,Product-Led Viral,22-03-2026,2026-05-12 12:32:00,salesforce_crm
+ACC-00654,DataLabs 654,billing@datalabs654.example.com,SMB,NA,Logistics,Product-Led Viral,2026-10-09,2026-12-20 04:39:00,salesforce_crm
+ACC-00655, PulseLabs 655 ,billing@pulselabs655.example.com,SMB,APAC,E-Commerce,Product-Led Viral,2025-07-06,2026-12-01 02:00:00,salesforce_crm
+ACC-00656,BrightCloud 656,billing@brightcloud656.example.com,SMB,latam,DevTools,Partner Referral,2026-10-08,2026-12-05 17:01:00,salesforce_crm
+ACC-00657,CloudCorp 657,billing@cloudcorp657.example.com,Mid-Market,NA,DevTools,Organic Search,2026-02-28,2026-12-14 10:16:00,salesforce_crm
+ACC-00658,ZenithHQ 658,billing@zenithhq658.example.com,Mid-Market,emea,DevTools,Product-Led Viral,2026-10-02,2026-12-01 19:27:00,salesforce_crm
+ACC-00659,WaveSoftware 659,billing@wavesoftware659.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-08-15,2026-12-17 13:36:00,salesforce_crm
+ACC-00660,HelixSystems 660,billing@helixsystems660.example.com,SMB,NA,EdTech,Paid Search,2025-12-27,2026-07-04 10:34:00,salesforce_crm
+ACC-00661,TempoWorks 661,billing@tempoworks661.example.com,SMB,NA,E-Commerce,Partner Referral,2025-06-06,2025-07-11 05:31:00,salesforce_crm
+ACC-00662,CloudTech 662,billing@cloudtech662.example.com,Enterprise,EMEA,DevTools,Product-Led Viral,2026-10-13,2026-12-15 06:36:00,salesforce_crm
+ACC-00663,DataAI 663,billing@dataai663.example.com,SMB,EMEA,E-Commerce,Product-Led Viral,2025-01-05,2025-03-14 04:03:00,salesforce_crm
+ACC-00664,UnitySoftware 664,billing@unitysoftware664.example.com,SMB,EMEA,E-Commerce,  Partner Referral  ,20-07-2025,2025-10-09 00:55:00,salesforce_crm
+ACC-00665,VectorSolutions 665,billing@vectorsolutions665.example.com,SMB,APAC,DevTools,Product-Led Viral,2025-12-22,2026-06-13 15:20:00,salesforce_crm
+ACC-00666,QuantumAnalytics 666,billing@quantumanalytics666.example.com,Mid-Market,EMEA,DevTools,Product-Led Viral,2025-08-11,2025-11-20 04:20:00,salesforce_crm
+ACC-00667,JetCorp 667,billing@jetcorp667.example.com,Mid-Market,APAC,EdTech,Product-Led Viral,2026-09-01,2026-12-06 19:24:00,salesforce_crm
+ACC-00668,UnityAnalytics 668,billing@unityanalytics668.example.com,SMB,NA,E-Commerce,Paid Search,2026-12-10,2026-12-06 08:53:00,salesforce_crm
+ACC-00669,QuantumHQ 669,billing@quantumhq669.example.com,Mid-Market,NA,Media,Organic Search,2025-11-04,2026-10-16 21:16:00,salesforce_crm
+ACC-00670,BrightNetworks 670,billing@brightnetworks670.example.com,SMB,NA,DevTools,Partner Referral,16-01-2025,2025-07-02 18:20:00,salesforce_crm
+ACC-00671,CloudWorks 671,billing@cloudworks671.example.com,SMB,EMEA,,Product-Led Viral,2025-04-03,2025-08-19 08:05:00,salesforce_crm
+ACC-00672,UnityTech 672,billing@unitytech672.example.com,SMB,NA,Logistics,Organic Search,2026-03-18,2026-11-20 01:30:00,salesforce_crm
+ACC-00673,PulseDigital 673,billing@pulsedigital673.example.com,SMB,EMEA,FinTech,Product-Led Viral,2026-03-23,2026-12-08 03:58:00,salesforce_crm
+ACC-00674,OrbitLabs 674,billing@orbitlabs674.example.com,Mid-Market, EMEA ,DevTools,Organic Search,2026-05-21,2026-12-12 05:45:00,salesforce_crm
+ACC-00675,RelayCloud 675,billing@relaycloud675.example.com,SMB,NA,Media,Paid Search,2025-06-13,2025-12-23 10:27:00,salesforce_crm
+ACC-00676,VectorWorks 676,billing@vectorworks676.example.com,Mid-Market,NA,FinTech,Organic Search,2025-10-22,2026-02-21 01:11:00,salesforce_crm
+ACC-00677,CloudCorp 677,billing@cloudcorp677.example.com,Enterprise,EMEA,FinTech,Organic Search,09/19/2025,2026-12-18 02:29:00,salesforce_crm
+ACC-00678,WaveLabs 678,billing@wavelabs678.example.com,Mid-Market,EMEA,DevTools,Partner Referral,2026-06-23,2026-12-12 21:40:00,salesforce_crm
+ACC-00679,WaveSoftware 679,billing@wavesoftware679.example.com,Mid-Market,EMEA,Media,Outbound Sales,2025-04-06,2026-11-21 17:22:00,salesforce_crm
+ACC-00680,UnityTech 680,billing@unitytech680.example.com,SMB,LATAM,HealthTech,Product-Led Viral,2026-05-16,2026-12-18 04:10:00,salesforce_crm
+ACC-00681,GridWorks 681,,SMB,EMEA,DevTools,Organic Search,25-02-2026,2026-07-24 17:17:00,salesforce_crm
+ACC-00682,BrightSolutions 682,billing@brightsolutions682.example.com,SMB,LATAM,E-Commerce,Product-Led Viral,2026-10-18,2026-12-09 12:14:00,salesforce_crm
+ACC-00683,PulseNetworks 683,billing@pulsenetworks683.example.com,SMB,NA,Media,Paid Search,2025-04-20,2026-03-07 12:49:00,salesforce_crm
+ACC-00684,PulseSolutions 684,billing@pulsesolutions684.example.com,SMB,NA,DevTools,Outbound Sales,2026-10-03,2026-12-22 22:26:00,salesforce_crm
+ACC-00685, DataWorks 685 ,billing@dataworks685.example.com,SMB,NA,HealthTech,Partner Referral,2026-06-28,2026-07-10 00:31:00,salesforce_crm
+ACC-00686,RelaySoftware 686,billing@relaysoftware686.example.com,SMB,EMEA,EdTech,Product-Led Viral,2025-10-08,2026-10-06 16:40:00,salesforce_crm
+ACC-00687,QuantumWorks 687,billing@quantumworks687.example.com,SMB,LATAM,EdTech,Outbound Sales,2025-04-23,2025-10-12 11:35:00,salesforce_crm
+ACC-00688,OrbitAnalytics 688,billing@orbitanalytics688.example.com,SMB,APAC,EdTech,Partner Referral,2026-09-05,2026-12-09 04:01:00,salesforce_crm
+ACC-00689,RelayAI 689,billing@relayai689.example.com,mid-market,NA,DevTools,Partner Referral,2026-10-06,2026-12-01 08:26:00,salesforce_crm
+ACC-00690,IonCorp 690,billing@ioncorp690.example.com,SMB,APAC,Logistics,Partner Referral,2025-11-21,2026-12-12 08:19:00,salesforce_crm
+ACC-00691,GridSystems 691,billing@gridsystems691.example.com,Enterprise,APAC,N/A,Product-Led Viral,2026-01-15,2026-12-01 11:08:00,salesforce_crm
+ACC-00692,DataHQ 692,billing@datahq692.example.com,SMB,NA,EdTech,Partner Referral,2026-11-20,2026-12-17 17:35:00,salesforce_crm
+ACC-00693,JetAI 693,,Mid-Market,EMEA,E-Commerce,Outbound Sales,2025-08-05,2026-02-12 11:08:00,salesforce_crm
+ACC-00694,UnitySystems 694,billing@unitysystems694.example.com,Mid-Market,na,EdTech,Product-Led Viral,2026-11-19,2026-12-04 07:27:00,salesforce_crm
+ACC-00695,ApexAnalytics 695,billing@apexanalytics695.example.com,SMB,EMEA,HealthTech,Product-Led Viral,2026-12-11,2026-12-17 08:13:00,salesforce_crm
+ACC-00696,DataGroup 696,billing@datagroup696.example.com,SMB,EMEA,DevTools,Paid Search,2026-10-18,2026-12-08 07:36:00,salesforce_crm
+ACC-00697,ScaleLabs 697,billing@scalelabs697.example.com,Mid-Market,NA,DevTools,Partner Referral,2026-10-06,2026-12-06 10:58:00,salesforce_crm
+ACC-00698,MetricTech 698,billing@metrictech698.example.com,SMB,EMEA,E-Commerce,paid search,2026-03-02,2026-08-02 02:33:00,salesforce_crm
+ACC-00699,NovaWorks 699,billing@novaworks699.example.com,SMB,NA,HealthTech,Organic Search,2025-09-26,2025-11-17 15:50:00,salesforce_crm
+ACC-00700,QuantumSolutions 700,billing@quantumsolutions700.example.com,Mid-Market,EMEA,HealthTech,Paid Search,2025-08-06,2025-12-01 04:31:00,salesforce_crm
+ACC-00701,NovaCorp 701,billing@novacorp701.example.com,Mid-Market,APAC,HealthTech,Product-Led Viral,2026-07-05,2026-12-12 11:45:00,salesforce_crm
+ACC-00702,VectorHQ 702,billing@vectorhq702.example.com,SMB,EMEA,DevTools,Product-Led Viral,2025-11-01,2026-06-03 12:41:00,salesforce_crm
+ACC-00703,DataNetworks 703,billing@datanetworks703.example.com,SMB, North America ,Media,PRODUCT-LED VIRAL,2025-11-08,2025-12-14 04:36:00,salesforce_crm
+ACC-00704, DataWorks 704 ,billing@dataworks704.example.com,Mid-Market,EMEA,EdTech,Organic Search,2026-03-05,2026-12-08 17:45:00,salesforce_crm
+ACC-00705,FlowLabs 705,billing@flowlabs705.example.com,Enterprise,NA,HealthTech,Partner Referral,2025-02-23,2026-12-06 05:27:00,salesforce_crm
+ACC-00706,QuantumHQ 706,billing@quantumhq706.example.com,SMB,NA,DevTools,Organic Search,2026-09-28,2026-12-06 14:44:00,salesforce_crm
+ACC-00707,EdgeDigital 707,billing@edgedigital707.example.com,SMB,NA,DevTools,Product-Led Viral,2026-02-07,2026-12-22 09:28:00,salesforce_crm
+ACC-00708,ApexGroup 708,billing@apexgroup708.example.com,SMB,EMEA,FinTech,Paid Search,2025-01-17,2025-03-07 17:22:00,salesforce_crm
+ACC-00709,FlowLabs 709,billing@flowlabs709.example.com,SMB,NA,HealthTech,Organic Search,20-03-2025,2025-12-22 14:24:00,salesforce_crm
+ACC-00710,TempoAnalytics 710,billing@tempoanalytics710.example.com,Enterprise, APAC ,HealthTech,Paid Search,04-04-2025,2026-02-20 16:50:00,salesforce_crm
+ACC-00711,TempoTech 711,billing@tempotech711.example.com,Mid-Market,EMEA,Media,Organic Search,2025-11-12,2026-11-14 21:19:00,salesforce_crm
+ACC-00712,GridLabs 712,billing@gridlabs712.example.com,SMB,LATAM,Logistics,Paid Search,2026-07-19,2026-12-08 14:38:00,salesforce_crm
+ACC-00713, ZenithCorp 713 ,,Enterprise,NA,FinTech,paid search,2026-06-09,2026-12-06 10:34:00,salesforce_crm
+ACC-00714,OrbitHQ 714,billing@orbithq714.example.com,Enterprise,EMEA,N/A,outbound sales,2025-12-21,2026-12-04 09:35:00,salesforce_crm
+ACC-00715,PulseNetworks 715,,SMB,EMEA,E-Commerce,Product-Led Viral,2026-03-14,2026-12-02 01:07:00,salesforce_crm
+ACC-00716, GridAI 716 ,billing@gridai716.example.com,SMB, North America ,E-Commerce,Organic Search,2026-07-05,2026-08-13 18:32:00,salesforce_crm
+ACC-00717,TempoCloud 717,billing@tempocloud717.example.com,Mid-Market,N.A.,FinTech,Product-Led Viral,2026-11-05,2026-12-08 08:56:00,salesforce_crm
+ACC-00718,ApexLabs 718,billing@apexlabs718.example.com,Mid-Market,NA,E-Commerce,Paid Search,2025-02-09,2025-04-19 13:46:00,salesforce_crm
+ACC-00719,LuminaTech 719,billing@luminatech719.example.com,SMB, APAC ,HealthTech,Outbound Sales,2025-04-13,2026-11-15 14:19:00,salesforce_crm
+ACC-00720,KinetixNetworks 720,billing@kinetixnetworks720.example.com,SMB,Asia-Pacific,HealthTech,partner referral,2026-09-06,2026-11-02 14:21:00,salesforce_crm
+ACC-00721, WaveWorks 721 ,billing@waveworks721.example.com,SMB,NA,HealthTech,Product-Led Viral,2026-02-26,2026-06-22 05:51:00,salesforce_crm
+ACC-00722, PulseGroup 722 ,billing@pulsegroup722.example.com,Enterprise,NA,E-Commerce,Organic Search,2026-03-11,2026-12-07 12:19:00,salesforce_crm
+ACC-00723,OrbitLabs 723,billing@orbitlabs723.example.com,SMB,EMEA,DevTools,Partner Referral,2025-02-28,2026-08-05 19:51:00,salesforce_crm
+ACC-00724,JetCloud 724,billing@jetcloud724.example.com,SMB,EMEA,HealthTech,Outbound Sales,2026-04-17,2026-05-09 07:48:00,salesforce_crm
+ACC-00725,NovaSystems 725,,Enterprise,emea,E-Commerce,Partner Referral,2025-06-14,2026-12-17 16:40:00,salesforce_crm
+ACC-00726,KinetixTech 726,billing@kinetixtech726.example.com,SMB,NA,FinTech,Organic Search,2025-10-07,2026-09-06 00:45:00,salesforce_crm
+ACC-00727,WaveGroup 727,billing@wavegroup727.example.com,SMB,APAC,HealthTech,Product-Led Viral,2026-11-14,2026-12-09 01:06:00,salesforce_crm
+ACC-00728, IonAI 728 ,billing@ionai728.example.com,SMB,NA,Media,Organic Search,2026-09-07,2026-12-13 16:22:00,salesforce_crm
+ACC-00729,RelayNetworks 729,billing@relaynetworks729.example.com,Mid-Market,EMEA,E-Commerce,Partner Referral,2026-09-14,2026-12-17 10:31:00,salesforce_crm
+ACC-00730,OrbitHQ 730,billing@orbithq730.example.com,SMB,APAC,EdTech,Organic Search,2026-11-06,2026-12-16 21:56:00,salesforce_crm
+ACC-00731,JetSolutions 731,billing@jetsolutions731.example.com,Mid-Market, EMEA ,FinTech,Product-Led Viral,2026-07-06,2026-12-12 15:24:00,salesforce_crm
+ACC-00732,UnityWorks 732,billing@unityworks732.example.com,Mid-Market,LATAM,FinTech,Organic Search,2025-06-10,2026-12-05 09:08:00,salesforce_crm
+ACC-00733,MetricWorks 733,billing@metricworks733.example.com,SMB,LATAM,Media,Outbound Sales,2026-05-24,2026-12-17 19:42:00,salesforce_crm
+ACC-00734,PulseNetworks 734,billing@pulsenetworks734.example.com,SMB,EMEA,DevTools,Organic Search,2026-11-16,2026-12-19 08:07:00,salesforce_crm
+ACC-00735,PulseCorp 735,billing@pulsecorp735.example.com,mid-market,EMEA,E-Commerce,Organic Search,2025-04-01,2026-12-05 07:34:00,salesforce_crm
+ACC-00736, RelayGroup 736 ,billing@relaygroup736.example.com,SMB,EMEA,E-Commerce,Paid Search,2026-06-25,2026-12-19 13:57:00,salesforce_crm
+ACC-00737,UnityDigital 737,billing@unitydigital737.example.com,SMB,NA,Logistics,Product-Led Viral,2025-06-06,2026-12-24 04:30:00,salesforce_crm
+ACC-00738,ScaleHQ 738,billing@scalehq738.example.com,SMB,EMEA,Media,Organic Search,2025-12-02,2026-08-20 02:17:00,salesforce_crm
+ACC-00739,OrbitHQ 739,billing@orbithq739.example.com,mid-market,NA,DevTools,Organic Search,2025-11-19,2026-12-04 12:05:00,salesforce_crm
+ACC-00740, PulseTech 740 ,billing@pulsetech740.example.com,Mid-Market,NA,E-Commerce,PAID SEARCH,2026-12-23,2026-12-08 01:54:00,salesforce_crm
+ACC-00741,UnityWorks 741,billing@unityworks741.example.com,SMB,EMEA,Media,paid search,2025-05-10,2025-12-11 01:47:00,salesforce_crm
+ACC-00742,FlowCorp 742,billing@flowcorp742.example.com,SMB,NA,FinTech,Outbound Sales,2026-05-09,2026-12-09 22:48:00,salesforce_crm
+ACC-00743,QuantumNetworks 743,billing@quantumnetworks743.example.com,smb,EMEA,EdTech,Partner Referral,2026-02-24,2026-10-19 01:14:00,salesforce_crm
+ACC-00744,ZenithWorks 744,billing@zenithworks744.example.com,Mid-Market,LATAM,E-Commerce,Paid Search,2026-06-25,2026-12-20 07:40:00,salesforce_crm
+ACC-00745,ScaleHQ 745,billing@scalehq745.example.com,Enterprise,APAC,FinTech,Paid Search,2026-06-15,2026-12-02 02:06:00,salesforce_crm
+ACC-00746,IonSolutions 746,billing@ionsolutions746.example.com,Enterprise,U.S./NA,E-Commerce,Paid Search,2026-05-04,2026-12-21 13:11:00,salesforce_crm
+ACC-00747,VectorSystems 747,billing@vectorsystems747.example.com,Mid-Market,APAC,FinTech,Partner Referral,2025-01-19,2026-12-18 20:57:00,salesforce_crm
+ACC-00748,TempoSolutions 748,billing@temposolutions748.example.com,Mid-Market,LATAM,FinTech,Outbound Sales,08/06/2025,2026-07-01 09:26:00,salesforce_crm
+ACC-00749,WaveGroup 749,,SMB,EMEA,DevTools,Organic Search,2026-05-24,2026-11-07 20:36:00,salesforce_crm
+ACC-00750,WaveSystems 750,billing@wavesystems750.example.com,SMB,Europe,E-Commerce,paid search,2026-07-26,2026-12-22 19:33:00,salesforce_crm
+ACC-00751,OrbitSystems 751,billing@orbitsystems751.example.com,Mid-Market, LATAM,FinTech,Organic Search,19-12-2025,2026-12-06 21:28:00,salesforce_crm
+ACC-00752,BrightCloud 752,billing@brightcloud752.example.com,mid-market,Europe,HealthTech,paid search,2025-11-17,2026-03-10 07:42:00,salesforce_crm
+ACC-00753,MetricSoftware 753,billing@metricsoftware753.example.com,Mid-Market,NA,HealthTech,Paid Search,2026-02-03,2026-03-07 22:23:00,salesforce_crm
+ACC-00754, EdgeTech 754 ,billing@edgetech754.example.com,SMB,NA,DevTools,Product-Led Viral,2025-01-19,2025-04-22 01:16:00,salesforce_crm
+ACC-00755,GridGroup 755,billing@gridgroup755.example.com,Mid-Market,NA,FinTech,Product-Led Viral,11/14/2026,2026-12-12 22:43:00,salesforce_crm
+ACC-00756,BrightSolutions 756,billing@brightsolutions756.example.com,SMB, North America ,EdTech,Product-Led Viral,2026-02-17,2026-06-05 19:15:00,salesforce_crm
+ACC-00757,OrbitCloud 757,billing@orbitcloud757.example.com,SMB,NA,Logistics,Product-Led Viral,2025-11-07,2026-05-12 15:35:00,salesforce_crm
+ACC-00758,IonHQ 758,billing@ionhq758.example.com,SMB,NA,Logistics,organic search,2025-11-17,2026-12-10 20:19:00,salesforce_crm
+ACC-00759,UnityAnalytics 759,billing@unityanalytics759.example.com,SMB,NA,HealthTech,Organic Search,2025-03-23,2026-12-17 16:27:00,salesforce_crm
+ACC-00760,BrightNetworks 760,billing@brightnetworks760.example.com,SMB,NA,HealthTech,Paid Search,2026-05-01,2026-07-01 08:56:00,salesforce_crm
+ACC-00761, FlowSoftware 761 ,billing@flowsoftware761.example.com,SMB,APAC,HealthTech,Partner Referral,2025-11-15,2026-07-20 04:33:00,salesforce_crm
+ACC-00762,FlowLabs 762,billing@flowlabs762.example.com,SMB,EMEA,EdTech,Paid Search,2025-10-12,2026-05-10 11:48:00,salesforce_crm
+ACC-00763,NovaWorks 763,billing@novaworks763.example.com,SMB, North America ,EdTech,Partner Referral,2025-03-25,2026-12-03 16:55:00,salesforce_crm
+ACC-00764,QuantumAI 764,billing@quantumai764.example.com,SMB,EMEA,Logistics,Outbound Sales,24-10-2026,2026-12-09 01:15:00,salesforce_crm
+ACC-00765,ScaleDigital 765,billing@scaledigital765.example.com,SMB,NA,DevTools,organic search,2026-01-14,2026-04-19 10:28:00,salesforce_crm
+ACC-00766,WaveAnalytics 766,billing@waveanalytics766.example.com,Mid-Market,NA,EdTech,Partner Referral,2025-11-09,2026-09-10 14:57:00,salesforce_crm
+ACC-00767,UnityCorp 767,billing@unitycorp767.example.com,SMB,NA,Media,Paid Search,2026-06-21,2026-09-12 05:27:00,salesforce_crm
+ACC-00768,CloudAnalytics 768,billing@cloudanalytics768.example.com,SMB,NA,Logistics,Outbound Sales,2026-04-04,2026-12-06 04:02:00,salesforce_crm
+ACC-00769,RelayHQ 769,billing@relayhq769.example.com,Mid-Market,NA,,Product-Led Viral,27-12-2026,2026-12-20 11:09:00,salesforce_crm
+ACC-00770,JetAI 770,billing@jetai770.example.com,Mid-Market,na,HealthTech,Outbound Sales,04/06/2026,2026-06-05 11:53:00,salesforce_crm
+ACC-00771,LuminaAnalytics 771,billing@luminaanalytics771.example.com,SMB, North America ,FinTech,Organic Search,03/20/2025,2025-12-14 12:26:00,salesforce_crm
+ACC-00772,EdgeNetworks 772,billing@edgenetworks772.example.com,Enterprise,EMEA,E-Commerce,  Partner Referral  ,2025-06-02,2026-12-23 22:26:00,salesforce_crm
+ACC-00773,CloudGroup 773,billing@cloudgroup773.example.com,Mid-Market,APAC,Media,Partner Referral,2026-01-05,2026-12-16 12:39:00,salesforce_crm
+ACC-00774,BrightTech 774,billing@brighttech774.example.com,smb,EMEA,Logistics,Organic Search,2025-07-07,2025-09-01 16:06:00,salesforce_crm
+ACC-00775, UnityHQ 775 ,billing@unityhq775.example.com,Mid-Market,NA,DevTools,Product-Led Viral,2025-12-03,2026-12-08 07:57:00,salesforce_crm
+ACC-00776,ScaleCorp 776,,SMB, North America ,DevTools,Organic Search,2026-10-16,2026-12-17 03:29:00,salesforce_crm
+ACC-00777,RelayAI 777,billing@relayai777.example.com,SMB,EMEA,FinTech,  Organic Search  ,2025-10-05,2026-07-12 14:01:00,salesforce_crm
+ACC-00778,HelixCorp 778,billing@helixcorp778.example.com,Mid-Market,NA,E-Commerce,Organic Search,2025-02-16,2025-03-07 19:08:00,salesforce_crm
+ACC-00779, EdgeCorp 779 ,billing@edgecorp779.example.com,SMB,NA,DevTools,Paid Search,2025-11-07,2026-12-12 03:12:00,salesforce_crm
+ACC-00780,VectorGroup 780,billing@vectorgroup780.example.com,SMB,EMEA,N/A,Paid Search,2026-11-01,2026-12-18 13:41:00,salesforce_crm
+ACC-00781,HelixTech 781,billing@helixtech781.example.com,Mid-Market,EMEA,DevTools,Organic Search,2026-06-24,2026-12-21 05:45:00,salesforce_crm
+ACC-00782,ScaleDigital 782,billing@scaledigital782.example.com,SMB,NA,DevTools,Organic Search,03-06-2025,2025-11-17 08:53:00,salesforce_crm
+ACC-00783,VectorCorp 783,billing@vectorcorp783.example.com,SMB,LATAM,Logistics,  Product-Led Viral  ,2026-06-09,2026-12-24 10:17:00,salesforce_crm
+ACC-00784,OrbitDigital 784,billing@orbitdigital784.example.com,SMB,LATAM,HealthTech,Product-Led Viral,2026-02-11,2026-07-03 17:27:00,salesforce_crm
+ACC-00785,DataWorks 785,billing@dataworks785.example.com,SMB,NA,EdTech,Paid Search,2026-06-20,2026-11-20 22:21:00,salesforce_crm
+ACC-00786,WaveGroup 786,billing@wavegroup786.example.com,Mid-Market,LATAM,DevTools,Organic Search,2026-10-03,2026-11-03 18:29:00,salesforce_crm
+ACC-00787,DataSystems 787,billing@datasystems787.example.com,SMB,NA,DevTools,Outbound Sales,18-02-2026,2026-07-16 14:52:00,salesforce_crm
+ACC-00788,DataAnalytics 788,billing@dataanalytics788.example.com,mid-market,NA,Media,Outbound Sales,2026-08-09,2026-12-20 11:40:00,salesforce_crm
+ACC-00789,NovaAI 789,billing@novaai789.example.com,SMB,EMEA,DevTools,Outbound Sales,2026-02-12,2026-05-12 17:28:00,salesforce_crm
+ACC-00790,QuantumNetworks 790,billing@quantumnetworks790.example.com,Mid-Market,LATAM,HealthTech,Outbound Sales,2026-01-10,2026-11-05 05:39:00,salesforce_crm
+ACC-00791,CloudWorks 791,billing@cloudworks791.example.com,SMB,EMEA,HealthTech,Product-Led Viral,2026-09-10,2026-12-06 01:02:00,salesforce_crm
+ACC-00792,ZenithTech 792,billing@zenithtech792.example.com,Mid-Market,EMEA,DevTools,Paid Search,2026-06-01,2026-07-14 11:23:00,salesforce_crm
+ACC-00793,DataDigital 793,billing@datadigital793.example.com,Enterprise,NA,FinTech,Outbound Sales,2026-10-02,2026-12-07 16:05:00,salesforce_crm
+ACC-00794,CloudNetworks 794,billing@cloudnetworks794.example.com,mid-market,NA,EdTech,Product-Led Viral,2025-08-18,2026-05-18 10:13:00,salesforce_crm
+ACC-00795,NovaLabs 795,billing@novalabs795.example.com,SMB,U.S./NA,E-Commerce,Paid Search,2026-01-21,2026-03-14 19:33:00,salesforce_crm
+ACC-00796,QuantumSolutions 796,billing@quantumsolutions796.example.com,Mid-Market,na,HealthTech,Product-Led Viral,2026-01-01,2026-12-10 09:54:00,salesforce_crm
+ACC-00797,RelaySystems 797,billing@relaysystems797.example.com,Enterprise,NA,null,OUTBOUND SALES,2025-09-04,2026-12-06 06:56:00,salesforce_crm
+ACC-00798,RelayHQ 798,billing@relayhq798.example.com,SMB,NA,E-Commerce,Product-Led Viral,2025-11-12,2026-11-02 04:19:00,salesforce_crm
+ACC-00799,LuminaLabs 799,billing@luminalabs799.example.com,Mid-Market,NA,FinTech,Product-Led Viral,2026-10-08,2026-12-05 10:09:00,salesforce_crm
+ACC-00800,HelixTech 800,billing@helixtech800.example.com,smb,EMEA,EdTech,Paid Search,2025-12-10,2026-06-16 17:48:00,salesforce_crm
+ACC-00801,VectorLabs 801,billing@vectorlabs801.example.com,SMB,Asia-Pacific,FinTech,Organic Search,13-04-2026,2026-09-21 14:02:00,salesforce_crm
+ACC-00802,RelayTech 802,billing@relaytech802.example.com,SMB,EMEA,E-Commerce,Product-Led Viral,2025-04-17,2025-05-07 01:42:00,salesforce_crm
+ACC-00803,RelayAnalytics 803,,Mid-Market,APAC,E-Commerce,Paid Search,2025-03-11,2026-12-01 17:07:00,salesforce_crm
+ACC-00804,VectorSystems 804,billing@vectorsystems804.example.com,SMB,EMEA,FinTech,Organic Search,2025-11-05,2025-12-05 09:02:00,salesforce_crm
+ACC-00805,RelayGroup 805,billing@relaygroup805.example.com,Mid-Market,LATAM,DevTools,  Outbound Sales  ,10/02/2025,2026-12-20 10:16:00,salesforce_crm
+ACC-00806,ZenithWorks 806,billing@zenithworks806.example.com,SMB,NA,FinTech,Outbound Sales,2025-10-13,2026-09-12 22:04:00,salesforce_crm
+ACC-00807,UnityAnalytics 807,billing@unityanalytics807.example.com,SMB,NA,E-Commerce,Organic Search,2026-12-23,2026-12-04 06:29:00,salesforce_crm
+ACC-00808,TempoTech 808,billing@tempotech808.example.com,SMB,EMEA,FinTech,Paid Search,2025-07-07,2025-12-09 00:39:00,salesforce_crm
+ACC-00809,VectorCorp 809,billing@vectorcorp809.example.com,Mid-Market,NA,FinTech,Organic Search,2025-11-05,2026-05-15 07:55:00,salesforce_crm
+ACC-00810,HelixLabs 810,billing@helixlabs810.example.com,SMB,EMEA,HealthTech,Organic Search,2025-02-15,2025-03-12 05:01:00,salesforce_crm
+ACC-00811,GridTech 811,billing@gridtech811.example.com,SMB,APAC,E-Commerce,Paid Search,2025-12-25,2026-04-21 15:26:00,salesforce_crm
+ACC-00812,OrbitCorp 812,billing@orbitcorp812.example.com,Mid-Market,EMEA,DevTools,Paid Search,2026-07-21,2026-12-03 09:52:00,salesforce_crm
+ACC-00813,WaveSolutions 813,billing@wavesolutions813.example.com,SMB,EMEA,FinTech,Partner Referral,02/05/2025,2026-12-18 16:04:00,salesforce_crm
+ACC-00814,FlowLabs 814,billing@flowlabs814.example.com,smb, EMEA ,FinTech,Product-Led Viral,2025-11-25,2026-12-11 02:44:00,salesforce_crm
+ACC-00815, FlowSolutions 815 ,billing@flowsolutions815.example.com,Enterprise,NA,EdTech,Paid Search,2026-11-26,2026-12-01 07:00:00,salesforce_crm
+ACC-00816,ScaleSystems 816,billing@scalesystems816.example.com,SMB,EMEA,HealthTech,Outbound Sales,2026-05-02,2026-12-01 20:24:00,salesforce_crm
+ACC-00817,TempoGroup 817,billing@tempogroup817.example.com,SMB,EMEA,DevTools,Paid Search,2025-05-22,2025-12-16 22:05:00,salesforce_crm
+ACC-00818,RelayTech 818,billing@relaytech818.example.com,Enterprise,EMEA,DevTools,Product-Led Viral,2026-12-26,2026-12-24 03:30:00,salesforce_crm
+ACC-00819,ApexGroup 819,billing@apexgroup819.example.com,SMB,APAC,FinTech,Outbound Sales,2026-01-16,2026-02-12 06:42:00,salesforce_crm
+ACC-00820,ApexCloud 820,billing@apexcloud820.example.com,Mid-Market,EMEA,DevTools,Partner Referral,2025-01-17,2025-08-22 02:33:00,salesforce_crm
+ACC-00821,JetLabs 821,billing@jetlabs821.example.com,SMB,EMEA,DevTools,Paid Search,2026-11-11,2026-12-13 22:16:00,salesforce_crm
+ACC-00822,JetSystems 822,billing@jetsystems822.example.com,SMB,APAC,EdTech,Product-Led Viral,2025-12-03,2026-11-22 17:45:00,salesforce_crm
+ACC-00823,JetSolutions 823,billing@jetsolutions823.example.com,Enterprise,NA,FinTech,Outbound Sales,2026-01-19,2026-12-16 07:28:00,salesforce_crm
+ACC-00824,IonHQ 824,billing@ionhq824.example.com,mid-market, EMEA ,HealthTech,Organic Search,2026-07-27,2026-12-04 22:19:00,salesforce_crm
+ACC-00825,IonNetworks 825,billing@ionnetworks825.example.com,SMB,NA,DevTools,Paid Search,2025-12-13,2026-03-04 01:25:00,salesforce_crm
+ACC-00826,NovaNetworks 826,billing@novanetworks826.example.com,Enterprise,NA,DevTools,Partner Referral,2025-03-23,2026-12-07 20:44:00,salesforce_crm
+ACC-00827,NovaCloud 827,billing@novacloud827.example.com,Mid-Market,NA,FinTech,Paid Search,2026-03-21,2026-07-23 19:32:00,salesforce_crm
+ACC-00828,ApexNetworks 828,billing@apexnetworks828.example.com,SMB,NA,DevTools,Paid Search,2026-07-16,2026-12-09 11:03:00,salesforce_crm
+ACC-00829,VectorCloud 829,billing@vectorcloud829.example.com,SMB,NA,Logistics,OUTBOUND SALES,2026-06-28,2026-07-19 21:09:00,salesforce_crm
+ACC-00830,HelixSolutions 830,billing@helixsolutions830.example.com,SMB,NA,E-Commerce,Paid Search,10/24/2026,2026-12-02 16:08:00,salesforce_crm
+ACC-00831, IonGroup 831 ,billing@iongroup831.example.com,Mid-Market,EMEA,E-Commerce,Organic Search,2025-04-15,2026-12-09 00:14:00,salesforce_crm
+ACC-00832, ZenithAnalytics 832 ,billing@zenithanalytics832.example.com,Mid-Market,NA,EdTech,Partner Referral,2026-02-28,2026-12-06 21:42:00,salesforce_crm
+ACC-00833,PulseSolutions 833,billing@pulsesolutions833.example.com,Mid-Market,NA,null,Partner Referral,2025-01-22,2026-12-13 02:04:00,salesforce_crm
+ACC-00834,OrbitDigital 834,billing@orbitdigital834.example.com,Mid-Market,NA,HealthTech,Partner Referral,2026-06-28,2026-12-06 05:43:00,salesforce_crm
+ACC-00835,OrbitCorp 835,billing@orbitcorp835.example.com,smb,U.S./NA,Logistics,Paid Search,2025-07-20,2026-10-19 11:44:00,salesforce_crm
+ACC-00836,NovaCloud 836,billing@novacloud836.example.com,Enterprise,NA,E-Commerce,Partner Referral,2026-11-21,2026-12-13 22:02:00,salesforce_crm
+ACC-00837,OrbitDigital 837,billing@orbitdigital837.example.com,Enterprise,APAC,FinTech,Product-Led Viral,2025-02-09,2026-12-04 17:07:00,salesforce_crm
+ACC-00838, ScaleAnalytics 838 ,billing@scaleanalytics838.example.com,SMB,NA,FinTech,Paid Search,2026-12-16,2026-12-16 16:56:00,salesforce_crm
+ACC-00839, FlowCorp 839 ,billing@flowcorp839.example.com,SMB,NA,FinTech,  Organic Search  ,2026-04-06,2026-12-22 17:21:00,salesforce_crm
+ACC-00840,PulseNetworks 840,billing@pulsenetworks840.example.com,SMB,EMEA,Logistics,Paid Search,04-12-2025,2026-07-18 04:01:00,salesforce_crm
+ACC-00841,MetricSolutions 841,,Enterprise,APAC,FinTech,Organic Search,01/15/2026,2026-12-03 01:15:00,salesforce_crm
+ACC-00842,RelayWorks 842,billing@relayworks842.example.com,SMB,NA,FinTech,Organic Search,24-01-2026,2026-12-01 07:27:00,salesforce_crm
+ACC-00843,ApexAI 843,billing@apexai843.example.com,SMB,EMEA,DevTools,Paid Search,2026-11-15,2026-12-08 13:02:00,salesforce_crm
+ACC-00844,KinetixLabs 844,billing@kinetixlabs844.example.com,SMB,EMEA,E-Commerce,Outbound Sales,2026-01-19,2026-06-24 11:50:00,salesforce_crm
+ACC-00845,GridAnalytics 845,billing@gridanalytics845.example.com,SMB,Europe,HealthTech,Product-Led Viral,2026-03-03,2026-05-11 19:34:00,salesforce_crm
+ACC-00846,ApexTech 846,billing@apextech846.example.com,enterprise,NA,E-Commerce,Paid Search,2026-11-01,2026-12-24 11:44:00,salesforce_crm
+ACC-00847, CloudSystems 847 ,billing@cloudsystems847.example.com,SMB,EMEA,Media,partner referral,2026-01-19,2026-12-14 11:21:00,salesforce_crm
+ACC-00848,PulseAI 848,billing@pulseai848.example.com,SMB,LATAM,Logistics,paid search,09-02-2026,2026-04-14 15:10:00,salesforce_crm
+ACC-00849,HelixDigital 849,billing@helixdigital849.example.com,Mid-Market,NA,E-Commerce,Product-Led Viral,2026-08-23,2026-12-05 09:45:00,salesforce_crm
+ACC-00850,MetricGroup 850,billing@metricgroup850.example.com,SMB,EMEA,null,Outbound Sales,2025-06-23,2025-11-15 15:54:00,salesforce_crm
+ACC-00851,HelixHQ 851,billing@helixhq851.example.com,SMB,EMEA,DevTools,Paid Search,2025-11-19,2026-12-10 20:04:00,salesforce_crm
+ACC-00852,JetDigital 852,billing@jetdigital852.example.com,SMB,U.S./NA,DevTools,Product-Led Viral,2025-09-07,2026-12-06 03:21:00,salesforce_crm
+ACC-00853,ApexDigital 853,billing@apexdigital853.example.com,SMB,NA,EdTech,Outbound Sales,2026-12-25,2026-12-11 18:57:00,salesforce_crm
+ACC-00854,FlowLabs 854,billing@flowlabs854.example.com,Mid-Market,latam,DevTools,Paid Search,2026-04-19,2026-05-15 01:03:00,salesforce_crm
+ACC-00855,LuminaTech 855,billing@luminatech855.example.com,Enterprise,LATAM,FinTech,Organic Search,2026-12-19,2026-12-15 03:29:00,salesforce_crm
+ACC-00856,LuminaGroup 856,billing@luminagroup856.example.com,smb,APAC,Logistics,Organic Search,2025-08-14,2026-12-13 16:37:00,salesforce_crm
+ACC-00857,WaveDigital 857,billing@wavedigital857.example.com,Enterprise,NA,,Paid Search,2025-06-16,2026-12-01 07:14:00,salesforce_crm
+ACC-00858,ApexHQ 858,billing@apexhq858.example.com,SMB,NA,DevTools,  Product-Led Viral  ,2026-12-07,2026-12-05 18:40:00,salesforce_crm
+ACC-00859,OrbitDigital 859,billing@orbitdigital859.example.com,Mid-Market, APAC ,Media,Product-Led Viral,2026-12-06,2026-12-16 11:27:00,salesforce_crm
+ACC-00860,RelayLabs 860,billing@relaylabs860.example.com,Mid-Market,na,EdTech,Outbound Sales,2026-08-14,2026-12-21 07:17:00,salesforce_crm
+ACC-00861,WaveLabs 861,,Enterprise,NA,,Organic Search,22-09-2025,2026-12-23 17:50:00,salesforce_crm
+ACC-00862,MetricSolutions 862,billing@metricsolutions862.example.com,SMB,APAC,Media,Organic Search,2026-08-04,2026-12-05 08:41:00,salesforce_crm
+ACC-00863,WaveAnalytics 863,billing@waveanalytics863.example.com,SMB,EMEA,FinTech,Partner Referral,2026-05-11,2026-12-24 06:15:00,salesforce_crm
+ACC-00864,NovaSolutions 864,billing@novasolutions864.example.com,Enterprise,EMEA,Media,Organic Search,2026-01-04,2026-12-01 02:32:00,salesforce_crm
+ACC-00865,NovaWorks 865,billing@novaworks865.example.com,SMB,LATAM,,Product-Led Viral,2026-10-08,2026-12-09 13:46:00,salesforce_crm
+ACC-00866,EdgeDigital 866,billing@edgedigital866.example.com,SMB,NA,FinTech,ORGANIC SEARCH,2026-06-09,2026-12-19 11:09:00,salesforce_crm
+ACC-00867,DataSystems 867,billing@datasystems867.example.com,SMB,NA,E-Commerce,Paid Search,2026-07-25,2026-12-13 09:15:00,salesforce_crm
+ACC-00868,ZenithGroup 868,billing@zenithgroup868.example.com,SMB,NA,null,Product-Led Viral,03/15/2026,2026-04-24 17:09:00,salesforce_crm
+ACC-00869,IonNetworks 869,billing@ionnetworks869.example.com,SMB,EMEA,EdTech,Product-Led Viral,2026-09-08,2026-12-15 17:43:00,salesforce_crm
+ACC-00870,VectorNetworks 870,billing@vectornetworks870.example.com,Mid-Market,EMEA,DevTools,Organic Search,2026-04-10,2026-08-04 17:31:00,salesforce_crm
+ACC-00871,ScaleWorks 871,billing@scaleworks871.example.com,SMB,Europe,DevTools,Paid Search,2025-10-27,2025-12-10 09:51:00,salesforce_crm
+ACC-00872,ZenithAI 872,billing@zenithai872.example.com,Mid-Market,NA,Logistics,Organic Search,2025-09-28,2025-10-07 15:04:00,salesforce_crm
+ACC-00873,KinetixCloud 873,billing@kinetixcloud873.example.com,Mid-Market,latam,null,Partner Referral,2026-08-20,2026-12-13 21:48:00,salesforce_crm
+ACC-00874,KinetixSolutions 874,billing@kinetixsolutions874.example.com,SMB,NA,FinTech,Organic Search,2025-10-28,2026-09-21 18:18:00,salesforce_crm
+ACC-00875,UnityAnalytics 875,billing@unityanalytics875.example.com,Enterprise,APAC,HealthTech,Product-Led Viral,16-04-2025,2026-12-22 22:02:00,salesforce_crm
+ACC-00876,TempoLabs 876,billing@tempolabs876.example.com,SMB,NA,Logistics,Organic Search,05/02/2025,2026-02-08 20:54:00,salesforce_crm
+ACC-00877,BrightTech 877,billing@brighttech877.example.com,SMB,LATAM,EdTech,  Product-Led Viral  ,2026-06-14,2026-12-01 05:54:00,salesforce_crm
+ACC-00878,PulseWorks 878,,SMB,EMEA,FinTech,Organic Search,04-10-2026,2026-12-17 07:22:00,salesforce_crm
+ACC-00879,GridAnalytics 879,billing@gridanalytics879.example.com,SMB,NA,E-Commerce,Outbound Sales,2026-06-05,2026-08-10 13:00:00,salesforce_crm
+ACC-00880,MetricNetworks 880,billing@metricnetworks880.example.com,SMB,EMEA,FinTech,Paid Search,2025-01-03,2025-11-08 04:47:00,salesforce_crm
+ACC-00881, NovaGroup 881 ,billing@novagroup881.example.com,SMB,APAC,E-Commerce,outbound sales,2026-08-26,2026-09-24 09:02:00,salesforce_crm
+ACC-00882,VectorCorp 882,billing@vectorcorp882.example.com,Mid-Market,EMEA,E-Commerce,Organic Search,2025-10-21,2026-12-19 03:11:00,salesforce_crm
+ACC-00883,IonTech 883,billing@iontech883.example.com,Enterprise,NA,HealthTech,Paid Search,2026-03-26,2026-04-16 09:30:00,salesforce_crm
+ACC-00884,ApexSystems 884,billing@apexsystems884.example.com,smb, North America ,E-Commerce,Paid Search,2025-07-02,2025-11-23 15:52:00,salesforce_crm
+ACC-00885,WaveDigital 885,billing@wavedigital885.example.com,SMB,EMEA,Logistics,Outbound Sales,2026-11-05,2026-12-15 21:43:00,salesforce_crm
+ACC-00886,GridHQ 886,billing@gridhq886.example.com,SMB,NA,E-Commerce,Partner Referral,2026-08-12,2026-12-21 06:28:00,salesforce_crm
+ACC-00887,QuantumLabs 887,billing@quantumlabs887.example.com,Enterprise,NA,FinTech,Paid Search,2026-03-26,2026-12-08 08:51:00,salesforce_crm
+ACC-00888,TempoTech 888,,SMB,APAC,DevTools,Outbound Sales,2026-10-02,2026-12-19 02:19:00,salesforce_crm
+ACC-00889,KinetixAI 889,billing@kinetixai889.example.com,SMB,NA,HealthTech,  Product-Led Viral  ,2026-08-02,2026-12-06 11:44:00,salesforce_crm
+ACC-00890,GridSolutions 890,billing@gridsolutions890.example.com,smb,LATAM,EdTech,Paid Search,2025-11-07,2026-12-09 05:14:00,salesforce_crm
+ACC-00891,JetLabs 891,billing@jetlabs891.example.com,Enterprise,NA,EdTech,Organic Search,2025-01-07,2026-12-15 02:43:00,salesforce_crm
+ACC-00892,WaveSoftware 892,billing@wavesoftware892.example.com,SMB,NA,Logistics,Product-Led Viral,2026-05-27,2026-12-11 09:37:00,salesforce_crm
+ACC-00893,NovaTech 893,billing@novatech893.example.com,Mid-Market,EMEA,E-Commerce,Partner Referral,2026-09-12,2026-12-03 19:57:00,salesforce_crm
+ACC-00894,UnitySoftware 894,billing@unitysoftware894.example.com,smb,N.A.,DevTools,Paid Search,2026-01-10,2026-05-04 02:32:00,salesforce_crm
+ACC-00895,IonLabs 895,billing@ionlabs895.example.com,SMB,LATAM,HealthTech,Organic Search,2026-11-10,2026-12-23 02:14:00,salesforce_crm
+ACC-00896,OrbitSoftware 896,billing@orbitsoftware896.example.com,SMB,emea,FinTech,Product-Led Viral,2026-01-24,2026-11-20 05:57:00,salesforce_crm
+ACC-00897,DataWorks 897,billing@dataworks897.example.com,SMB,EMEA,FinTech,Partner Referral,2026-04-21,2026-08-04 02:04:00,salesforce_crm
+ACC-00898,TempoTech 898,billing@tempotech898.example.com,SMB,apac,DevTools,Product-Led Viral,2026-05-28,2026-12-04 20:40:00,salesforce_crm
+ACC-00899,QuantumAnalytics 899,billing@quantumanalytics899.example.com,SMB,LATAM,HealthTech,Organic Search,2025-08-07,2026-08-05 04:23:00,salesforce_crm
+ACC-00900,ScaleHQ 900,billing@scalehq900.example.com,smb,EMEA,Media,Organic Search,2026-02-23,2026-07-09 11:23:00,salesforce_crm
+ACC-00901, NovaSoftware 901 ,billing@novasoftware901.example.com,SMB,APAC,FinTech,Product-Led Viral,2026-10-13,2026-12-14 20:15:00,salesforce_crm
+ACC-00902,ScaleSolutions 902,billing@scalesolutions902.example.com,SMB,NA,E-Commerce,PRODUCT-LED VIRAL,2025-11-15,2026-09-15 16:29:00,salesforce_crm
+ACC-00903,NovaHQ 903,billing@novahq903.example.com,SMB,LATAM,Media,Product-Led Viral,2026-12-15,2026-12-11 15:32:00,salesforce_crm
+ACC-00904,OrbitAI 904,billing@orbitai904.example.com,mid-market,NA,FinTech,Partner Referral,03/01/2026,2026-12-16 13:12:00,salesforce_crm
+ACC-00905,RelayWorks 905,billing@relayworks905.example.com,Enterprise,LATAM,FinTech,Organic Search,2025-03-24,2026-12-01 09:33:00,salesforce_crm
+ACC-00906,WaveLabs 906,billing@wavelabs906.example.com,Mid-Market,NA,Media,Product-Led Viral,2025-08-20,2026-05-10 03:36:00,salesforce_crm
+ACC-00907, BrightAI 907 ,billing@brightai907.example.com,Enterprise,APAC,FinTech,Paid Search,2026-02-08,2026-12-14 15:22:00,salesforce_crm
+ACC-00908, JetDigital 908 ,billing@jetdigital908.example.com,enterprise,EMEA,E-Commerce,Organic Search,07/07/2026,2026-12-18 10:03:00,salesforce_crm
+ACC-00909, LuminaSolutions 909 ,billing@luminasolutions909.example.com,Mid-Market,NA,Media,Product-Led Viral,01-04-2026,2026-05-07 09:32:00,salesforce_crm
+ACC-00910,RelayNetworks 910,billing@relaynetworks910.example.com,SMB,NA,E-Commerce,Product-Led Viral,12-01-2025,2025-02-05 12:41:00,salesforce_crm
+ACC-00911,FlowAI 911,billing@flowai911.example.com,Mid-Market,LATAM,EdTech,Organic Search,2026-07-18,2026-12-05 02:51:00,salesforce_crm
+ACC-00912,HelixSoftware 912,billing@helixsoftware912.example.com,SMB,EMEA,HealthTech,Outbound Sales,2025-12-12,2026-07-14 05:34:00,salesforce_crm
+ACC-00913, DataAnalytics 913 ,,Mid-Market,N.A.,Media,  Organic Search  ,2026-02-18,2026-12-19 11:36:00,salesforce_crm
+ACC-00914,LuminaLabs 914,billing@luminalabs914.example.com,Mid-Market,LATAM,HealthTech,Organic Search,2025-09-03,2026-12-10 12:32:00,salesforce_crm
+ACC-00915,NovaWorks 915,billing@novaworks915.example.com,SMB,EMEA,FinTech,Organic Search,19-12-2026,2026-12-12 13:34:00,salesforce_crm
+ACC-00916,QuantumAI 916,billing@quantumai916.example.com,smb,EMEA,HealthTech,Partner Referral,2026-09-15,2026-12-08 14:36:00,salesforce_crm
+ACC-00917,PulseLabs 917,billing@pulselabs917.example.com,SMB,EMEA,Logistics,Outbound Sales,2026-12-03,2026-12-12 09:22:00,salesforce_crm
+ACC-00918,TempoCloud 918,billing@tempocloud918.example.com,Enterprise,NA,FinTech,Organic Search,2026-12-25,2026-12-08 01:27:00,salesforce_crm
+ACC-00919,DataWorks 919,billing@dataworks919.example.com,SMB,EMEA,EdTech,Paid Search,2026-10-04,2026-12-12 01:27:00,salesforce_crm
+ACC-00920,LuminaSolutions 920,billing@luminasolutions920.example.com,SMB, LATAM,E-Commerce,Outbound Sales,2026-01-21,2026-05-13 13:50:00,salesforce_crm
+ACC-00921,QuantumLabs 921,billing@quantumlabs921.example.com,mid-market,LATAM,EdTech,Outbound Sales,2026-07-05,2026-12-19 00:55:00,salesforce_crm
+ACC-00922,EdgeCorp 922,billing@edgecorp922.example.com,SMB,APAC,E-Commerce,Organic Search,2026-03-10,2026-08-12 18:17:00,salesforce_crm
+ACC-00923,CloudDigital 923,billing@clouddigital923.example.com,Mid-Market,LATAM,Media,Paid Search,2026-06-01,2026-08-13 14:00:00,salesforce_crm
+ACC-00924,HelixTech 924,,enterprise,na,Logistics,Partner Referral,2026-04-20,2026-12-06 01:00:00,salesforce_crm
+ACC-00925,GridTech 925,billing@gridtech925.example.com,SMB,NA,EdTech,Partner Referral,2026-11-12,2026-12-22 21:07:00,salesforce_crm
+ACC-00926,QuantumCloud 926,billing@quantumcloud926.example.com,SMB,NA,HealthTech,  Paid Search  ,2025-01-09,2026-07-14 07:56:00,salesforce_crm
+ACC-00927,UnityDigital 927,billing@unitydigital927.example.com,SMB,EMEA,E-Commerce,Partner Referral,2026-01-12,2026-07-15 11:50:00,salesforce_crm
+ACC-00928, KinetixLabs 928 ,billing@kinetixlabs928.example.com,Mid-Market,APAC,EdTech,Partner Referral,2026-12-12,2026-12-12 15:04:00,salesforce_crm
+ACC-00929, JetNetworks 929 ,billing@jetnetworks929.example.com,Mid-Market,NA,Logistics,Partner Referral,2025-07-04,2026-03-21 12:17:00,salesforce_crm
+ACC-00930,RelayDigital 930,billing@relaydigital930.example.com,smb,APAC,Media,Organic Search,2026-11-20,2026-12-22 05:45:00,salesforce_crm
+ACC-00931,BrightSystems 931,billing@brightsystems931.example.com,smb,NA,DevTools,partner referral,02-11-2025,2026-02-02 03:07:00,salesforce_crm
+ACC-00932,CloudNetworks 932,billing@cloudnetworks932.example.com,SMB,Europe,HealthTech,Organic Search,01/07/2025,2025-03-03 15:46:00,salesforce_crm
+ACC-00933,EdgeNetworks 933,,Mid-Market,LATAM,Media,Outbound Sales,2026-10-23,2026-12-02 15:31:00,salesforce_crm
+ACC-00934,ZenithCorp 934,billing@zenithcorp934.example.com,SMB,NA,FinTech,Product-Led Viral,2026-02-12,2026-06-08 19:35:00,salesforce_crm
+ACC-00935,RelayHQ 935,billing@relayhq935.example.com,SMB,NA,E-Commerce,Outbound Sales,2025-09-09,2025-10-06 17:11:00,salesforce_crm
+ACC-00936, KinetixHQ 936 ,billing@kinetixhq936.example.com,Mid-Market,EMEA,E-Commerce,Product-Led Viral,24-08-2025,2026-12-02 14:36:00,salesforce_crm
+ACC-00937,IonWorks 937,billing@ionworks937.example.com,SMB,EMEA,HealthTech,Outbound Sales,2026-09-06,2026-12-05 20:52:00,salesforce_crm
+ACC-00938,QuantumGroup 938,billing@quantumgroup938.example.com,Mid-Market, APAC ,DevTools,  Organic Search  ,18-12-2026,2026-12-05 03:13:00,salesforce_crm
+ACC-00939,BrightCorp 939,billing@brightcorp939.example.com,SMB,Europe,EdTech,PARTNER REFERRAL,2026-05-12,2026-12-20 04:46:00,salesforce_crm
+ACC-00940,UnityTech 940,billing@unitytech940.example.com,SMB,EMEA,Logistics,Paid Search,2025-09-22,2025-10-11 20:30:00,salesforce_crm
+ACC-00941,UnityTech 941,billing@unitytech941.example.com,Mid-Market,EMEA,FinTech,Outbound Sales,2026-04-13,2026-12-18 08:10:00,salesforce_crm
+ACC-00942,NovaSystems 942,billing@novasystems942.example.com,Mid-Market,NA,E-Commerce,Organic Search,2026-09-07,2026-12-23 05:58:00,salesforce_crm
+ACC-00943,WaveWorks 943,billing@waveworks943.example.com,SMB,NA,E-Commerce,Partner Referral,2025-06-06,2026-12-14 05:23:00,salesforce_crm
+ACC-00944,NovaTech 944,billing@novatech944.example.com,SMB,APAC,Media,Organic Search,2025-10-19,2025-11-22 09:58:00,salesforce_crm
+ACC-00945,HelixSystems 945,billing@helixsystems945.example.com,Mid-Market,NA,Media,Paid Search,2025-05-12,2026-08-01 02:50:00,salesforce_crm
+ACC-00946,ApexAI 946,billing@apexai946.example.com,SMB,NA,HealthTech,Product-Led Viral,2025-10-26,2026-07-24 03:21:00,salesforce_crm
+ACC-00947,MetricHQ 947,billing@metrichq947.example.com,SMB,NA,Media,Organic Search,2026-05-16,2026-06-18 04:41:00,salesforce_crm
+ACC-00948,TempoTech 948,billing@tempotech948.example.com,SMB,Latin America,E-Commerce,Organic Search,2025-11-23,2026-02-21 18:05:00,salesforce_crm
+ACC-00949, WaveWorks 949 ,billing@waveworks949.example.com,SMB,EMEA,Logistics,Partner Referral,2025-08-16,2026-01-10 14:56:00,salesforce_crm
+ACC-00950,IonCloud 950,billing@ioncloud950.example.com,Enterprise,EMEA,EdTech,Paid Search,01/14/2025,2026-12-18 01:49:00,salesforce_crm
+ACC-00951,PulseLabs 951,billing@pulselabs951.example.com,smb,LATAM,DevTools,Paid Search,2026-07-08,2026-12-04 16:46:00,salesforce_crm
+ACC-00952, ZenithGroup 952 ,billing@zenithgroup952.example.com,Enterprise,APAC,EdTech,Partner Referral,2026-01-19,2026-12-16 17:28:00,salesforce_crm
+ACC-00953,FlowTech 953,billing@flowtech953.example.com,SMB,EMEA,Logistics,Organic Search,21-12-2025,2026-12-24 16:16:00,salesforce_crm
+ACC-00954,OrbitSystems 954,billing@orbitsystems954.example.com,Mid-Market,LATAM,Media,PAID SEARCH,2026-01-16,2026-12-23 10:26:00,salesforce_crm
+ACC-00955,FlowCloud 955,billing@flowcloud955.example.com,SMB,EMEA,DevTools,Product-Led Viral,2026-03-26,2026-04-14 16:14:00,salesforce_crm
+ACC-00956, JetDigital 956 ,billing@jetdigital956.example.com,Mid-Market,EMEA,E-Commerce,Product-Led Viral,2026-09-14,2026-12-18 14:54:00,salesforce_crm
+ACC-00957,ZenithWorks 957,billing@zenithworks957.example.com,SMB,APAC,EdTech,Paid Search,2026-11-12,2026-12-08 15:50:00,salesforce_crm
+ACC-00958, QuantumWorks 958 ,billing@quantumworks958.example.com,Enterprise,APAC,E-Commerce,Organic Search,2025-08-24,2026-12-18 00:17:00,salesforce_crm
+ACC-00959,UnityNetworks 959,billing@unitynetworks959.example.com,SMB,EMEA,DevTools,Outbound Sales,2026-09-22,2026-12-13 01:58:00,salesforce_crm
+ACC-00960,ApexTech 960,billing@apextech960.example.com,Mid-Market,LATAM,HealthTech,Paid Search,2025-04-13,2026-12-02 04:58:00,salesforce_crm
+ACC-00961,DataHQ 961,billing@datahq961.example.com,SMB,EMEA,Logistics,Product-Led Viral,2026-10-27,2026-12-22 10:28:00,salesforce_crm
+ACC-00962,CloudGroup 962,billing@cloudgroup962.example.com,SMB,NA,HealthTech,Partner Referral,2025-09-07,2026-08-09 15:57:00,salesforce_crm
+ACC-00963,FlowNetworks 963,billing@flownetworks963.example.com,Enterprise,EMEA,HealthTech,Organic Search,23-07-2026,2026-12-22 21:52:00,salesforce_crm
+ACC-00964,DataCloud 964,billing@datacloud964.example.com,SMB,NA,EdTech,Paid Search,2025-03-02,2025-11-08 07:11:00,salesforce_crm
+ACC-00965,OrbitDigital 965,billing@orbitdigital965.example.com,SMB,apac,DevTools,Partner Referral,2025-05-25,2025-08-21 11:19:00,salesforce_crm
+ACC-00966,KinetixGroup 966,billing@kinetixgroup966.example.com,Enterprise,NA,EdTech,Product-Led Viral,12/02/2026,2026-12-05 07:53:00,salesforce_crm
+ACC-00967,IonAI 967,billing@ionai967.example.com,Mid-Market,EMEA,Media,  Product-Led Viral  ,2026-01-08,2026-11-08 10:43:00,salesforce_crm
+ACC-00968,UnityWorks 968,billing@unityworks968.example.com,Enterprise,EMEA,FinTech,Organic Search,2025-01-22,2026-12-23 21:44:00,salesforce_crm
+ACC-00969,VectorNetworks 969,billing@vectornetworks969.example.com,SMB,NA,E-Commerce,Paid Search,2026-05-22,2026-09-12 14:40:00,salesforce_crm
+ACC-00970,GridNetworks 970,billing@gridnetworks970.example.com,SMB,NA,FinTech,Organic Search,2026-09-12,2026-12-20 12:42:00,salesforce_crm
+ACC-00971,NovaCloud 971,billing@novacloud971.example.com,SMB,NA,EdTech,Organic Search,2026-01-06,2026-05-16 07:58:00,salesforce_crm
+ACC-00972,RelayDigital 972,billing@relaydigital972.example.com,SMB,NA,HealthTech,PARTNER REFERRAL,2026-02-19,2026-07-24 02:51:00,salesforce_crm
+ACC-00973,ApexSystems 973,billing@apexsystems973.example.com,SMB,EMEA,Logistics,Product-Led Viral,2026-05-01,2026-06-01 00:15:00,salesforce_crm
+ACC-00974,KinetixAI 974,billing@kinetixai974.example.com,SMB,NA,DevTools,Product-Led Viral,2026-07-11,2026-08-03 16:21:00,salesforce_crm
+ACC-00975, CloudWorks 975 ,billing@cloudworks975.example.com,SMB,NA,null,Outbound Sales,2026-08-21,2026-11-09 22:33:00,salesforce_crm
+ACC-00976,TempoAI 976,billing@tempoai976.example.com,Enterprise,NA,Media,Product-Led Viral,2026-12-11,2026-12-10 20:57:00,salesforce_crm
+ACC-00977,TempoAI 977,billing@tempoai977.example.com,Mid-Market,APAC,Logistics,Organic Search,2025-12-02,2026-12-08 12:12:00,salesforce_crm
+ACC-00978,DataNetworks 978,billing@datanetworks978.example.com,SMB,EMEA,FinTech,Product-Led Viral,05-06-2026,2026-12-22 21:20:00,salesforce_crm
+ACC-00979,KinetixDigital 979,billing@kinetixdigital979.example.com,SMB,NA,Media,Partner Referral,2025-09-08,2026-09-12 03:57:00,salesforce_crm
+ACC-00980,GridDigital 980,billing@griddigital980.example.com,SMB,U.S./NA,HealthTech,Organic Search,2026-10-04,2026-11-18 04:58:00,salesforce_crm
+ACC-00981,ApexSoftware 981,billing@apexsoftware981.example.com,Enterprise,NA,DevTools,PAID SEARCH,2025-01-22,2026-07-11 00:30:00,salesforce_crm
+ACC-00982,GridGroup 982,billing@gridgroup982.example.com,Enterprise,APAC,EdTech,Outbound Sales,16-07-2025,2026-12-11 07:15:00,salesforce_crm
+ACC-00983,DataHQ 983,billing@datahq983.example.com,Enterprise,LATAM,EdTech,Partner Referral,2025-09-01,2026-12-18 03:04:00,salesforce_crm
+ACC-00984,TempoSolutions 984,billing@temposolutions984.example.com,Mid-Market,EMEA,HealthTech,Organic Search,2026-02-27,2026-11-19 01:46:00,salesforce_crm
+ACC-00985,NovaGroup 985,billing@novagroup985.example.com,SMB,APAC,Logistics,  Partner Referral  ,2025-11-04,2026-05-22 07:38:00,salesforce_crm
+ACC-00986,JetSystems 986,billing@jetsystems986.example.com,Enterprise,EMEA,HealthTech,Organic Search,12/07/2026,2026-12-11 07:13:00,salesforce_crm
+ACC-00987,ZenithSoftware 987,billing@zenithsoftware987.example.com,Mid-Market,EMEA,Logistics,Organic Search,2026-11-07,2026-12-18 03:10:00,salesforce_crm
+ACC-00988, MetricTech 988 ,billing@metrictech988.example.com,Mid-Market,NA,EdTech,  Product-Led Viral  ,2026-12-02,2026-12-13 16:35:00,salesforce_crm
+ACC-00989,MetricDigital 989,billing@metricdigital989.example.com,Mid-Market,NA,Logistics,Product-Led Viral,2026-08-02,2026-12-21 01:29:00,salesforce_crm
+ACC-00990,LuminaWorks 990,billing@luminaworks990.example.com,SMB,NA,EdTech,Product-Led Viral,2026-10-23,2026-12-11 13:49:00,salesforce_crm
+ACC-00991,QuantumDigital 991,billing@quantumdigital991.example.com,SMB,APAC,Logistics,Paid Search,2025-12-23,2026-07-13 09:26:00,salesforce_crm
+ACC-00992,ZenithSystems 992,billing@zenithsystems992.example.com,SMB,APAC,HealthTech,Organic Search,2025-04-19,2026-06-06 20:37:00,salesforce_crm
+ACC-00993,QuantumGroup 993,billing@quantumgroup993.example.com,Mid-Market,U.S./NA,,Outbound Sales,2025-03-13,2026-12-03 10:24:00,salesforce_crm
+ACC-00994, FlowGroup 994 ,billing@flowgroup994.example.com,SMB,EMEA,HealthTech,Organic Search,2026-01-17,2026-12-08 08:33:00,salesforce_crm
+ACC-00995,CloudAnalytics 995,billing@cloudanalytics995.example.com,smb,EMEA,E-Commerce,Product-Led Viral,2026-09-25,2026-12-18 20:33:00,salesforce_crm
+ACC-00996,KinetixGroup 996,billing@kinetixgroup996.example.com,mid-market,NA,HealthTech,Outbound Sales,2026-04-25,2026-05-22 21:25:00,salesforce_crm
+ACC-00997,ScaleCorp 997,billing@scalecorp997.example.com,SMB,N.A.,Media,Product-Led Viral,2026-08-03,2026-12-16 01:54:00,salesforce_crm
+ACC-00998,WaveWorks 998,billing@waveworks998.example.com,Mid-Market,EMEA,HealthTech,Product-Led Viral,2025-11-17,2026-12-05 17:38:00,salesforce_crm
+ACC-00999,NovaWorks 999,billing@novaworks999.example.com,Mid-Market,APAC,E-Commerce,Outbound Sales,2026-06-03,2026-12-10 18:36:00,salesforce_crm
+ACC-01000,OrbitHQ 1000,billing@orbithq1000.example.com,SMB,LATAM,HealthTech,Outbound Sales,2025-11-28,2026-01-10 20:35:00,salesforce_crm
+ACC-01001,HelixAnalytics 1001,billing@helixanalytics1001.example.com,SMB,NA,Logistics,Paid Search,2026-08-25,2026-12-01 20:41:00,salesforce_crm
+ACC-01002,EdgeAI 1002,billing@edgeai1002.example.com,SMB,APAC,EdTech,Outbound Sales,2025-03-24,2025-09-17 04:14:00,salesforce_crm
+ACC-01003,CloudCloud 1003,billing@cloudcloud1003.example.com,SMB,apac,Logistics,Outbound Sales,2026-05-02,2026-12-19 10:43:00,salesforce_crm
+ACC-01004,NovaTech 1004,billing@novatech1004.example.com,SMB,NA,FinTech,Paid Search,09/26/2025,2026-12-15 16:23:00,salesforce_crm
+ACC-01005,HelixHQ 1005,billing@helixhq1005.example.com,SMB,NA,FinTech,Partner Referral,2025-05-06,2026-01-08 11:51:00,salesforce_crm
+ACC-01006,RelayCorp 1006,billing@relaycorp1006.example.com,SMB,NA,FinTech,Partner Referral,2026-02-11,2026-12-24 08:10:00,salesforce_crm
+ACC-01007,IonAnalytics 1007,billing@ionanalytics1007.example.com,SMB,LATAM,DevTools,Outbound Sales,2025-12-08,2026-05-04 04:54:00,salesforce_crm
+ACC-01008,EdgeAI 1008,billing@edgeai1008.example.com,SMB,EMEA,Logistics,Outbound Sales,2025-12-10,2026-08-16 05:34:00,salesforce_crm
+ACC-01009,ScaleWorks 1009,billing@scaleworks1009.example.com,SMB,NA,E-Commerce,ORGANIC SEARCH,2026-05-12,2026-12-04 15:07:00,salesforce_crm
+ACC-01010,GridHQ 1010,billing@gridhq1010.example.com,Mid-Market,EMEA,Media,Paid Search,2026-08-07,2026-12-13 09:28:00,salesforce_crm
+ACC-01011,CloudCloud 1011,billing@cloudcloud1011.example.com,Enterprise,EMEA,DevTools,Organic Search,21-05-2026,2026-12-02 16:50:00,salesforce_crm
+ACC-01012,BrightAI 1012,billing@brightai1012.example.com,Mid-Market,APAC,DevTools,Organic Search,2026-10-19,2026-12-06 00:02:00,salesforce_crm
+ACC-01013,OrbitTech 1013,billing@orbittech1013.example.com,Mid-Market,APAC,Media,  Partner Referral  ,2026-08-20,2026-11-18 20:26:00,salesforce_crm
+ACC-01014,CloudAI 1014,billing@cloudai1014.example.com,Enterprise,NA,DevTools,Outbound Sales,2026-07-12,2026-12-01 06:01:00,salesforce_crm
+ACC-01015, DataHQ 1015 ,billing@datahq1015.example.com,Mid-Market,NA,E-Commerce,Paid Search,2026-01-07,2026-12-23 00:47:00,salesforce_crm
+ACC-01016,BrightWorks 1016,billing@brightworks1016.example.com,SMB, North America ,E-Commerce,organic search,2026-04-12,2026-11-01 20:07:00,salesforce_crm
+ACC-01017,BrightTech 1017,billing@brighttech1017.example.com,Enterprise,NA,Logistics,Partner Referral,2026-08-20,2026-12-06 19:03:00,salesforce_crm
+ACC-01018,JetCorp 1018,billing@jetcorp1018.example.com,SMB,APAC,,Outbound Sales,2025-11-24,2026-12-20 16:13:00,salesforce_crm
+ACC-01019,PulseGroup 1019,billing@pulsegroup1019.example.com,Enterprise,NA,E-Commerce,PAID SEARCH,02/07/2026,2026-12-21 12:57:00,salesforce_crm
+ACC-01020,MetricSolutions 1020,billing@metricsolutions1020.example.com,Mid-Market,EMEA,DevTools,Organic Search,2025-04-23,2026-12-02 17:00:00,salesforce_crm
+ACC-01021,BrightGroup 1021,billing@brightgroup1021.example.com,SMB,apac,HealthTech,paid search,2025-05-12,2026-12-24 10:35:00,salesforce_crm
+ACC-01022,BrightAI 1022,billing@brightai1022.example.com,SMB, EMEA ,EdTech,Paid Search,2025-07-22,2026-01-09 11:48:00,salesforce_crm
+ACC-01023, RelayDigital 1023 ,,SMB,NA,HealthTech,Product-Led Viral,2026-12-20,2026-12-02 02:40:00,salesforce_crm
+ACC-01024, GridGroup 1024 ,billing@gridgroup1024.example.com,SMB,APAC,Logistics,Product-Led Viral,2025-04-26,2025-05-01 16:34:00,salesforce_crm
+ACC-01025, RelayTech 1025 ,billing@relaytech1025.example.com,SMB,NA,Logistics,Partner Referral,2026-07-13,2026-12-13 05:14:00,salesforce_crm
+ACC-01026,TempoNetworks 1026,billing@temponetworks1026.example.com,Mid-Market,LATAM,Media,Product-Led Viral,27-04-2026,2026-12-08 22:20:00,salesforce_crm
+ACC-01027,GridGroup 1027,billing@gridgroup1027.example.com,SMB,APAC,E-Commerce,Paid Search,2026-03-13,2026-04-03 00:10:00,salesforce_crm
+ACC-01028,MetricLabs 1028,billing@metriclabs1028.example.com,SMB,APAC,EdTech,Paid Search,2026-11-17,2026-12-16 11:34:00,salesforce_crm
+ACC-01029,ApexNetworks 1029,billing@apexnetworks1029.example.com,SMB, North America ,DevTools,Paid Search,2025-01-19,2025-05-08 06:06:00,salesforce_crm
+ACC-01030,RelaySoftware 1030,billing@relaysoftware1030.example.com,Mid-Market,na,N/A,Organic Search,2026-01-28,2026-07-19 09:14:00,salesforce_crm
+ACC-01031,KinetixAnalytics 1031,billing@kinetixanalytics1031.example.com,Mid-Market,Asia-Pacific,E-Commerce,Product-Led Viral,07/07/2025,2026-12-07 14:38:00,salesforce_crm
+ACC-01032,TempoSolutions 1032,billing@temposolutions1032.example.com,SMB,apac,E-Commerce,Outbound Sales,2026-10-03,2026-12-16 07:58:00,salesforce_crm
+ACC-01033,NovaAI 1033,billing@novaai1033.example.com,SMB,U.S./NA,null,Product-Led Viral,2026-12-23,2026-12-13 19:18:00,salesforce_crm
+ACC-01034,ScaleCloud 1034,billing@scalecloud1034.example.com,Mid-Market,emea,Media,Partner Referral,2026-08-19,2026-11-10 12:31:00,salesforce_crm
+ACC-01035,PulseHQ 1035,billing@pulsehq1035.example.com,Mid-Market,EMEA,FinTech,Paid Search,2025-06-16,2026-11-03 21:11:00,salesforce_crm
+ACC-01036,IonCloud 1036,billing@ioncloud1036.example.com,SMB,NA,Logistics,Organic Search,2025-08-08,2025-12-05 11:02:00,salesforce_crm
+ACC-01037,CloudSolutions 1037,billing@cloudsolutions1037.example.com,Enterprise,EMEA,Media,Product-Led Viral,2026-07-15,2026-12-18 01:57:00,salesforce_crm
+ACC-01038,ZenithHQ 1038,billing@zenithhq1038.example.com,SMB,NA,E-Commerce,Organic Search,2026-09-17,2026-12-08 09:37:00,salesforce_crm
+ACC-01039,TempoNetworks 1039,billing@temponetworks1039.example.com,Mid-Market,U.S./NA,Logistics,Partner Referral,2026-04-13,2026-12-17 20:07:00,salesforce_crm
+ACC-01040,DataAnalytics 1040,billing@dataanalytics1040.example.com,SMB,NA,FinTech,outbound sales,2025-11-23,2026-03-20 02:55:00,salesforce_crm
+ACC-01041,KinetixSystems 1041,billing@kinetixsystems1041.example.com,SMB,NA,E-Commerce,Outbound Sales,2025-08-02,2026-11-17 22:58:00,salesforce_crm
+ACC-01042,WaveSoftware 1042,billing@wavesoftware1042.example.com,Mid-Market,Latin America,FinTech,Product-Led Viral,2026-10-11,2026-12-01 00:54:00,salesforce_crm
+ACC-01043, VectorGroup 1043 ,billing@vectorgroup1043.example.com,SMB,na,Logistics,Paid Search,2025-10-09,2026-05-23 18:20:00,salesforce_crm
+ACC-01044,ApexSolutions 1044,billing@apexsolutions1044.example.com,Enterprise,NA,DevTools,Partner Referral,2025-01-04,2026-12-15 03:32:00,salesforce_crm
+ACC-01045,NovaAI 1045,billing@novaai1045.example.com,SMB,NA,Logistics,  Product-Led Viral  ,2025-06-16,2025-10-18 11:09:00,salesforce_crm
+ACC-01046,MetricAI 1046,billing@metricai1046.example.com,Enterprise,EMEA,HealthTech,Paid Search,04/20/2026,2026-10-03 02:54:00,salesforce_crm
+ACC-01047,RelayAnalytics 1047,billing@relayanalytics1047.example.com,SMB,NA,E-Commerce,Product-Led Viral,2026-10-01,2026-12-08 10:33:00,salesforce_crm
+ACC-01048,ApexAI 1048,billing@apexai1048.example.com,SMB,APAC,FinTech,Partner Referral,2026-02-01,2026-05-15 08:25:00,salesforce_crm
+ACC-01049,BrightLabs 1049,billing@brightlabs1049.example.com,smb,NA,Media,Paid Search,2026-01-12,2026-07-12 12:30:00,salesforce_crm
+ACC-01050,FlowCorp 1050,billing@flowcorp1050.example.com,SMB,APAC,DevTools,Paid Search,2025-02-28,2025-10-18 15:51:00,salesforce_crm
+ACC-01051,HelixSoftware 1051,billing@helixsoftware1051.example.com,SMB,NA,Media,product-led viral,26-07-2026,2026-09-10 18:38:00,salesforce_crm
+ACC-01052, TempoSystems 1052 ,billing@temposystems1052.example.com,Enterprise,NA,EdTech,Outbound Sales,2025-11-04,2026-12-12 18:25:00,salesforce_crm
+ACC-01053,NovaAnalytics 1053,billing@novaanalytics1053.example.com,SMB,NA,DevTools,  Partner Referral  ,05-09-2026,2026-12-06 13:35:00,salesforce_crm
+ACC-01054,LuminaTech 1054,billing@luminatech1054.example.com,SMB,NA,HealthTech,Outbound Sales,2026-07-23,2026-12-03 22:54:00,salesforce_crm
+ACC-01055,UnityNetworks 1055,billing@unitynetworks1055.example.com,SMB,NA,E-Commerce,Outbound Sales,2026-01-07,2026-09-04 10:47:00,salesforce_crm
+ACC-01056,DataSolutions 1056,billing@datasolutions1056.example.com,Mid-Market,NA,Logistics,Outbound Sales,2025-11-06,2026-12-21 22:58:00,salesforce_crm
+ACC-01057,CloudSystems 1057,billing@cloudsystems1057.example.com,SMB,EMEA,FinTech,Outbound Sales,10/24/2025,2025-11-21 12:54:00,salesforce_crm
+ACC-01058,PulseTech 1058,billing@pulsetech1058.example.com,Mid-Market,NA,E-Commerce,Paid Search,2025-12-20,2026-08-02 14:30:00,salesforce_crm
+ACC-01059,ApexWorks 1059,billing@apexworks1059.example.com,SMB,NA,DevTools,  Paid Search  ,2025-02-07,2025-03-24 21:19:00,salesforce_crm
+ACC-01060,WaveAnalytics 1060,billing@waveanalytics1060.example.com,SMB,N.A.,Logistics,PRODUCT-LED VIRAL,2026-10-27,2026-11-07 09:57:00,salesforce_crm
+ACC-01061,DataAI 1061,billing@dataai1061.example.com,Mid-Market,EMEA,HealthTech,Paid Search,2025-10-20,2026-05-04 20:25:00,salesforce_crm
+ACC-01062,LuminaTech 1062,billing@luminatech1062.example.com,SMB,NA,E-Commerce,Outbound Sales,01/24/2025,2025-04-16 10:07:00,salesforce_crm
+ACC-01063,FlowCloud 1063,billing@flowcloud1063.example.com,SMB,NA,Logistics,Outbound Sales,2026-07-02,2026-08-04 16:54:00,salesforce_crm
+ACC-01064, NovaCloud 1064 ,billing@novacloud1064.example.com,Mid-Market,LATAM,,Organic Search,2026-07-17,2026-12-16 17:25:00,salesforce_crm
+ACC-01065,ZenithSystems 1065,billing@zenithsystems1065.example.com,Mid-Market,NA,Logistics,Outbound Sales,2025-09-26,2026-06-05 00:35:00,salesforce_crm
+ACC-01066, RelayNetworks 1066 ,billing@relaynetworks1066.example.com,smb,EMEA,FinTech,Organic Search,23-03-2026,2026-07-21 18:39:00,salesforce_crm
+ACC-01067,ZenithGroup 1067,billing@zenithgroup1067.example.com,SMB,NA,Media,Paid Search,2026-01-06,2026-12-03 00:28:00,salesforce_crm
+ACC-01068,QuantumSoftware 1068,billing@quantumsoftware1068.example.com,Mid-Market,APAC,Media,Organic Search,20-01-2026,2026-06-09 11:01:00,salesforce_crm
+ACC-01069,EdgeGroup 1069,billing@edgegroup1069.example.com,SMB,EMEA,EdTech,outbound sales,2026-11-17,2026-12-17 05:40:00,salesforce_crm
+ACC-01070,ScaleCorp 1070,billing@scalecorp1070.example.com,Mid-Market,NA,E-Commerce,Product-Led Viral,2026-10-28,2026-12-14 02:22:00,salesforce_crm
+ACC-01071,LuminaSolutions 1071,billing@luminasolutions1071.example.com,smb,NA,EdTech,Product-Led Viral,2025-07-26,2025-12-07 09:01:00,salesforce_crm
+ACC-01072,WaveAI 1072,billing@waveai1072.example.com,Mid-Market,APAC,FinTech,Outbound Sales,2025-08-22,2025-11-22 05:04:00,salesforce_crm
+ACC-01073,DataNetworks 1073,billing@datanetworks1073.example.com,smb,na,EdTech,Paid Search,2026-03-15,2026-12-23 03:38:00,salesforce_crm
+ACC-01074,VectorHQ 1074,billing@vectorhq1074.example.com,Mid-Market,EMEA,EdTech,Organic Search,04/21/2026,2026-07-19 00:36:00,salesforce_crm
+ACC-01075, EdgeCloud 1075 ,billing@edgecloud1075.example.com,SMB,N.A.,E-Commerce,Outbound Sales,2026-07-17,2026-12-06 22:14:00,salesforce_crm
+ACC-01076, PulseNetworks 1076 ,billing@pulsenetworks1076.example.com,Enterprise,APAC,E-Commerce,Paid Search,01-10-2026,2026-12-23 01:01:00,salesforce_crm
+ACC-01077,PulseHQ 1077,billing@pulsehq1077.example.com,SMB,EMEA,Logistics,Outbound Sales,05/03/2026,2026-12-02 13:45:00,salesforce_crm
+ACC-01078,WaveWorks 1078,billing@waveworks1078.example.com,SMB,EMEA,Media,product-led viral,11/04/2026,2026-12-03 11:41:00,salesforce_crm
+ACC-01079,QuantumSolutions 1079,billing@quantumsolutions1079.example.com,SMB,APAC,FinTech,Organic Search,06/03/2026,2026-10-06 15:31:00,salesforce_crm
+ACC-01080,VectorGroup 1080,billing@vectorgroup1080.example.com,SMB,EMEA,Media,Paid Search,2026-12-13,2026-12-09 15:44:00,salesforce_crm
+ACC-01081,ZenithNetworks 1081,billing@zenithnetworks1081.example.com,Mid-Market,APAC,E-Commerce,Paid Search,2025-12-19,2026-10-07 19:38:00,salesforce_crm
+ACC-01082,GridTech 1082,billing@gridtech1082.example.com,Mid-Market,Latin America,FinTech,Organic Search,2026-08-22,2026-12-18 22:58:00,salesforce_crm
+ACC-01083,RelaySolutions 1083,billing@relaysolutions1083.example.com,Enterprise,Asia-Pacific,FinTech,Organic Search,2025-01-28,2026-12-09 19:56:00,salesforce_crm
+ACC-01084,PulseCorp 1084,billing@pulsecorp1084.example.com,SMB,EMEA,DevTools,Paid Search,2026-03-07,2026-04-11 18:43:00,salesforce_crm
+ACC-01085,MetricCorp 1085,billing@metriccorp1085.example.com,SMB,EMEA,FinTech,Organic Search,05/19/2026,2026-12-22 07:49:00,salesforce_crm
+ACC-01086,PulseAI 1086,billing@pulseai1086.example.com,SMB,NA,Logistics,Paid Search,2026-10-06,2026-11-23 14:14:00,salesforce_crm
+ACC-01087,UnityWorks 1087,,Enterprise,EMEA,DevTools,Partner Referral,2026-11-01,2026-12-14 12:46:00,salesforce_crm
+ACC-01088,ZenithSystems 1088,billing@zenithsystems1088.example.com,SMB,NA,Media,Product-Led Viral,2026-10-01,2026-12-05 02:57:00,salesforce_crm
+ACC-01089,BrightDigital 1089,billing@brightdigital1089.example.com,SMB,NA,Logistics,Paid Search,2025-03-04,2026-02-16 10:33:00,salesforce_crm
+ACC-01090,JetSoftware 1090,billing@jetsoftware1090.example.com,enterprise,APAC,E-Commerce,Organic Search,2025-08-14,2026-01-11 00:33:00,salesforce_crm
+ACC-01091,JetSystems 1091,,enterprise,Asia-Pacific,DevTools,Outbound Sales,2026-06-20,2026-12-10 03:22:00,salesforce_crm
+ACC-01092,FlowSystems 1092,billing@flowsystems1092.example.com,Mid-Market,APAC,Media,Organic Search,2025-09-03,2025-11-16 03:21:00,salesforce_crm
+ACC-01093,WaveGroup 1093,billing@wavegroup1093.example.com,Enterprise,Europe,E-Commerce,Product-Led Viral,07/17/2026,2026-12-10 08:30:00,salesforce_crm
+ACC-01094,LuminaNetworks 1094,billing@luminanetworks1094.example.com,smb,NA,N/A,Partner Referral,2025-11-26,2026-12-11 05:16:00,salesforce_crm
+ACC-01095,FlowDigital 1095,billing@flowdigital1095.example.com,SMB,APAC,FinTech,Partner Referral,06/24/2025,2026-12-21 17:39:00,salesforce_crm
+ACC-01096, TempoAI 1096 ,billing@tempoai1096.example.com,SMB,EMEA,FinTech,Partner Referral,08/25/2026,2026-12-23 22:17:00,salesforce_crm
+ACC-01097,JetWorks 1097,billing@jetworks1097.example.com,Mid-Market,EMEA,Logistics,Organic Search,2025-05-04,2025-08-09 02:25:00,salesforce_crm
+ACC-01098,GridSolutions 1098,billing@gridsolutions1098.example.com,Mid-Market,NA,DevTools,Product-Led Viral,2025-07-03,2026-01-11 00:50:00,salesforce_crm
+ACC-01099,ScaleNetworks 1099,billing@scalenetworks1099.example.com,Mid-Market,EMEA,Media,Organic Search,08/21/2025,2026-02-16 16:32:00,salesforce_crm
+ACC-01100,ApexCloud 1100,,SMB,NA,EdTech,Product-Led Viral,2025-08-28,2026-05-24 08:03:00,salesforce_crm
+ACC-01101,IonSoftware 1101,billing@ionsoftware1101.example.com,Mid-Market,apac,Logistics,Product-Led Viral,2025-11-07,2026-12-04 13:50:00,salesforce_crm
+ACC-01102,QuantumSoftware 1102,billing@quantumsoftware1102.example.com,Mid-Market,LATAM,FinTech,Paid Search,2026-08-23,2026-12-24 15:57:00,salesforce_crm
+ACC-01103,FlowAI 1103,billing@flowai1103.example.com,SMB, North America ,E-Commerce,Paid Search,2025-02-25,2025-04-04 18:48:00,salesforce_crm
+ACC-01104,CloudSystems 1104,billing@cloudsystems1104.example.com,SMB,NA,Media,Paid Search,2025-09-21,2026-03-01 02:07:00,salesforce_crm
+ACC-01105,VectorNetworks 1105,billing@vectornetworks1105.example.com,SMB,EMEA,Media,  Organic Search  ,2025-07-11,2025-11-02 11:07:00,salesforce_crm
+ACC-01106,DataCorp 1106,billing@datacorp1106.example.com,SMB,NA,Media,Outbound Sales,2026-03-01,2026-05-15 11:58:00,salesforce_crm
+ACC-01107,FlowLabs 1107,,SMB,APAC,EdTech,Product-Led Viral,2026-05-11,2026-06-20 09:28:00,salesforce_crm
+ACC-01108,UnityHQ 1108,billing@unityhq1108.example.com,Mid-Market,EMEA,HealthTech,Paid Search,2026-03-05,2026-08-19 14:27:00,salesforce_crm
+ACC-01109,BrightCloud 1109,billing@brightcloud1109.example.com,SMB,NA,FinTech,Product-Led Viral,2025-10-21,2026-09-17 16:14:00,salesforce_crm
+ACC-01110,LuminaWorks 1110,billing@luminaworks1110.example.com,Mid-Market,EMEA,DevTools,organic search,10-11-2026,2026-12-10 18:37:00,salesforce_crm
+ACC-01111,IonSoftware 1111,billing@ionsoftware1111.example.com,SMB,APAC,Logistics,Paid Search,2025-01-03,2026-01-12 16:58:00,salesforce_crm
+ACC-01112,GridDigital 1112,billing@griddigital1112.example.com,SMB,NA,FinTech,Organic Search,2025-12-20,2026-12-01 19:14:00,salesforce_crm
+ACC-01113,BrightWorks 1113,billing@brightworks1113.example.com,Enterprise,EMEA,DevTools,Outbound Sales,2025-09-18,2026-04-12 12:34:00,salesforce_crm
+ACC-01114,OrbitLabs 1114,billing@orbitlabs1114.example.com,SMB,NA,E-Commerce,Product-Led Viral,2026-07-26,2026-12-16 17:10:00,salesforce_crm
+ACC-01115, IonSystems 1115 ,billing@ionsystems1115.example.com,SMB,EMEA,FinTech,organic search,2025-06-19,2026-12-05 22:38:00,salesforce_crm
+ACC-01116,WaveAI 1116,billing@waveai1116.example.com,Mid-Market,APAC,DevTools,Product-Led Viral,2025-11-28,2026-12-06 21:51:00,salesforce_crm
+ACC-01117,RelayCloud 1117,billing@relaycloud1117.example.com,SMB,EMEA,DevTools,Paid Search,2026-09-16,2026-12-08 13:36:00,salesforce_crm
+ACC-01118,LuminaCloud 1118,billing@luminacloud1118.example.com,SMB,APAC,E-Commerce,Paid Search,2026-12-16,2026-12-17 20:21:00,salesforce_crm
+ACC-01119,BrightAnalytics 1119,billing@brightanalytics1119.example.com,SMB,NA,Media,Outbound Sales,2026-05-03,2026-08-04 04:55:00,salesforce_crm
+ACC-01120,NovaTech 1120,billing@novatech1120.example.com,mid-market,NA,HealthTech,Product-Led Viral,2026-06-23,2026-12-04 18:41:00,salesforce_crm
+ACC-01121,EdgeDigital 1121,billing@edgedigital1121.example.com,SMB,LATAM,E-Commerce,Outbound Sales,02/03/2026,2026-04-21 00:20:00,salesforce_crm
+ACC-01122,IonSystems 1122,billing@ionsystems1122.example.com,Mid-Market,NA,DevTools,Outbound Sales,2025-03-27,2026-12-08 05:00:00,salesforce_crm
+ACC-01123,ApexCloud 1123,billing@apexcloud1123.example.com,SMB,EMEA,EdTech,Paid Search,2025-07-07,2026-04-01 18:07:00,salesforce_crm
+ACC-01124,MetricGroup 1124,billing@metricgroup1124.example.com,Mid-Market,NA,null,Organic Search,2025-11-24,2026-11-24 06:19:00,salesforce_crm
+ACC-01125,ZenithDigital 1125,,Enterprise,EMEA,EdTech,outbound sales,07/21/2025,2026-12-13 15:50:00,salesforce_crm
+ACC-01126,PulseSolutions 1126,billing@pulsesolutions1126.example.com,SMB,EMEA,EdTech,Organic Search,2025-01-28,2026-01-12 06:09:00,salesforce_crm
+ACC-01127,RelayTech 1127,,SMB,EMEA,FinTech,Outbound Sales,2026-03-06,2026-04-02 17:15:00,salesforce_crm
+ACC-01128,HelixTech 1128,billing@helixtech1128.example.com,Mid-Market,NA,E-Commerce,Outbound Sales,2025-08-04,2026-05-03 03:24:00,salesforce_crm
+ACC-01129,KinetixLabs 1129,billing@kinetixlabs1129.example.com,Mid-Market,EMEA,FinTech,Product-Led Viral,2025-12-21,2026-12-08 17:05:00,salesforce_crm
+ACC-01130,HelixHQ 1130,billing@helixhq1130.example.com,Enterprise,NA,Media,Paid Search,2026-08-13,2026-12-10 11:18:00,salesforce_crm
+ACC-01131,ScaleAI 1131,billing@scaleai1131.example.com,smb,NA,DevTools,Organic Search,2026-10-25,2026-12-11 17:47:00,salesforce_crm
+ACC-01132,DataSystems 1132,billing@datasystems1132.example.com,SMB,latam,EdTech,Partner Referral,2025-05-26,2025-06-13 02:03:00,salesforce_crm
+ACC-01133, VectorGroup 1133 ,billing@vectorgroup1133.example.com,Mid-Market,LATAM,HealthTech,Product-Led Viral,2026-11-18,2026-12-21 07:07:00,salesforce_crm
+ACC-01134,RelayNetworks 1134,billing@relaynetworks1134.example.com,SMB,NA,DevTools,ORGANIC SEARCH,2025-04-25,2025-05-21 18:02:00,salesforce_crm
+ACC-01135,ScaleCorp 1135,billing@scalecorp1135.example.com,Mid-Market,NA,HealthTech,Organic Search,2026-10-12,2026-12-23 22:14:00,salesforce_crm
+ACC-01136,TempoAnalytics 1136,,Mid-Market,NA,E-Commerce,Paid Search,2025-06-21,2026-12-17 15:56:00,salesforce_crm
+ACC-01137,FlowWorks 1137,billing@flowworks1137.example.com,SMB,NA,FinTech,Paid Search,2026-09-04,2026-11-01 02:43:00,salesforce_crm
+ACC-01138,ScaleSolutions 1138,,SMB,NA,FinTech,Organic Search,2025-10-28,2026-12-08 20:03:00,salesforce_crm
+ACC-01139,ApexAnalytics 1139,billing@apexanalytics1139.example.com,SMB,APAC,FinTech,Outbound Sales,2025-10-17,2026-07-17 01:23:00,salesforce_crm
+ACC-01140,LuminaWorks 1140,billing@luminaworks1140.example.com,SMB,LATAM,Media,Outbound Sales,2026-02-28,2026-10-02 13:18:00,salesforce_crm
+ACC-01141,NovaNetworks 1141,billing@novanetworks1141.example.com,Enterprise,EMEA,DevTools,Outbound Sales,2026-03-01,2026-12-02 04:57:00,salesforce_crm
+ACC-01142,HelixTech 1142,billing@helixtech1142.example.com,SMB,NA,HealthTech,Paid Search,2026-01-21,2026-02-19 19:07:00,salesforce_crm
+ACC-01143,FlowHQ 1143,billing@flowhq1143.example.com,SMB,NA,N/A,Outbound Sales,27-08-2026,2026-12-06 16:36:00,salesforce_crm
+ACC-01144,CloudAI 1144,billing@cloudai1144.example.com,SMB,NA,Logistics,Paid Search,2026-03-14,2026-08-04 07:27:00,salesforce_crm
+ACC-01145,VectorAnalytics 1145,billing@vectoranalytics1145.example.com,Enterprise,NA,E-Commerce,Paid Search,2026-02-12,2026-12-23 14:35:00,salesforce_crm
+ACC-01146,WaveNetworks 1146,billing@wavenetworks1146.example.com,Enterprise,APAC,Media,Organic Search,2025-05-10,2026-12-06 16:13:00,salesforce_crm
+ACC-01147,IonGroup 1147,billing@iongroup1147.example.com,SMB,na,DevTools,  Organic Search  ,2026-11-03,2026-12-16 20:01:00,salesforce_crm
+ACC-01148,RelayCloud 1148,billing@relaycloud1148.example.com,SMB,NA,EdTech,Paid Search,2025-10-12,2026-03-13 13:11:00,salesforce_crm
+ACC-01149,ApexGroup 1149,billing@apexgroup1149.example.com,SMB,emea,DevTools,Organic Search,2026-12-01,2026-12-02 10:24:00,salesforce_crm
+ACC-01150,MetricCloud 1150,billing@metriccloud1150.example.com,SMB,NA,FinTech,paid search,2025-11-02,2026-01-03 10:49:00,salesforce_crm
+ACC-01151,IonDigital 1151,billing@iondigital1151.example.com,SMB,NA,Media,Outbound Sales,08/10/2025,2026-12-04 10:05:00,salesforce_crm
+ACC-01152,GridSolutions 1152,billing@gridsolutions1152.example.com,SMB,EMEA,DevTools,Product-Led Viral,2026-12-01,2026-12-22 04:43:00,salesforce_crm
+ACC-01153,BrightWorks 1153,billing@brightworks1153.example.com,SMB,na,E-Commerce,Organic Search,2025-03-14,2025-04-24 00:34:00,salesforce_crm
+ACC-01154,FlowNetworks 1154,billing@flownetworks1154.example.com,Mid-Market,APAC,E-Commerce,Paid Search,2025-10-01,2026-12-15 09:12:00,salesforce_crm
+ACC-01155,TempoSoftware 1155,billing@temposoftware1155.example.com,SMB,APAC,HealthTech,Product-Led Viral,2026-03-13,2026-06-07 17:42:00,salesforce_crm
+ACC-01156,HelixHQ 1156,billing@helixhq1156.example.com,Mid-Market,NA,Logistics,Partner Referral,2025-07-10,2026-05-19 19:43:00,salesforce_crm
+ACC-01157,GridAI 1157,billing@gridai1157.example.com,SMB, North America ,N/A,PARTNER REFERRAL,2026-09-14,2026-12-09 00:00:00,salesforce_crm
+ACC-01158,RelaySystems 1158,billing@relaysystems1158.example.com,SMB,NA,E-Commerce,Outbound Sales,20-10-2025,2026-06-18 18:19:00,salesforce_crm
+ACC-01159, ScaleSolutions 1159 ,billing@scalesolutions1159.example.com,SMB,U.S./NA,EdTech,Paid Search,2026-06-11,2026-12-19 13:32:00,salesforce_crm
+ACC-01160,FlowDigital 1160,billing@flowdigital1160.example.com,SMB,EMEA,E-Commerce,Product-Led Viral,2026-12-20,2026-12-09 22:32:00,salesforce_crm
+ACC-01161,TempoDigital 1161,billing@tempodigital1161.example.com,SMB,APAC,E-Commerce,Product-Led Viral,2025-11-07,2026-06-12 19:55:00,salesforce_crm
+ACC-01162,CloudCorp 1162,billing@cloudcorp1162.example.com,Enterprise,EMEA,E-Commerce,Product-Led Viral,2026-09-10,2026-12-19 12:58:00,salesforce_crm
+ACC-01163,DataDigital 1163,billing@datadigital1163.example.com,Enterprise,NA,DevTools,Product-Led Viral,2026-03-03,2026-12-11 16:21:00,salesforce_crm
+ACC-01164, ScaleCorp 1164 ,billing@scalecorp1164.example.com,Mid-Market,APAC,Media,Outbound Sales,2026-10-23,2026-12-19 03:31:00,salesforce_crm
+ACC-01165,RelayLabs 1165,billing@relaylabs1165.example.com,SMB,U.S./NA,FinTech,Paid Search,2025-10-18,2026-12-15 17:32:00,salesforce_crm
+ACC-01166,LuminaAnalytics 1166,,SMB,APAC,Media,Organic Search,2026-11-04,2026-12-24 01:56:00,salesforce_crm
+ACC-01167,TempoNetworks 1167,billing@temponetworks1167.example.com,Mid-Market,NA,Media,  Paid Search  ,2025-09-28,2026-07-21 07:13:00,salesforce_crm
+ACC-01168,VectorSolutions 1168,billing@vectorsolutions1168.example.com,Mid-Market,EMEA,Logistics,Paid Search,2026-11-27,2026-12-11 10:48:00,salesforce_crm
+ACC-01169,LuminaGroup 1169,billing@luminagroup1169.example.com,SMB,NA,DevTools,Paid Search,2025-11-24,2026-03-22 06:50:00,salesforce_crm
+ACC-01170,ApexCorp 1170,billing@apexcorp1170.example.com,Enterprise,na,Logistics,Organic Search,2026-09-13,2026-12-11 12:00:00,salesforce_crm
+ACC-01171,EdgeAnalytics 1171,billing@edgeanalytics1171.example.com,SMB,NA,FinTech,  Paid Search  ,2026-10-20,2026-12-17 04:33:00,salesforce_crm
+ACC-01172,NovaCloud 1172,billing@novacloud1172.example.com,Enterprise,EMEA,Media,Organic Search,2026-09-08,2026-12-01 04:37:00,salesforce_crm
+ACC-01173,JetSolutions 1173,billing@jetsolutions1173.example.com,SMB,NA,FinTech,Organic Search,2026-04-21,2026-12-20 02:39:00,salesforce_crm
+ACC-01174, ZenithCorp 1174 ,billing@zenithcorp1174.example.com,Enterprise,NA,HealthTech,  Paid Search  ,2026-10-04,2026-12-17 06:10:00,salesforce_crm
+ACC-01175,TempoSystems 1175,billing@temposystems1175.example.com,SMB,NA,E-Commerce,Outbound Sales,2026-12-16,2026-12-23 16:21:00,salesforce_crm
+ACC-01176,EdgeLabs 1176,billing@edgelabs1176.example.com,SMB,LATAM,FinTech,Product-Led Viral,2026-06-26,2026-12-22 18:26:00,salesforce_crm
+ACC-01177,EdgeHQ 1177,billing@edgehq1177.example.com,SMB,NA,Media,Paid Search,08-10-2025,2026-06-05 21:11:00,salesforce_crm
+ACC-01178, FlowCloud 1178 ,billing@flowcloud1178.example.com,SMB,NA,FinTech,Outbound Sales,01-09-2026,2026-12-02 09:08:00,salesforce_crm
+ACC-01179,ScaleNetworks 1179,billing@scalenetworks1179.example.com,Enterprise,EMEA,FinTech,Partner Referral,2025-12-17,2026-12-02 21:37:00,salesforce_crm
+ACC-01180,DataSoftware 1180,billing@datasoftware1180.example.com,SMB,emea,DevTools,Product-Led Viral,2026-03-22,2026-08-07 17:09:00,salesforce_crm
+ACC-01181,ZenithAnalytics 1181,billing@zenithanalytics1181.example.com,Mid-Market,U.S./NA,Logistics,Organic Search,2026-10-27,2026-12-17 02:32:00,salesforce_crm
+ACC-01182,GridSystems 1182,billing@gridsystems1182.example.com,SMB,EMEA,FinTech,Product-Led Viral,2026-09-10,2026-12-04 00:27:00,salesforce_crm
+ACC-01183,CloudAI 1183,billing@cloudai1183.example.com,SMB,NA,EdTech,Partner Referral,06/09/2026,2026-09-07 22:27:00,salesforce_crm
+ACC-01184,IonLabs 1184,billing@ionlabs1184.example.com,SMB,NA,Media,Paid Search,2025-06-15,2025-07-03 20:17:00,salesforce_crm
+ACC-01185,IonCorp 1185,billing@ioncorp1185.example.com,Mid-Market,EMEA,,Outbound Sales,11/20/2025,2026-12-02 04:39:00,salesforce_crm
+ACC-01186,ApexAI 1186,billing@apexai1186.example.com,SMB,APAC,E-Commerce,Outbound Sales,2026-01-01,2026-12-23 01:31:00,salesforce_crm
+ACC-01187,ZenithSystems 1187,billing@zenithsystems1187.example.com,SMB,EMEA,Logistics,Partner Referral,2025-10-26,2025-12-04 13:13:00,salesforce_crm
+ACC-01188, GridAI 1188 ,billing@gridai1188.example.com,Mid-Market,APAC,FinTech,Paid Search,09-11-2026,2026-12-05 18:55:00,salesforce_crm
+ACC-01189,RelaySystems 1189,,Mid-Market,EMEA,Logistics,Organic Search,07/20/2025,2025-08-24 18:16:00,salesforce_crm
+ACC-01190, LuminaAI 1190 ,billing@luminaai1190.example.com,SMB,APAC,null,Partner Referral,2026-12-20,2026-12-11 19:27:00,salesforce_crm
+ACC-01191,ZenithSystems 1191,billing@zenithsystems1191.example.com,SMB,EMEA,HealthTech,Organic Search,2026-03-14,2026-06-05 13:35:00,salesforce_crm
+ACC-01192,PulseCloud 1192,billing@pulsecloud1192.example.com,SMB,NA,Logistics,Outbound Sales,2026-06-19,2026-12-02 16:55:00,salesforce_crm
+ACC-01193,JetSoftware 1193,billing@jetsoftware1193.example.com,SMB,na,Logistics,Organic Search,2026-02-18,2026-12-19 20:31:00,salesforce_crm
+ACC-01194,DataSystems 1194,billing@datasystems1194.example.com,SMB,NA,E-Commerce,  Product-Led Viral  ,2026-06-23,2026-12-02 10:29:00,salesforce_crm
+ACC-01195,LuminaWorks 1195,billing@luminaworks1195.example.com,mid-market,NA,HealthTech,Paid Search,2026-10-08,2026-12-05 17:05:00,salesforce_crm
+ACC-01196,VectorSoftware 1196,billing@vectorsoftware1196.example.com,SMB,NA,E-Commerce,Organic Search,2025-09-21,2026-01-18 09:41:00,salesforce_crm
+ACC-01197, BrightGroup 1197 ,billing@brightgroup1197.example.com,Mid-Market,NA,EdTech,Organic Search,2026-02-19,2026-12-04 06:57:00,salesforce_crm
+ACC-01198,TempoTech 1198,billing@tempotech1198.example.com,Enterprise,EMEA,E-Commerce,Organic Search,2026-05-09,2026-12-04 16:29:00,salesforce_crm
+ACC-01199,KinetixDigital 1199,billing@kinetixdigital1199.example.com,SMB,APAC,HealthTech,Paid Search,2025-03-11,2025-04-24 20:22:00,salesforce_crm
+ACC-01200,NovaNetworks 1200,billing@novanetworks1200.example.com,SMB,APAC,E-Commerce,Organic Search,2025-08-21,2026-02-12 05:27:00,salesforce_crm
+ACC-00076,ApexWorks 76 (OLD),billing@apexworks76.example.com,Enterprise,NA,E-Commerce,Paid Search,2025-11-09,2024-12-15 08:30:00,salesforce_crm
+ACC-00198,JetSystems 198 (OLD),billing@jetsystems198.example.com,smb,NA,FinTech,outbound sales,10/19/2026,2024-12-15 08:30:00,salesforce_crm
+ACC-00748,TempoSolutions 748 (OLD),billing@temposolutions748.example.com,Mid-Market,LATAM,FinTech,Outbound Sales,08/06/2025,2024-12-15 08:30:00,salesforce_crm
+ACC-00766,WaveAnalytics 766 (OLD),billing@waveanalytics766.example.com,Mid-Market,NA,EdTech,Partner Referral,2025-11-09,2024-12-15 08:30:00,salesforce_crm
+ACC-00595,UnityWorks 595 (OLD),billing@unityworks595.example.com,SMB,emea,E-Commerce,Organic Search,11-10-2026,2024-12-15 08:30:00,salesforce_crm
+ACC-00645,WaveSystems 645 (OLD),billing@wavesystems645.example.com,SMB,EMEA,FinTech,Organic Search,2026-04-25,2024-12-15 08:30:00,salesforce_crm
+ACC-00134,DataTech 134 (OLD),,SMB, EMEA ,DevTools,Organic Search,2026-10-04,2024-12-15 08:30:00,salesforce_crm
+ACC-01152,GridSolutions 1152 (OLD),billing@gridsolutions1152.example.com,SMB,EMEA,DevTools,Product-Led Viral,2026-12-01,2024-12-15 08:30:00,salesforce_crm
+ACC-00032,LuminaCorp 32 (OLD),billing@luminacorp32.example.com,Mid-Market,LATAM,E-Commerce,Paid Search,2026-08-20,2024-12-15 08:30:00,salesforce_crm
+ACC-00262,EdgeSolutions 262 (OLD),billing@edgesolutions262.example.com,SMB,APAC,FinTech,Partner Referral,2025-03-18,2024-12-15 08:30:00,salesforce_crm
+ACC-00553,BrightWorks 553 (OLD),billing@brightworks553.example.com,SMB,apac,Logistics,outbound sales,2026-11-17,2024-12-15 08:30:00,salesforce_crm
+ACC-00838,ScaleAnalytics 838 (OLD),billing@scaleanalytics838.example.com,SMB,NA,FinTech,Paid Search,2026-12-16,2024-12-15 08:30:00,salesforce_crm
+ACC-00735,PulseCorp 735 (OLD),billing@pulsecorp735.example.com,mid-market,EMEA,E-Commerce,Organic Search,2025-04-01,2024-12-15 08:30:00,salesforce_crm
+ACC-00864,NovaSolutions 864 (OLD),billing@novasolutions864.example.com,Enterprise,EMEA,Media,Organic Search,2026-01-04,2024-12-15 08:30:00,salesforce_crm
+ACC-00665,VectorSolutions 665 (OLD),billing@vectorsolutions665.example.com,SMB,APAC,DevTools,Product-Led Viral,2025-12-22,2024-12-15 08:30:00,salesforce_crm
+ACC-00790,QuantumNetworks 790 (OLD),billing@quantumnetworks790.example.com,Mid-Market,LATAM,HealthTech,Outbound Sales,2026-01-10,2024-12-15 08:30:00,salesforce_crm
+ACC-00911,FlowAI 911 (OLD),billing@flowai911.example.com,Mid-Market,LATAM,EdTech,Organic Search,2026-07-18,2024-12-15 08:30:00,salesforce_crm
+ACC-01075,EdgeCloud 1075 (OLD),billing@edgecloud1075.example.com,SMB,N.A.,E-Commerce,Outbound Sales,2026-07-17,2024-12-15 08:30:00,salesforce_crm
+ACC-00872,ZenithAI 872 (OLD),billing@zenithai872.example.com,Mid-Market,NA,Logistics,Organic Search,2025-09-28,2024-12-15 08:30:00,salesforce_crm
+ACC-00224,TempoCorp 224 (OLD),billing@tempocorp224.example.com,SMB,NA,HealthTech,Organic Search,2026-10-21,2024-12-15 08:30:00,salesforce_crm
+ACC-00958,QuantumWorks 958 (OLD),billing@quantumworks958.example.com,Enterprise,APAC,E-Commerce,Organic Search,2025-08-24,2024-12-15 08:30:00,salesforce_crm
+ACC-01170,ApexCorp 1170 (OLD),billing@apexcorp1170.example.com,Enterprise,na,Logistics,Organic Search,2026-09-13,2024-12-15 08:30:00,salesforce_crm
+ACC-01139,ApexAnalytics 1139 (OLD),billing@apexanalytics1139.example.com,SMB,APAC,FinTech,Outbound Sales,2025-10-17,2024-12-15 08:30:00,salesforce_crm
+ACC-01122,IonSystems 1122 (OLD),billing@ionsystems1122.example.com,Mid-Market,NA,DevTools,Outbound Sales,2025-03-27,2024-12-15 08:30:00,salesforce_crm
+ACC-00379,ScaleSoftware 379 (OLD),billing@scalesoftware379.example.com,SMB,EMEA,DevTools,Product-Led Viral,2026-10-12,2024-12-15 08:30:00,salesforce_crm
+ACC-00757,OrbitCloud 757 (OLD),billing@orbitcloud757.example.com,SMB,NA,Logistics,Product-Led Viral,2025-11-07,2024-12-15 08:30:00,salesforce_crm
+ACC-00817,TempoGroup 817 (OLD),billing@tempogroup817.example.com,SMB,EMEA,DevTools,Paid Search,2025-05-22,2024-12-15 08:30:00,salesforce_crm
+ACC-00052,HelixDigital 52 (OLD),billing@helixdigital52.example.com,Mid-Market,APAC,DevTools,Paid Search,2025-12-24,2024-12-15 08:30:00,salesforce_crm
+ACC-TEST1,Internal QA Test Corp,not-an-email,SMB,NA,DevTools,Organic Search,not-a-date,2026-03-01 12:00:00,qa_sandbox
